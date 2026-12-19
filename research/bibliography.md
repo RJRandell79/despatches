@@ -1,13 +1,13 @@
 # Preliminary bibliography
 
-The following 20 sources were identified during project scoping. Their inclusion is not an endorsement of every statement they contain. Full item-level review and transcription remain outstanding. The corresponding stable IDs are stored in [sources.json](data/sources.json).
+The following sources were identified during project scoping. Their inclusion is not an endorsement of every statement they contain. Full item-level review and transcription remain outstanding. The corresponding stable IDs are stored in [sources.json](data/sources.json).
 
 ## Orders of battle
 
-- **SRC-OOB-FR-001** — Alexander Mikaberidze. [The Battle of Borodino: French Order of Battle](https://www.napoleon-series.org/military-info/battles/1812/Russia/Borodino/Mikaberidze/OrdersofBattle/c_MikaberidzeOOB2.html). Initial French formation and officer catalogue; underlying references to be checked.
+- **SRC-OOB-FR-001** — Alexander Mikaberidze and Eman Vovsi. [The Battle of Borodino: Order of Battle of the Allied Army](https://www.napoleon-series.org/military-info/battles/1812/Russia/Borodino/Mikaberidze/OrdersofBattle/c_MikaberidzeOOB2.html). Initial French formation and officer catalogue; underlying references to be checked.
 - **SRC-OOB-RU-001** — Alexander Mikaberidze. [The Battle of Borodino: Order of Battle of the Russian Army](https://www.napoleon-series.org/military-info/battles/1812/Russia/Borodino/Mikaberidze/OrdersofBattle/c_MikaberidzeOOB1.html). Initial Russian formation and officer catalogue; review annotations and source references.
 - **SRC-OOB-RU-002** — George Nafziger. [Russian Order of Battle for Borodino, 5–7 September 1812](https://www.napoleon-series.org/nafzigger/812ICB.pdf). Independent comparison candidate; assess shared sources.
-- **SRC-OOB-FR-002** — [French Numbered Infantry Regiments at Borodino, 5–7 September 1812](https://www.napoleon-series.org/military-info/battles/1812/Russia/Borodino/c_french1812.html). Regimental reference; verify attribution.
+- **SRC-OOB-FR-002** — [French Numbered Infantry Regiments at Borodino, 5–7 September 1812](https://www.napoleon-series.org/military-info/battles/1812/Russia/Borodino/c_french1812.html). Eman M. Vovsi, regimental cross-check.
 - **SRC-OOB-RU-003** — Alexander Mikaberidze. [Russian Artillery on the Eve of the Battle of Borodino: Order-of-Battle](https://www.napoleon-series.org/military-info/organization/c_rusarty3.html). Specialist organisational reference.
 
 ## Primary documents and collections
@@ -33,3 +33,25 @@ The following 20 sources were identified during project scoping. Their inclusion
 - **SRC-BOOK-004** — Carl von Clausewitz. [The Campaign of 1812 in Russia](https://catalogue.nli.ie/Record/vtls000161060). Catalogue of the 1843 English edition; assess retrospective perspective.
 - **SRC-BOOK-005** — Dominic Lieven. [Russia Against Napoleon (2009)](https://www.penguin.co.uk/books/54322/russia-against-napoleon-by-dominic-lieven/9780141984605). Wider contextual history.
 - **SRC-BIB-001** — Alexander Mikaberidze. [Russian Campaign of 1812, Oxford Bibliographies](https://academic.oup.com/reference/62399/reference-article-abstract/555374004). Further scholarly leads.
+
+## Strength, militia and officer identities
+
+These references have been checked for specific passages. The archive references they cite remain leads until the underlying documents are inspected. Institutional names identify the host where a personal byline has not been catalogued.
+
+- **SRC-STR-FR-001** — Eman M. Vovsi. [Состав и потери Великой армии в Бородинском сражении (по материалам французских архивов)](https://www.reenactor.ru/ARH/PDF/Vovsi_00.pdf). pp. 38–41, especially notes 10 and 15. Author’s examination of the French returns.
+- **SRC-STR-001** — Mikhail Kazantsev. [Численность и потери армий при Бородино](https://kukovenko.ru/borodino/chislennost-i-poteri-armij-pri-borodino/). Reposted study. Compare the Zemtsov discussion with the author’s own broader estimates.
+- **SRC-STR-RU-001** — K. N. Maksimov. [Калмыки-казаки в составе донских полков в Бородинском сражении 1812 г.](https://tile.loc.gov/storage-services/master/gdc/gdceserialspublic/20/19/23/85/70/-2/01/2-/02/2019238570-2012-02/2019238570-2012-02.pdf). 2012, no. 2, p. 12. Indirect access to the army journal and 1997 compilation.
+- **SRC-MIL-001** — S. V. Shvedov. [Об участии ополчений в Бородинском сражении](https://www.borodino.ru/wp-content/uploads/2017/08/4_shvedov.pdf). Tables, notes 7, 11, 15–17 and 26–33, concluding discussion. Wider availability and work assignments.
+- **SRC-MIL-002** — B. S. Abalikhin. [К вопросу о численности русской армии в Бородинской битве](https://www.borodino.ru/wp-content/uploads/2017/08/1_abalihin.pdf). pp. 1–2. Narrow definition of participation. Compare Shvedov’s critique.
+- **SRC-STR-002** — Fondation Napoléon. [Borodino (La Moskowa)](https://www.napoleon.org/en/magazine/places/borodino-la-moskowa-2/). Opening comparison. Rounded totals without an explicit militia split.
+- **SRC-BIO-001** — Fondation Napoléon. [Berthier, Louis-Alexandre](https://www.napoleon.org/histoire-des-2-empires/biographies/berthier-louis-alexandre-1753-1815-prince-de-neufchatel-prince-de-wagram-marechal/). Russia campaign appointment, 1812–13.
+- **SRC-BIO-002** — Fondation Napoléon. [Poniatowski, Józef](https://www.napoleon.org/en/history-of-the-two-empires/biographies/poniatowski-jozef/). Duchy of Warsaw and V Corps. Later marshalship.
+- **SRC-BIO-003** — The Napoleon Series. [Russian Generals of the Napoleonic Wars — General Peter Bagration](https://www.napoleon-series.org/research/russians/c_bagration.html). Opening genealogical paragraph.
+- **SRC-BIO-004** — Fondation Napoléon. [Barclay de Tolly, Michael Andreas](https://www.napoleon.org/en/history-of-the-two-empires/biographies/barclay-de-tolly-michael-andreas-prince). Opening biography on family background, language and service.
+- **SRC-BIO-005** — Fondation Napoléon. [Kutuzov, Mikhail Illarionovich Golenishchev](https://www.napoleon.org/en/history-of-the-two-empires/biographies/kutuzov-mikhail-illarionovich-golenishchev/). 1812 career and subsequent promotion.
+- **SRC-BIO-006** — Fondation Napoléon. [Davout, Louis Nicolas](https://www.napoleon.org/en/history-of-the-two-empires/biographies/davout-louis-nicolas/). I Corps in 1812.
+- **SRC-BIO-007** — Fondation Napoléon. [Ney, Michel](https://www.napoleon.org/en/history-of-the-two-empires/biographies/ney-michel/). French service and 1812 career.
+- **SRC-BIO-008** — Fondation Napoléon. [Murat, Joachim](https://www.napoleon.org/en/history-of-the-two-empires/biographies/murat-joachim/). French career, royal title and 1812.
+- **SRC-LAW-001** — French Senate. [Sénatus-consulte organique du 28 floréal an XII (18 May 1804)](https://www.napoleon.org/histoire-des-2-empires/articles/senatus-consulte-organique-du-28-floreal-xii-18-mai-1804/). Article 48 on grand officers of the Empire.
+- **SRC-BIO-009** — Alexander Mikaberidze. [A Guide to the French Marshals — General Information](https://www.napoleon-series.org/research/biographies/c_marshalsindex1.html). Check dates of nomination against 1812.
+- **SRC-OFF-001** — Dmitry Tselorungo. [The Russian Officer Corps in 1812](https://www.napoleon-series.org/military-info/organization/c_russianofficers.html). Translated by Eman Vovsi. Army-wide personnel-file sample, not a list of Borodino participants.

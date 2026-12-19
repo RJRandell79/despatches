@@ -12,4 +12,10 @@ The initial goal is to establish an evidence-led account of the armies, command 
 - [Uncertainty register](research/uncertainty-register.md)
 - [Structured data conventions](research/data/README.md)
 
-The research stage is deliberately independent of application code. No game engine, dependencies or simulation implementation are included in this foundation.
+## Current findings
+
+- [Army strength and militia roles, 5–7 September](research/armies/strength.md)
+- [Individual register](research/commanders/index.md)
+- [Rank, command appointments and responsibilities](research/commanders/README.md)
+
+The research is independent of any simulation engine. Run `python3 research/check.py` to validate the records and their cross-references.

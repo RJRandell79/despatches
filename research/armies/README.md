@@ -1,5 +1,7 @@
 # Orders of battle
 
+[Compare the strength evidence for all three dates](strength.md) · [Formation register](../data/formations.json) · [Individual index](../commanders/index.md)
+
 - [Grande Armée](grande-armee/README.md)
 - [First Western Army](russian-first-western/README.md)
 - [Second Western Army](russian-second-western/README.md)

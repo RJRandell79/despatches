@@ -39,6 +39,14 @@ Distinguish nominal establishment, reported strength, personnel present, and oth
 
 Distinguish the historic landscape from the modern preserved landscape. Record the map edition and method of georeferencing. Keep precision and uncertainty explicit. Do not infer original feature dimensions from modern monuments or reconstructed earthworks. Use WGS84 GeoJSON only for validated geometries; retain original map coordinates and provenance separately.
 
+## Three-day coverage and officer identities
+
+Use 5, 6 and 7 September (24, 25 and 26 August Old Style) as separate observation dates. Retain earlier comparator returns and later testimony with their original dates. Record a publication date separately from the date described. Do not interpolate a missing day or carry a roster across all three days.
+
+A roster affiliation, a contingent designation, an individual's documented background and a political title answer different questions. Keep national and regional labels at the level supported by the evidence. Record uncertainty explicitly and retain the source's spelling when standardising a name. Never merge people on surname alone.
+
+Attach the responsibility to the relevant appointment and identify how the source establishes it. An office remit is an interpretation of the title. Where evidence only establishes nomination, create no effective duty. See the [command cases](commanders/README.md).
+
 ## Review
 
 New records must be internally consistent, avoid dangling identifiers, and cite catalogue entries. Where original material cannot be consulted, record the limitation. Preserve source rights and licensing; link to material rather than depositing copyrighted copies without permission.

@@ -1,13 +1,13 @@
 [
   {
     "id": "SRC-OOB-FR-001",
-    "author": "Alexander Mikaberidze",
-    "title": "The Battle of Borodino: French Order of Battle",
+    "author": "Alexander Mikaberidze and Eman Vovsi",
+    "title": "The Battle of Borodino: Order of Battle of the Allied Army",
     "type": "secondary",
     "language": "en",
     "url": "https://www.napoleon-series.org/military-info/battles/1812/Russia/Borodino/Mikaberidze/OrdersofBattle/c_MikaberidzeOOB2.html",
     "notes": "Initial French formation and officer catalogue; underlying references to be checked.",
-    "reviewStatus": "identified",
+    "reviewStatus": "extract-reviewed",
     "rightsStatus": "not-assessed"
   },
   {
@@ -18,7 +18,7 @@
     "language": "en",
     "url": "https://www.napoleon-series.org/military-info/battles/1812/Russia/Borodino/Mikaberidze/OrdersofBattle/c_MikaberidzeOOB1.html",
     "notes": "Initial Russian formation and officer catalogue; review annotations and source references.",
-    "reviewStatus": "identified",
+    "reviewStatus": "extract-reviewed",
     "rightsStatus": "not-assessed"
   },
   {
@@ -34,13 +34,13 @@
   },
   {
     "id": "SRC-OOB-FR-002",
-    "author": null,
+    "author": "Eman M. Vovsi",
     "title": "French Numbered Infantry Regiments at Borodino, 5–7 September 1812",
     "type": "secondary",
     "language": "en",
     "url": "https://www.napoleon-series.org/military-info/battles/1812/Russia/Borodino/c_french1812.html",
-    "notes": "Regimental reference; verify attribution.",
-    "reviewStatus": "identified",
+    "notes": "Cross-check of divisional affiliations and national designations.",
+    "reviewStatus": "extract-reviewed",
     "rightsStatus": "not-assessed"
   },
   {
@@ -217,6 +217,193 @@
     "url": "https://academic.oup.com/reference/62399/reference-article-abstract/555374004",
     "notes": "Further scholarly leads.",
     "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-STR-FR-001",
+    "author": "Eman M. Vovsi",
+    "title": "Состав и потери Великой армии в Бородинском сражении (по материалам французских архивов)",
+    "type": "secondary",
+    "language": "ru",
+    "url": "https://www.reenactor.ru/ARH/PDF/Vovsi_00.pdf",
+    "notes": "pp. 38–41, especially notes 10 and 15. Author’s examination of the French returns.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-STR-001",
+    "author": "Mikhail Kazantsev",
+    "title": "Численность и потери армий при Бородино",
+    "type": "secondary",
+    "language": "ru",
+    "url": "https://kukovenko.ru/borodino/chislennost-i-poteri-armij-pri-borodino/",
+    "notes": "Reposted study. Compare the Zemtsov discussion with the author’s own broader estimates.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-STR-RU-001",
+    "author": "K. N. Maksimov",
+    "title": "Калмыки-казаки в составе донских полков в Бородинском сражении 1812 г.",
+    "type": "secondary",
+    "language": "ru",
+    "url": "https://tile.loc.gov/storage-services/master/gdc/gdceserialspublic/20/19/23/85/70/-2/01/2-/02/2019238570-2012-02/2019238570-2012-02.pdf",
+    "notes": "2012, no. 2, p. 12. Indirect access to the army journal and 1997 compilation.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-MIL-001",
+    "author": "S. V. Shvedov",
+    "title": "Об участии ополчений в Бородинском сражении",
+    "type": "secondary",
+    "language": "ru",
+    "url": "https://www.borodino.ru/wp-content/uploads/2017/08/4_shvedov.pdf",
+    "notes": "Tables, notes 7, 11, 15–17 and 26–33, concluding discussion. Wider availability and work assignments.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-MIL-002",
+    "author": "B. S. Abalikhin",
+    "title": "К вопросу о численности русской армии в Бородинской битве",
+    "type": "secondary",
+    "language": "ru",
+    "url": "https://www.borodino.ru/wp-content/uploads/2017/08/1_abalihin.pdf",
+    "notes": "pp. 1–2. Narrow definition of participation. Compare Shvedov’s critique.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-STR-002",
+    "author": "Fondation Napoléon",
+    "title": "Borodino (La Moskowa)",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon.org/en/magazine/places/borodino-la-moskowa-2/",
+    "notes": "Opening comparison. Rounded totals without an explicit militia split.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BIO-001",
+    "author": "Fondation Napoléon",
+    "title": "Berthier, Louis-Alexandre",
+    "type": "secondary",
+    "language": "fr",
+    "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/berthier-louis-alexandre-1753-1815-prince-de-neufchatel-prince-de-wagram-marechal/",
+    "notes": "Russia campaign appointment, 1812–13.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BIO-002",
+    "author": "Fondation Napoléon",
+    "title": "Poniatowski, Józef",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon.org/en/history-of-the-two-empires/biographies/poniatowski-jozef/",
+    "notes": "Duchy of Warsaw and V Corps. Later marshalship.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BIO-003",
+    "author": "The Napoleon Series",
+    "title": "Russian Generals of the Napoleonic Wars — General Peter Bagration",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon-series.org/research/russians/c_bagration.html",
+    "notes": "Opening genealogical paragraph.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BIO-004",
+    "author": "Fondation Napoléon",
+    "title": "Barclay de Tolly, Michael Andreas",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon.org/en/history-of-the-two-empires/biographies/barclay-de-tolly-michael-andreas-prince",
+    "notes": "Opening biography on family background, language and service.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BIO-005",
+    "author": "Fondation Napoléon",
+    "title": "Kutuzov, Mikhail Illarionovich Golenishchev",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon.org/en/history-of-the-two-empires/biographies/kutuzov-mikhail-illarionovich-golenishchev/",
+    "notes": "1812 career and subsequent promotion.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BIO-006",
+    "author": "Fondation Napoléon",
+    "title": "Davout, Louis Nicolas",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon.org/en/history-of-the-two-empires/biographies/davout-louis-nicolas/",
+    "notes": "I Corps in 1812.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BIO-007",
+    "author": "Fondation Napoléon",
+    "title": "Ney, Michel",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon.org/en/history-of-the-two-empires/biographies/ney-michel/",
+    "notes": "French service and 1812 career.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BIO-008",
+    "author": "Fondation Napoléon",
+    "title": "Murat, Joachim",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon.org/en/history-of-the-two-empires/biographies/murat-joachim/",
+    "notes": "French career, royal title and 1812.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-LAW-001",
+    "author": "French Senate",
+    "title": "Sénatus-consulte organique du 28 floréal an XII (18 May 1804)",
+    "type": "primary-document",
+    "language": "fr",
+    "url": "https://www.napoleon.org/histoire-des-2-empires/articles/senatus-consulte-organique-du-28-floreal-xii-18-mai-1804/",
+    "notes": "Article 48 on grand officers of the Empire.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BIO-009",
+    "author": "Alexander Mikaberidze",
+    "title": "A Guide to the French Marshals — General Information",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon-series.org/research/biographies/c_marshalsindex1.html",
+    "notes": "Check dates of nomination against 1812.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-OFF-001",
+    "author": "Dmitry Tselorungo",
+    "title": "The Russian Officer Corps in 1812",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon-series.org/military-info/organization/c_russianofficers.html",
+    "notes": "Translated by Eman Vovsi. Army-wide personnel-file sample, not a list of Borodino participants.",
+    "reviewStatus": "extract-reviewed",
     "rightsStatus": "not-assessed"
   }
 ]

@@ -4,16 +4,20 @@
 
 The Battle of Borodino, including the preliminary engagement at Shevardino, 5–7 September 1812 (24–26 August Old Style). The geographical scope is the historic battlefield and its surrounding settlements and landscape. The main objective is a traceable historical baseline rather than a predetermined interpretation of the battle.
 
+## First results
+
+The [three-day comparison](armies/strength.md) separates 5, 6 and 7 September. The [individual register](commanders/index.md) covers 200 named people across both armies, including staff and militia officeholders. Its [case studies](commanders/README.md) explain how responsibility could differ from an officer’s appointment.
+
 ## Workstreams
 
 | Stage | Objective | Deliverable | Status |
 | --- | --- | --- | --- |
 | 1 | Gather and catalogue sources | Bibliography, source registry | In progress |
-| 2 | Establish the two armies | Hierarchical orders of battle | Not started |
-| 3 | Identify commanders and appointments | Biographical register | Not started |
+| 2 | Establish the two armies | Hierarchical orders of battle | In progress |
+| 3 | Identify commanders and appointments | Biographical register | In progress |
 | 4 | Reconstruct historical geography | Gazetteer and geographic data | Not started |
 | 5 | Research fortifications and crossings | Feature catalogue | Not started |
-| 6 | Reconcile competing accounts | Evidence and uncertainty register | Not started |
+| 6 | Reconcile competing accounts | Evidence and uncertainty register | U001–U003 and U008 in review |
 | 7 | Validate the historical baseline | Reviewed, versioned dataset | Not started |
 
 ## Navigation

@@ -1,1 +1,4229 @@
-[]
+[
+  {
+    "id": "PER-0001",
+    "name": "Napoleon Bonaparte",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": null,
+    "dignities": [
+      "Emperor of the French"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Emperor Napoleon I"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "sovereign commander"
+  },
+  {
+    "id": "PER-0002",
+    "name": "François Joseph Lefebvre",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [
+      {
+        "sourceId": "SRC-BIO-009",
+        "locator": "Nomination table",
+        "description": "French imperial marshalship",
+        "kind": "national office"
+      }
+    ],
+    "rank": null,
+    "dignities": [
+      "Maréchal de l’Empire"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Old Guard / Lefebvre"
+      },
+      {
+        "sourceId": "SRC-BIO-009",
+        "locator": "Nomination table, Lefebvre"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-LAW-001",
+      "SRC-BIO-009"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0003",
+    "name": "Édouard Mortier",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [
+      {
+        "sourceId": "SRC-BIO-009",
+        "locator": "Nomination table",
+        "description": "French imperial marshalship",
+        "kind": "national office"
+      }
+    ],
+    "rank": null,
+    "dignities": [
+      "Maréchal de l’Empire"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Young Guard / Mortier"
+      },
+      {
+        "sourceId": "SRC-BIO-009",
+        "locator": "Nomination table, Mortier"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-LAW-001",
+      "SRC-BIO-009"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0004",
+    "name": "Jean-Baptiste Bessières",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [
+      {
+        "sourceId": "SRC-BIO-009",
+        "locator": "Nomination table",
+        "description": "French imperial marshalship",
+        "kind": "national office"
+      }
+    ],
+    "rank": null,
+    "dignities": [
+      "Maréchal de l’Empire"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Guard Cavalry / Bessières"
+      },
+      {
+        "sourceId": "SRC-BIO-009",
+        "locator": "Nomination table, Bessières"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-LAW-001",
+      "SRC-BIO-009"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0005",
+    "name": "Roguet",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Young Guard / 2nd Guard Division / Roguet"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0006",
+    "name": "Curial",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Old Guard / 3rd Guard Division / Curial"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0007",
+    "name": "Walther",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Guard Cavalry / Guard Cavalry Division / Walther"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0008",
+    "name": "Claparède",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Vistula Legion / Claparède"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0009",
+    "name": "Louis-Nicolas Davout",
+    "aliases": [
+      "Louis Nicolas Davout"
+    ],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [
+      {
+        "description": "French imperial service",
+        "sourceId": "SRC-BIO-006",
+        "locator": "Biographical entry / origins and career"
+      },
+      {
+        "sourceId": "SRC-BIO-009",
+        "locator": "Nomination table",
+        "description": "French imperial marshalship",
+        "kind": "national office"
+      }
+    ],
+    "rank": null,
+    "dignities": [
+      "Maréchal de l’Empire"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / Davout"
+      },
+      {
+        "sourceId": "SRC-BIO-009",
+        "locator": "Nomination table, Davout"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-BIO-006",
+      "SRC-LAW-001",
+      "SRC-BIO-009"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0010",
+    "name": "Michel Ney",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": "French",
+    "identityEvidence": [
+      {
+        "description": "French officer",
+        "sourceId": "SRC-BIO-007",
+        "locator": "Biographical entry / origins and career"
+      },
+      {
+        "sourceId": "SRC-BIO-009",
+        "locator": "Nomination table",
+        "description": "French imperial marshalship",
+        "kind": "national office"
+      }
+    ],
+    "rank": null,
+    "dignities": [
+      "Maréchal de l’Empire"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / Ney"
+      },
+      {
+        "sourceId": "SRC-BIO-009",
+        "locator": "Nomination table, Ney"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-BIO-007",
+      "SRC-LAW-001",
+      "SRC-BIO-009"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0011",
+    "name": "Eugène de Beauharnais",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": null,
+    "dignities": [
+      "Viceroy of Italy"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Beauharnais"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0012",
+    "name": "Józef Poniatowski",
+    "aliases": [
+      "Prince Poniatowski"
+    ],
+    "side": "Grande Armée",
+    "nationality": "Polish",
+    "identityEvidence": [
+      {
+        "description": "Polish command in the service of the Duchy of Warsaw",
+        "sourceId": "SRC-BIO-002",
+        "locator": "Biographical entry / origins and career"
+      }
+    ],
+    "rank": "Général de division",
+    "dignities": [
+      "Prince"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / Poniatowski"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-BIO-002"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0013",
+    "name": "Andoche Junot",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / VIII Corps / Junot"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0014",
+    "name": "Joachim Murat",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [
+      {
+        "description": "French military career and Neapolitan crown",
+        "sourceId": "SRC-BIO-008",
+        "locator": "Biographical entry / origins and career"
+      },
+      {
+        "sourceId": "SRC-BIO-009",
+        "locator": "Nomination table",
+        "description": "French imperial marshalship",
+        "kind": "national office"
+      }
+    ],
+    "rank": null,
+    "dignities": [
+      "Maréchal de l’Empire",
+      "King of Naples"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / Murat"
+      },
+      {
+        "sourceId": "SRC-BIO-009",
+        "locator": "Nomination table, Murat"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-BIO-008",
+      "SRC-LAW-001",
+      "SRC-BIO-009"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0015",
+    "name": "Étienne de Nansouty",
+    "aliases": [
+      "Nansouty"
+    ],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / I Reserve Cavalry Corps / Nansouty"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0016",
+    "name": "Louis-Pierre Montbrun",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / II Reserve Cavalry Corps / Montbrun"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0017",
+    "name": "Emmanuel de Grouchy",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / III Reserve Cavalry Corps / Grouchy"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0018",
+    "name": "Victor de Latour-Maubourg",
+    "aliases": [
+      "Latour-Maubourg"
+    ],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / Latour-Maubourg"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0019",
+    "name": "Morand",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 1st Division / Morand"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0020",
+    "name": "Friant",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 2nd Division / Friant"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0021",
+    "name": "Étienne-Maurice Gérard",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 3rd Division / Gérard"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0022",
+    "name": "Dessaix",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 4th Division / Dessaix"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0023",
+    "name": "Compans",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division / Compans"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0024",
+    "name": "Ledru",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 10th Division / Ledru"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0025",
+    "name": "Razout",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 11th Division / Razout"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0026",
+    "name": "Marchand",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 25th Division / Marchand"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0027",
+    "name": "Delzons",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Division / Delzons"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0028",
+    "name": "Broussier",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 14th Division / Broussier"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0029",
+    "name": "Lechi",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de brigade",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Italian Royal Guard / Lechi"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0030",
+    "name": "von Preysing-Moos",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / Preysing-Moos"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0031",
+    "name": "Isidore Krasiński",
+    "aliases": [
+      "Isidor Krasinski"
+    ],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 16th Division heading and note 17"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "rankNote": "Divisional heading and brigade entry give different grades. Divisional reading retained provisionally. See note 17. The name is provisional pending verification of the two entries.",
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0032",
+    "name": "Karol Kniaziewicz",
+    "aliases": [
+      "Charles Kniaziewicz"
+    ],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / Kniaziewicz"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0033",
+    "name": "Jean-Victor Tharreau",
+    "aliases": [
+      "Tharreau"
+    ],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / VIII Corps / 23rd Division / Tharreau"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0034",
+    "name": "von Ochs",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / VIII Corps / 24th Division / Ochs"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0035",
+    "name": "Pierre-Joseph Bruyère",
+    "aliases": [
+      "Bruyere"
+    ],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / I Reserve Cavalry Corps / 1st Light Cavalry Division / Bruyère"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0036",
+    "name": "Saint-Germain",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / I Reserve Cavalry Corps / 1st Cuirassier Division / Saint-Germain"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0037",
+    "name": "Valence",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / I Reserve Cavalry Corps / 5th Cuirassier Division / Valence"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0038",
+    "name": "Claude-Pierre Pajol",
+    "aliases": [
+      "Pajol"
+    ],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / II Reserve Cavalry Corps / 2nd Light Cavalry Division / Pajol"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0039",
+    "name": "Pierre Watier",
+    "aliases": [
+      "Watier"
+    ],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / II Reserve Cavalry Corps / 2nd Cuirassier Division / Watier"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0040",
+    "name": "Defrance",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / II Reserve Cavalry Corps / 4th Cuirassier Division / Defrance"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0041",
+    "name": "Louis-Pierre-Aimé Chastel",
+    "aliases": [
+      "Chastel"
+    ],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / III Reserve Cavalry Corps / 3rd Light Cavalry Division / Chastel"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0042",
+    "name": "Armand Lebrun de La Houssaye",
+    "aliases": [
+      "La Houssaye"
+    ],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / III Reserve Cavalry Corps / 6th Heavy Cavalry Division / Houssaye"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0043",
+    "name": "Alexander Rożniecki",
+    "aliases": [
+      "Rozniecki"
+    ],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 4th Light Cavalry Division / Rożniecki"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0044",
+    "name": "Jean-Thomas-Guillaume Lorge",
+    "aliases": [
+      "Lorge"
+    ],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 7th Cuirassier Division / Lorge"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0045",
+    "name": "Blumer",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 1st Brigade / note 17"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0046",
+    "name": "François Marie Cyprien Teullé",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 3rd Division / 3rd Brigade / note 6"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0047",
+    "name": "Freire-Pégo",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 10th Division / 1st Portuguese Line / Freire-Pégo"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0048",
+    "name": "Xavier",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 11th Division / 2nd Portuguese Line / Xavier"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0049",
+    "name": "Marko Šljivarić",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Division / 1st Provisional Croat Regiment / Šljivarić"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0050",
+    "name": "de Tchudy",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 2nd Division / Joseph Napoleon Regiment, battalions 2 and 3 / Tchudy"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0051",
+    "name": "Dorey",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 14th Division / Joseph Napoleon Regiment, battalions 1 and 4 / Dorey"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0052",
+    "name": "Dotancourt",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Guard Cavalry / Guard Cavalry Division / 1st Guard Lancers / Dotancourt"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0053",
+    "name": "Dubya de Ferrier",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Guard Cavalry / Guard Cavalry Division / 2nd Guard Lancers / Ferrier"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0054",
+    "name": "Leyser",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 7th Cuirassier Division / Garde du Corps / Leyser"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0055",
+    "name": "Malachowski",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 7th Cuirassier Division / 14th Polish Cuirassiers / Malachowski"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0056",
+    "name": "Gitzeen",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 7th Cuirassier Division / 1st Westphalian Cuirassiers / Gitzeen"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0057",
+    "name": "Ernst von Hügel",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 25th Division / Temporary Württemberg Infantry Regiment / Hügel"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0058",
+    "name": "Louis-Alexandre Berthier",
+    "aliases": [
+      "Alexander de Berthier"
+    ],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [
+      {
+        "description": "French general staff service in Russia",
+        "sourceId": "SRC-BIO-001",
+        "locator": "Biographical entry / origins and career"
+      },
+      {
+        "sourceId": "SRC-BIO-009",
+        "locator": "Nomination table",
+        "description": "French imperial marshalship",
+        "kind": "national office"
+      }
+    ],
+    "rank": null,
+    "dignities": [
+      "Maréchal de l’Empire"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Berthier"
+      },
+      {
+        "sourceId": "SRC-BIO-009",
+        "locator": "Nomination table, Berthier"
+      },
+      {
+        "sourceId": "SRC-BIO-001",
+        "locator": "1812 appointment"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-BIO-001",
+      "SRC-LAW-001",
+      "SRC-BIO-009"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0059",
+    "name": "Sokolnicki",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": null,
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Sokolnicki"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0060",
+    "name": "Lariboisière",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": null,
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Lariboisière"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0061",
+    "name": "Chasseloup-Laubat",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "General",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Chasseloup-Laubat"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0062",
+    "name": "Sanson",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Sanson"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0063",
+    "name": "Larrey",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": null,
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Larrey"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0064",
+    "name": "Lejeune",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Lejeune"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0065",
+    "name": "Flahaut",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Flahaut"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0066",
+    "name": "Jean Louis Romeuf",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de brigade",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / Romeuf"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0067",
+    "name": "Gouré",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de brigade",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / Gouré"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0068",
+    "name": "Armand Charles Guilleminot",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de brigade",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Guilleminot"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0069",
+    "name": "Fiszer",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / Fiszer"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0070",
+    "name": "Revest",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / VIII Corps / Revest"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0071",
+    "name": "Auguste-Daniel Belliard",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / Belliard"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0072",
+    "name": "Ornano",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Ornano"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0073",
+    "name": "Kaminski",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de division",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / Kaminski"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0074",
+    "name": "von Hammerstein",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de brigade",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / VIII Corps / Hammerstein"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0075",
+    "name": "Schtockmeyer",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 25th Division / Temporary Württemberg Infantry Regiment / Schtockmeyer"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0076",
+    "name": "Dunesme",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division / 25th Line / Dunesme"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0077",
+    "name": "Charrière",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division / 57th Line / Charrière"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0078",
+    "name": "Bouge",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division / 61st Line / Bouge"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0079",
+    "name": "Juillet",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division / 111th Line / Juillet"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0080",
+    "name": "Mikhail Golenishchev-Kutuzov",
+    "aliases": [
+      "Mikhail Kutuzov",
+      "Михаил Кутузов"
+    ],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [
+      {
+        "description": "Russian imperial service",
+        "sourceId": "SRC-BIO-005",
+        "locator": "Biographical entry / origins and career"
+      }
+    ],
+    "rank": "General of infantry",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Main headquarters, commander-in-chief"
+      },
+      {
+        "sourceId": "SRC-BIO-005",
+        "locator": "September 1812 promotion"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001",
+      "SRC-BIO-005"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0081",
+    "name": "Mikhail Barclay de Tolly",
+    "aliases": [
+      "Michael Andreas Barclay de Tolly"
+    ],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [
+      {
+        "description": "German-speaking, raised in Livonia, Scottish family ancestry, Russian service",
+        "sourceId": "SRC-BIO-004",
+        "locator": "Biographical entry / origins and career"
+      }
+    ],
+    "rank": "General of infantry",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Tolly"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001",
+      "SRC-BIO-004"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0082",
+    "name": "Pyotr Bagration",
+    "aliases": [
+      "Peter Bagration",
+      "Пётр Багратион"
+    ],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [
+      {
+        "description": "Georgian Bagrationi family, Russian imperial service",
+        "sourceId": "SRC-BIO-003",
+        "locator": "Biographical entry / origins and career"
+      }
+    ],
+    "rank": "General of infantry",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Bagration"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001",
+      "SRC-BIO-003"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0083",
+    "name": "Karl Gustav Baggovut",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / Baggovut"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0084",
+    "name": "Nikolai Tuchkov I",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Infantry Corps / I"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0085",
+    "name": "Alexander Ostermann-Tolstoy",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / IV Infantry Corps / Ostermann-Tolstoy"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0086",
+    "name": "Nikolai Lavrov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / V Infantry Corps / note 48"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0087",
+    "name": "Dmitri Dokhturov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "General of infantry",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / Dokhturov"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0088",
+    "name": "Nikolai Raevsky",
+    "aliases": [
+      "Nikolay Rayevsky"
+    ],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VII Infantry Corps / Raevsky"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0089",
+    "name": "Mikhail Borozdin I",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VIII Infantry Corps / I"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0090",
+    "name": "Eugen of Württemberg",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / Württemberg"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0091",
+    "name": "Zakhar Olsufiev III",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 17th Division / III"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0092",
+    "name": "Pavel Stroganov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Infantry Corps / 1st Grenadier Division / Stroganov"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0093",
+    "name": "Pyotr Konovnitsyn",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Infantry Corps / 3rd Division / Konovnitsyn"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0094",
+    "name": "Nikolai Bakhmetyev I",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / IV Infantry Corps / 11th Division / I"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0095",
+    "name": "Alexei Bakhmetyev III",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / IV Infantry Corps / 23rd Division / III"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0096",
+    "name": "Pyotr Kaptsevich",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant general of artillery",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / Kaptsevich"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0097",
+    "name": "Pyotr Likhachev I",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 24th Division / I"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0098",
+    "name": "Illarion Vasilchikov I",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VII Infantry Corps / 12th Division / I"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0099",
+    "name": "Ivan Paskevich",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VII Infantry Corps / 26th Division / Paskevich"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0100",
+    "name": "Karl of Mecklenburg-Schwerin",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VIII Infantry Corps / 2nd Grenadier Division / Mecklenburg-Schwerin"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0101",
+    "name": "Dmitri Neverovsky",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VIII Infantry Corps / 27th Division / Neverovsky"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0102",
+    "name": "Mikhail Vorontsov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VIII Infantry Corps / 2nd Combined Grenadier Division / Vorontsov"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0103",
+    "name": "Fyodor Uvarov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / I Reserve Cavalry Corps / Uvarov"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0104",
+    "name": "Fyodor Korf",
+    "aliases": [
+      "Fedor Korf",
+      "Korff"
+    ],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Reserve Cavalry Corps / Korf"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0105",
+    "name": "Karl Sievers I",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / IV Reserve Cavalry Corps / I"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0106",
+    "name": "Nikolai Borozdin II",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / V Infantry Corps / 1st Cuirassier Division / note 62 and heading"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0107",
+    "name": "Ilya Duka II",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / 2nd Cuirassier Division / II"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0108",
+    "name": "Matvei Platov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "General of cavalry",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Irregular forces / Platov"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0109",
+    "name": "Akim Karpov II",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Irregular troops / II"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0110",
+    "name": "Irakly Morkov",
+    "aliases": [
+      "Markov",
+      "Марков"
+    ],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / Morkov"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0111",
+    "name": "Nikolai Lebedev",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Lebedev"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0112",
+    "name": "Alexander Tuchkov IV",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Infantry Corps / 3rd Division / 1st Brigade / IV"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0113",
+    "name": "Cyprian Creitz",
+    "aliases": [
+      "Kreutz"
+    ],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / 2nd Brigade / Creitz"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0114",
+    "name": "Ivan Dorokhov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / 3rd Brigade / Dorokhov"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0115",
+    "name": "Stepan Dyatkov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / 1st Brigade / Dyatkov"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0116",
+    "name": "Ignatii Rossi",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 1st Brigade / Rossi"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0117",
+    "name": "Dmitri Pyshnitsky",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 2nd Brigade / Pyshnitsky"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0118",
+    "name": "Yegor Pillar",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 3rd Brigade / Pillar"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0119",
+    "name": "Pyotr Schroeder",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 1st Brigade / Tobolsk Infantry / Tobolsk entry and notes 3–4"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0120",
+    "name": "Aleksei Krasavin",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 2nd Brigade / Minsk Infantry / note 6"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0121",
+    "name": "Karl Heideken",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 3rd Brigade / 4th Jäger / note 7"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0122",
+    "name": "Fyodor Talyzin I",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / I"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0123",
+    "name": "Leontii Bennigsen",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "General of cavalry",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Acting chief of staff"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0124",
+    "name": "Pyotr Ivashev",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Chief of engineers"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0125",
+    "name": "Alexander Kutaisov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Chief of artillery"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0126",
+    "name": "Mikhail Vistitsky II",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Quartermaster-general"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0127",
+    "name": "Karl Wilhelm Toll",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Assistant quartermaster-general"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0128",
+    "name": "Paisii Kaisarov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Duty officer"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0129",
+    "name": "Mikhail Levitsky",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Acting military police chief"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0130",
+    "name": "Pavel Cherepanov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / General-Wagonmeister"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0131",
+    "name": "Alexander of Württemberg",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "General of cavalry",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Headquarters suite"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0132",
+    "name": "Aleksei Yermolov",
+    "aliases": [
+      "Aleksey Yermolov"
+    ],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Headquarters / Chief of staff"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0133",
+    "name": "Christian Trousson I",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Headquarters / Chief of engineers"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0134",
+    "name": "Pyotr Kikin",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Headquarters / Duty general"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0135",
+    "name": "Yakov Gaverdovsky",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Headquarters / Acting quartermaster-general"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0136",
+    "name": "Emmanuel Saint-Priest",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Headquarters / Chief of staff"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0137",
+    "name": "Yegor Foerster",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Headquarters / Chief of engineers"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0138",
+    "name": "Karl Löwenstern",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Headquarters / Chief of artillery"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0139",
+    "name": "Andrei Gorchakov II",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Headquarters / Advance guard commander"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0140",
+    "name": "Mikhail Khomentovsky II",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Headquarters / Acting quartermaster-general"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0141",
+    "name": "Frol Orzhensky I",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Headquarters / Headquarters commandant"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0142",
+    "name": "Dmitri Golitsyn V",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Cavalry of the 2nd Western Army"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0143",
+    "name": "Mikhail Miloradovich",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "General",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / note 2"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0144",
+    "name": "Peter von der Pahlen III",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / note 94"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0145",
+    "name": "Nikolai Depreradovich",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / V Infantry Corps / 1st Cuirassier Division / note 62"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0146",
+    "name": "Fyodor Trefurt",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 1st Brigade / Tobolsk Infantry / note 4"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0147",
+    "name": "Vasily Kostenetsky",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / note 1"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0148",
+    "name": "Nikolai Demidov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": null,
+    "dignities": [
+      "Privy councillor"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 1st Jäger / Demidov"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "civil or court title with militia office"
+  },
+  {
+    "id": "PER-0149",
+    "name": "Alexander Argamakov I",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 1st Jäger / I"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0150",
+    "name": "Nikolai Obreskov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 4th Dismounted Cossacks / Obreskov"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0151",
+    "name": "Grigori Kozlov-Ugrenin",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 4th Dismounted Cossacks / Kozlov-Ugrenin"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0152",
+    "name": "Pyotr Lopukhin",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 6th Dismounted Cossacks / Lopukhin"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0153",
+    "name": "Chelishev",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 6th Dismounted Cossacks / Chelishev"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0154",
+    "name": "Nikolai Arsenyev",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 7th Dismounted Cossacks / Arsenyev"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0155",
+    "name": "Vasily Savelov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 7th Dismounted Cossacks / Savelov"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0156",
+    "name": "Alexander Talyzin II",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 2nd Jäger / II"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0157",
+    "name": "Gryazev",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 2nd Jäger / Gryazev"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0158",
+    "name": "Beketov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 3rd Jäger / Beketov"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0159",
+    "name": "Nikolai Gagarin",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": null,
+    "dignities": [
+      "Kamer-junker"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 1st Dismounted Cossacks / Gagarin"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "civil or court title with militia office"
+  },
+  {
+    "id": "PER-0160",
+    "name": "Alexander Svechin II",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 1st Dismounted Cossacks / II"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0161",
+    "name": "Mikhail Svechin I",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 3rd Dismounted Cossacks / I"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0162",
+    "name": "Vashkov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 3rd Dismounted Cossacks / Vashkov"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0163",
+    "name": "Pavel Rachinsky",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Belsk district / Rachinsky"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0164",
+    "name": "Vyazemsky",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Vyazma district / Vyazemsky"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0165",
+    "name": "Gleb Mikulin",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Sub-lieutenant",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Gzhatsk district / Mikulin"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0166",
+    "name": "Yegor Sivai",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Dorogobouzh district / Sivai"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0167",
+    "name": "Alexei Lebedev",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Dukhovo district / Lebedev"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0168",
+    "name": "Dmitri Glinka",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Yelna district / Glinka"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0169",
+    "name": "Gramotin",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Krasnyi district / Gramotin"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0170",
+    "name": "Bogdan Azanchevsky",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Staff captain",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Roslavl district / Azanchevsky"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0171",
+    "name": "Mikhail Vonlyarlyarsky",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Smolensk district / Vonlyarlyarsky"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0172",
+    "name": "Alexei Melnikov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Captain of the second rank",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Sychev district / Melnikov"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0173",
+    "name": "Pyotr Lagunov I",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Yukhnov district / I"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0174",
+    "name": "Mitsky",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 1st Jäger / note 150"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0175",
+    "name": "Obolensky",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 4th Dismounted Cossacks / note 151"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0176",
+    "name": "Posnikov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 3rd Jäger / note 153"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0177",
+    "name": "Dmitri Lyapunov IV",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 1st Brigade / IV"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0178",
+    "name": "Aleksei Aigustov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 2nd Brigade / note 70"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0179",
+    "name": "Nikanor Kashirinov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 3rd Brigade / note 72"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0180",
+    "name": "Ivan Kostromitinov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 1st Brigade / Moscow Infantry / Kostromitinov"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0181",
+    "name": "Pyotr Eding",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 2nd Brigade / Sofia Infantry / note 71"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0182",
+    "name": "Mikhail Starov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 3rd Brigade / 11th Jäger / Starov"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0183",
+    "name": "Pavel Alekseyev",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 3rd Brigade / 36th Jäger / note 73"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0184",
+    "name": "Paszkowski",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de brigade",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 2nd Brigade / Paszkowski"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0185",
+    "name": "Beganski",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de brigade",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 1st Brigade / Beganski"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0186",
+    "name": "Pototzki",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de brigade",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 2nd Brigade / Pototzki"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0187",
+    "name": "Strishevski",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 1st Brigade / 15th Polish Line / Strishevski"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0188",
+    "name": "Constantine Czartorisky",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 2nd Brigade / 16th Polish Line / Czartorisky"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0189",
+    "name": "Shimanowski",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 1st Brigade / 2nd Polish Line / Shimanowski"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0190",
+    "name": "Kajetan Stuart",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 1st Brigade / 8th Polish Line / Stuart"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0191",
+    "name": "Mathias Wiezbinski",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 2nd Brigade / 12th Polish Line / Wiezbinski"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0192",
+    "name": "Villata",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Général de brigade",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Light Cavalry Brigade / Villata"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0193",
+    "name": "Banko",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Light Cavalry Brigade / 2nd Italian Chasseurs / Banko"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0194",
+    "name": "Rambourgt",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Light Cavalry Brigade / 3rd Italian Chasseurs / Rambourgt"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0195",
+    "name": "von Seydewitz",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major general",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 21st Light Cavalry Brigade / Seydewitz"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0196",
+    "name": "Elbracht",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 21st Light Cavalry Brigade / 3rd Bavarian Chevau-Légers / Elbracht"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0197",
+    "name": "von Dietz",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 21st Light Cavalry Brigade / 6th Bavarian Chevau-Légers / Dietz"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0198",
+    "name": "Seyssel",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 22nd Light Cavalry Brigade / 4th Bavarian Chevau-Légers / Seyssel"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0199",
+    "name": "Gaddum",
+    "aliases": [],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 22nd Light Cavalry Brigade / 5th Bavarian Chevau-Légers / Gaddum"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0200",
+    "name": "Vasily Khalyapin",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 2nd Brigade / Sofia Infantry / note 71"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "personType": "military or staff record"
+  }
+]

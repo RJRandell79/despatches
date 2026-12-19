@@ -1,0 +1,89 @@
+"""Check the historical registers and refresh the Markdown index on request."""
+import argparse
+import json
+from pathlib import Path
+from collections import defaultdict
+
+root = Path(__file__).resolve().parent
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--write-index', action='store_true')
+args = parser.parse_args()
+
+
+def require(condition, context):
+    if not condition:
+        raise ValueError(context)
+
+
+def read(name):
+    rows = json.loads((root / 'data' / (name + '.json')).read_text(encoding='utf-8'))
+    result = {row['id']: row for row in rows}
+    require(len(result) == len(rows), 'duplicate ID in ' + name)
+    return result
+
+
+sources = read('sources')
+people = read('commanders')
+forms = read('formations')
+posts = read('appointments')
+duties = read('responsibilities')
+claims = read('historical-claims')
+uncertainties = (root / 'uncertainty-register.md').read_text(encoding='utf-8')
+bibliography = (root / 'bibliography.md').read_text(encoding='utf-8')
+for sid in sources:
+    require('**' + sid + '**' in bibliography, sid)
+for register in (people, forms, posts, duties, claims):
+    for key, row in register.items():
+        require(row['evidence'], key)
+        for item in row['evidence'] + row.get('identityEvidence', []):
+            require(item['sourceId'] in sources and item['locator'].strip(), key)
+        require(set(row.get('sourceIds', [])) <= sources.keys(), key)
+        if 'uncertaintyId' in row:
+            require('| ' + row['uncertaintyId'] + ' |' in uncertainties, key)
+for key, unit in forms.items():
+    seen = set()
+    parent = key
+    while parent:
+        require(parent in forms and parent not in seen, key)
+        seen.add(parent)
+        parent = forms[parent]['parentId']
+
+by_person = defaultdict(list)
+for key, post in posts.items():
+    person = people[post['commanderId']]
+    unit = forms[post['formationId']]
+    require(person['side'] == unit['side'], key)
+    by_person[person['id']].append(post)
+require(by_person.keys() == people.keys(), 'unlinked person')
+for key, duty in duties.items():
+    post = posts[duty['appointmentId']]
+    require(post['appointmentType'] not in {'absent', 'nominal', 'chef', 'appointment-only'}, key)
+for key, claim in claims.items():
+    require(claim['subjectId'] in forms and (claim['date'] or claim.get('dateNote')), key)
+    if 'components' in claim:
+        require(sum(claim['components'].values()) == claim['value'], key)
+    if 'subsetOf' in claim:
+        require(claim['date'] == claims[claim['subsetOf']]['date'], key)
+    if claim['qualifier'] == 'range':
+        low, high = claim['value']
+        require(low <= high, key)
+districts = {k: f['reportedRosterCount'] for k, f in forms.items() if 'reportedRosterCount' in f and f['parentId'] == 'R-SMO'}
+require(districts == claims['STR-025']['components'], 'Smolensk roster mismatch')
+
+lines = ['# Individual register', '', 'See [coverage and interpretation](README.md). Names include partial identifications. A blank grade means the grade has yet to be established. A post in the register does not prove presence.', '']
+for side in sorted({p['side'] for p in people.values()}):
+    lines.extend(['## ' + side, '', '| ID | Name | Grade or distinction | Posts and formation IDs |', '| --- | --- | --- | --- |'])
+    for p in sorted(people.values(), key=lambda p: p['name'].casefold()):
+        if p['side'] != side:
+            continue
+        labels = [p['rank'] or ''] + p['dignities']
+        links = [f"{a['formationId']} · {a['title']} ({a['appointmentType']})" for a in by_person[p['id']]]
+        cells = [p['id'], p['name'], ', '.join(filter(None, labels)), ' / '.join(links)]
+        lines.append('| ' + ' | '.join(x.replace('|', r'\|') for x in cells) + ' |')
+    lines.append('')
+path = root / 'commanders' / 'index.md'
+index = '\n'.join(lines)
+if args.write_index:
+    path.write_text(index, encoding='utf-8')
+require(path.read_text(encoding='utf-8') == index, 'Refresh index with --write-index')
+print(f'Checked {len(people)} people, {len(forms)} formations, {len(posts)} posts, {len(duties)} duties, {len(claims)} strength records and {len(sources)} sources.')

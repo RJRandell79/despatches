@@ -1,1 +1,3015 @@
-[]
+[
+  {
+    "id": "GA",
+    "parentId": null,
+    "name": "Grande Armée",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "French",
+      "Allied contingents"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-G",
+    "parentId": "GA",
+    "name": "Imperial Guard",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-G-O",
+    "parentId": "GA-G",
+    "name": "Old Guard",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Old Guard"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-G-Y",
+    "parentId": "GA-G",
+    "name": "Young Guard",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Young Guard"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-G-C",
+    "parentId": "GA-G",
+    "name": "Guard Cavalry",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Guard Cavalry"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-G-2",
+    "parentId": "GA-G-Y",
+    "name": "2nd Guard Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Young Guard / 2nd Guard Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-G-3",
+    "parentId": "GA-G-O",
+    "name": "3rd Guard Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Old Guard / 3rd Guard Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-G-CD",
+    "parentId": "GA-G-C",
+    "name": "Guard Cavalry Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Guard Cavalry / Guard Cavalry Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-G-V",
+    "parentId": "GA-G",
+    "name": "Vistula Legion",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Vistula Legion"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-I",
+    "parentId": "GA",
+    "name": "I Corps",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-III",
+    "parentId": "GA",
+    "name": "III Corps",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-IV",
+    "parentId": "GA",
+    "name": "IV Corps",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-V",
+    "parentId": "GA",
+    "name": "V Corps",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Polish"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps"
+      },
+      {
+        "sourceId": "SRC-BIO-002",
+        "locator": "Polish forces, fifth corps, 1812"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-BIO-002"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-VIII",
+    "parentId": "GA",
+    "name": "VIII Corps",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Westphalian"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / VIII Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-C",
+    "parentId": "GA",
+    "name": "Cavalry Reserve",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-C1",
+    "parentId": "GA-C",
+    "name": "I Reserve Cavalry Corps",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / I Reserve Cavalry Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-C2",
+    "parentId": "GA-C",
+    "name": "II Reserve Cavalry Corps",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / II Reserve Cavalry Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-C3",
+    "parentId": "GA-C",
+    "name": "III Reserve Cavalry Corps",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / III Reserve Cavalry Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-C4",
+    "parentId": "GA-C",
+    "name": "IV Reserve Cavalry Corps",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-01",
+    "parentId": "GA-I",
+    "name": "1st Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 1st Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-02",
+    "parentId": "GA-I",
+    "name": "2nd Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 2nd Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-03",
+    "parentId": "GA-I",
+    "name": "3rd Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 3rd Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-04",
+    "parentId": "GA-I",
+    "name": "4th Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 4th Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-05",
+    "parentId": "GA-I",
+    "name": "5th Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-10",
+    "parentId": "GA-III",
+    "name": "10th Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 10th Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-11",
+    "parentId": "GA-III",
+    "name": "11th Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 11th Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-25",
+    "parentId": "GA-III",
+    "name": "25th Division",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Württemberg"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 25th Division"
+      },
+      {
+        "sourceId": "SRC-OOB-FR-002",
+        "locator": "Grande Armée / III Corps / 25th Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-OOB-FR-002"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-13",
+    "parentId": "GA-IV",
+    "name": "13th Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-14",
+    "parentId": "GA-IV",
+    "name": "14th Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 14th Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-IG",
+    "parentId": "GA-IV",
+    "name": "Italian Royal Guard",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Italian"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Italian Royal Guard"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-BC",
+    "parentId": "GA-IV",
+    "name": "Bavarian Cavalry Division",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Bavarian"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-16",
+    "parentId": "GA-V",
+    "name": "16th Division",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Polish"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "V Corps, 16th Division, note 17"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-18",
+    "parentId": "GA-V",
+    "name": "18th Division",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Polish"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-23",
+    "parentId": "GA-VIII",
+    "name": "23rd Division",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Westphalian"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / VIII Corps / 23rd Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-24",
+    "parentId": "GA-VIII",
+    "name": "24th Division",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Westphalian"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / VIII Corps / 24th Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-L1",
+    "parentId": "GA-C1",
+    "name": "1st Light Cavalry Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / I Reserve Cavalry Corps / 1st Light Cavalry Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-H1",
+    "parentId": "GA-C1",
+    "name": "1st Cuirassier Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / I Reserve Cavalry Corps / 1st Cuirassier Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-H5",
+    "parentId": "GA-C1",
+    "name": "5th Cuirassier Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / I Reserve Cavalry Corps / 5th Cuirassier Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-L2",
+    "parentId": "GA-C2",
+    "name": "2nd Light Cavalry Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / II Reserve Cavalry Corps / 2nd Light Cavalry Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-H2",
+    "parentId": "GA-C2",
+    "name": "2nd Cuirassier Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / II Reserve Cavalry Corps / 2nd Cuirassier Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-H4",
+    "parentId": "GA-C2",
+    "name": "4th Cuirassier Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / II Reserve Cavalry Corps / 4th Cuirassier Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-L3",
+    "parentId": "GA-C3",
+    "name": "3rd Light Cavalry Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / III Reserve Cavalry Corps / 3rd Light Cavalry Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-H6",
+    "parentId": "GA-C3",
+    "name": "6th Heavy Cavalry Division",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / III Reserve Cavalry Corps / 6th Heavy Cavalry Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-L4",
+    "parentId": "GA-C4",
+    "name": "4th Light Cavalry Division",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Polish"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 4th Light Cavalry Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-H7",
+    "parentId": "GA-C4",
+    "name": "7th Cuirassier Division",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Saxon",
+      "Polish",
+      "Westphalian"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 7th Cuirassier Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-16B1",
+    "parentId": "GA-16",
+    "name": "1st Brigade",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Polish"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 1st Brigade"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-16R3",
+    "parentId": "GA-16B1",
+    "name": "3rd Polish Line",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Polish"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 1st Brigade / 3rd Polish Line"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-03B3",
+    "parentId": "GA-03",
+    "name": "3rd Brigade",
+    "side": "Grande Armée",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 3rd Division / 3rd Brigade"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-03R21",
+    "parentId": "GA-03B3",
+    "name": "21st Line",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "French"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 3rd Division / 3rd Brigade / 21st Line"
+      },
+      {
+        "sourceId": "SRC-OOB-FR-002",
+        "locator": "Grande Armée / I Corps / 3rd Division / 3rd Brigade / 21st Line"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-OOB-FR-002"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-10P",
+    "parentId": "GA-10",
+    "name": "1st Portuguese Line",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Portuguese"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 10th Division / 1st Portuguese Line"
+      },
+      {
+        "sourceId": "SRC-OOB-FR-002",
+        "locator": "Grande Armée / III Corps / 10th Division / 1st Portuguese Line"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-OOB-FR-002"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-11P",
+    "parentId": "GA-11",
+    "name": "2nd Portuguese Line",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Portuguese"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 11th Division / 2nd Portuguese Line"
+      },
+      {
+        "sourceId": "SRC-OOB-FR-002",
+        "locator": "Grande Armée / III Corps / 11th Division / 2nd Portuguese Line"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-OOB-FR-002"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-13CR",
+    "parentId": "GA-13",
+    "name": "1st Provisional Croat Regiment",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Croatian"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Division / 1st Provisional Croat Regiment"
+      },
+      {
+        "sourceId": "SRC-OOB-FR-002",
+        "locator": "Grande Armée / IV Corps / 13th Division / 1st Provisional Croat Regiment"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-OOB-FR-002"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-02ES",
+    "parentId": "GA-02",
+    "name": "Joseph Napoleon Regiment, battalions 2 and 3",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Spanish"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 2nd Division / Joseph Napoleon Regiment, battalions 2 and 3"
+      }
+    ],
+    "regimentalGroup": "GA-JN",
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-14ES",
+    "parentId": "GA-14",
+    "name": "Joseph Napoleon Regiment, battalions 1 and 4",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Spanish"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 14th Division / Joseph Napoleon Regiment, battalions 1 and 4"
+      }
+    ],
+    "regimentalGroup": "GA-JN",
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-G-PL",
+    "parentId": "GA-G-CD",
+    "name": "1st Guard Lancers",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Polish"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Guard Cavalry / Guard Cavalry Division / 1st Guard Lancers"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-G-NL",
+    "parentId": "GA-G-CD",
+    "name": "2nd Guard Lancers",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Dutch"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Guard Cavalry / Guard Cavalry Division / 2nd Guard Lancers"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-H7S",
+    "parentId": "GA-H7",
+    "name": "Garde du Corps",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Saxon"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 7th Cuirassier Division / Garde du Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-H7P",
+    "parentId": "GA-H7",
+    "name": "14th Polish Cuirassiers",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Polish"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 7th Cuirassier Division / 14th Polish Cuirassiers"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-H7W",
+    "parentId": "GA-H7",
+    "name": "1st Westphalian Cuirassiers",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Westphalian"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 7th Cuirassier Division / 1st Westphalian Cuirassiers"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-25W",
+    "parentId": "GA-25",
+    "name": "Temporary Württemberg Infantry Regiment",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Württemberg"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 25th Division / Temporary Württemberg Infantry Regiment"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-BAD",
+    "parentId": "GA",
+    "name": "2nd Baden Line detachment",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Baden"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / 2nd Baden Line detachment"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies",
+    "statusNote": "Detachment. Participation status unverified."
+  },
+  {
+    "id": "GA-03M",
+    "parentId": "GA-03",
+    "name": "1st Mecklenburg Battalion",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Mecklenburg"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 3rd Division / 1st Mecklenburg Battalion"
+      },
+      {
+        "sourceId": "SRC-OOB-FR-002",
+        "locator": "Grande Armée / I Corps / 3rd Division / 1st Mecklenburg Battalion"
+      }
+    ],
+    "statusNote": "Listed for administrative completeness. Excluded by the compiler from participating strength.",
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-OOB-FR-002"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-04H",
+    "parentId": "GA-04",
+    "name": "Hesse-Darmstadt Leib Regiment, 2nd battalion",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Hesse-Darmstadt"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 4th Division / Hesse-Darmstadt Leib Regiment, 2nd battalion"
+      },
+      {
+        "sourceId": "SRC-OOB-FR-002",
+        "locator": "Grande Armée / I Corps / 4th Division / Hesse-Darmstadt Leib Regiment, 2nd battalion"
+      }
+    ],
+    "statusNote": "Listed for administrative completeness. Excluded by the compiler from participating strength.",
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-OOB-FR-002"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-PR",
+    "parentId": "GA-G",
+    "name": "Prussian brigade detachments",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Prussian"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Prussian brigade detachments"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies",
+    "statusNote": "Detachment. Participation status unverified."
+  },
+  {
+    "id": "GA-05R25",
+    "parentId": "GA-05",
+    "name": "25th Line",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "French"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division / 25th Line"
+      },
+      {
+        "sourceId": "SRC-OOB-FR-002",
+        "locator": "Grande Armée / I Corps / 5th Division / 25th Line"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-OOB-FR-002"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-05R57",
+    "parentId": "GA-05",
+    "name": "57th Line",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "French"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division / 57th Line"
+      },
+      {
+        "sourceId": "SRC-OOB-FR-002",
+        "locator": "Grande Armée / I Corps / 5th Division / 57th Line"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-OOB-FR-002"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-05R61",
+    "parentId": "GA-05",
+    "name": "61st Line",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "French"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division / 61st Line"
+      },
+      {
+        "sourceId": "SRC-OOB-FR-002",
+        "locator": "Grande Armée / I Corps / 5th Division / 61st Line"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-OOB-FR-002"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-05R111",
+    "parentId": "GA-05",
+    "name": "111th Line",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "French"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division / 111th Line"
+      },
+      {
+        "sourceId": "SRC-OOB-FR-002",
+        "locator": "Grande Armée / I Corps / 5th Division / 111th Line"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001",
+      "SRC-OOB-FR-002"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "RU",
+    "parentId": null,
+    "name": "Combined Russian armies",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Russian imperial"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R1",
+    "parentId": "RU",
+    "name": "1st Western Army",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Russian imperial"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R2",
+    "parentId": "RU",
+    "name": "2nd Western Army",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Russian imperial"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-II",
+    "parentId": "R1",
+    "name": "II Infantry Corps",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps"
+      },
+      {
+        "sourceId": "SRC-OOB-RU-003",
+        "locator": "II Infantry Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001",
+      "SRC-OOB-RU-003"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-III",
+    "parentId": "R1",
+    "name": "III Infantry Corps",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Infantry Corps"
+      },
+      {
+        "sourceId": "SRC-OOB-RU-003",
+        "locator": "III Infantry Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001",
+      "SRC-OOB-RU-003"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-IV",
+    "parentId": "R1",
+    "name": "IV Infantry Corps",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / IV Infantry Corps"
+      },
+      {
+        "sourceId": "SRC-OOB-RU-003",
+        "locator": "IV Infantry Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001",
+      "SRC-OOB-RU-003"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-V",
+    "parentId": "R1",
+    "name": "V Infantry Corps",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / V Infantry Corps"
+      },
+      {
+        "sourceId": "SRC-OOB-RU-003",
+        "locator": "V Infantry Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001",
+      "SRC-OOB-RU-003"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-VI",
+    "parentId": "R1",
+    "name": "VI Infantry Corps",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps"
+      },
+      {
+        "sourceId": "SRC-OOB-RU-003",
+        "locator": "VI Infantry Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001",
+      "SRC-OOB-RU-003"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-VII",
+    "parentId": "R2",
+    "name": "VII Infantry Corps",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VII Infantry Corps"
+      },
+      {
+        "sourceId": "SRC-OOB-RU-003",
+        "locator": "VII Infantry Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001",
+      "SRC-OOB-RU-003"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-VIII",
+    "parentId": "R2",
+    "name": "VIII Infantry Corps",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VIII Infantry Corps"
+      },
+      {
+        "sourceId": "SRC-OOB-RU-003",
+        "locator": "VIII Infantry Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001",
+      "SRC-OOB-RU-003"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-04",
+    "parentId": "R-II",
+    "name": "4th Division",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-17",
+    "parentId": "R-II",
+    "name": "17th Division",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 17th Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-G1",
+    "parentId": "R-III",
+    "name": "1st Grenadier Division",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Infantry Corps / 1st Grenadier Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-03",
+    "parentId": "R-III",
+    "name": "3rd Division",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Infantry Corps / 3rd Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-11",
+    "parentId": "R-IV",
+    "name": "11th Division",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / IV Infantry Corps / 11th Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-23",
+    "parentId": "R-IV",
+    "name": "23rd Division",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / IV Infantry Corps / 23rd Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-GD",
+    "parentId": "R-V",
+    "name": "Guard Infantry Division",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / V Infantry Corps / Guard Infantry Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-07",
+    "parentId": "R-VI",
+    "name": "7th Division",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-24",
+    "parentId": "R-VI",
+    "name": "24th Division",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 24th Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-12",
+    "parentId": "R-VII",
+    "name": "12th Division",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VII Infantry Corps / 12th Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-26",
+    "parentId": "R-VII",
+    "name": "26th Division",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VII Infantry Corps / 26th Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-G2",
+    "parentId": "R-VIII",
+    "name": "2nd Grenadier Division",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VIII Infantry Corps / 2nd Grenadier Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-27",
+    "parentId": "R-VIII",
+    "name": "27th Division",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VIII Infantry Corps / 27th Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-CG2",
+    "parentId": "R-VIII",
+    "name": "2nd Combined Grenadier Division",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VIII Infantry Corps / 2nd Combined Grenadier Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-C1",
+    "parentId": "R1",
+    "name": "I Reserve Cavalry Corps",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / I Reserve Cavalry Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-C2",
+    "parentId": "R1",
+    "name": "II Reserve Cavalry Corps",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Reserve Cavalry Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-C3",
+    "parentId": "R1",
+    "name": "III Reserve Cavalry Corps",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-C4",
+    "parentId": "R2",
+    "name": "IV Reserve Cavalry Corps",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / IV Reserve Cavalry Corps"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-H1",
+    "parentId": "R-V",
+    "name": "1st Cuirassier Division",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / V Infantry Corps / 1st Cuirassier Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-H2",
+    "parentId": "R2",
+    "name": "2nd Cuirassier Division",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / 2nd Cuirassier Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-IR1",
+    "parentId": "R1",
+    "name": "Irregular forces",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Don Cossack",
+      "Bug Cossack",
+      "Bashkir",
+      "Teptyar",
+      "Perekop Tatar",
+      "Simferopol Tatar"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Irregular forces"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-IR2",
+    "parentId": "R2",
+    "name": "Irregular troops",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Don Cossack"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Irregular troops"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-MOS",
+    "parentId": "RU",
+    "name": "Moscow militia",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Moscow militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-SMO",
+    "parentId": "RU",
+    "name": "Smolensk militia",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Smolensk militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-03B1",
+    "parentId": "R-03",
+    "name": "1st Brigade",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Infantry Corps / 3rd Division / 1st Brigade"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-C3B2",
+    "parentId": "R-C3",
+    "name": "2nd Brigade",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / 2nd Brigade"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-C3B3",
+    "parentId": "R-C3",
+    "name": "3rd Brigade",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / 3rd Brigade"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-C3B1",
+    "parentId": "R-C3",
+    "name": "1st Brigade",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / 1st Brigade"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-04B1",
+    "parentId": "R-04",
+    "name": "1st Brigade",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 1st Brigade"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-04B2",
+    "parentId": "R-04",
+    "name": "2nd Brigade",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 2nd Brigade"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-04B3",
+    "parentId": "R-04",
+    "name": "3rd Brigade",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 3rd Brigade"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-04T",
+    "parentId": "R-04B1",
+    "name": "Tobolsk Infantry",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 1st Brigade / Tobolsk Infantry"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-04V",
+    "parentId": "R-04B1",
+    "name": "Volhynia Infantry",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 1st Brigade / Volhynia Infantry"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-04K",
+    "parentId": "R-04B2",
+    "name": "Kremenchug Infantry",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 2nd Brigade / Kremenchug Infantry"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-04M",
+    "parentId": "R-04B2",
+    "name": "Minsk Infantry",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 2nd Brigade / Minsk Infantry"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-0434",
+    "parentId": "R-04B3",
+    "name": "34th Jäger",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 3rd Brigade / 34th Jäger"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-0404",
+    "parentId": "R-04B3",
+    "name": "4th Jäger",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 3rd Brigade / 4th Jäger"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-M3",
+    "parentId": "R-MOS",
+    "name": "3rd Militia Division",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Moscow militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-MJ1",
+    "parentId": "R-MOS",
+    "name": "1st Jäger",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Moscow militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 1st Jäger"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-MD4",
+    "parentId": "R-MOS",
+    "name": "4th Dismounted Cossacks",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Moscow militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 4th Dismounted Cossacks"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-MD6",
+    "parentId": "R-MOS",
+    "name": "6th Dismounted Cossacks",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Moscow militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 6th Dismounted Cossacks"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-MD7",
+    "parentId": "R-MOS",
+    "name": "7th Dismounted Cossacks",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Moscow militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 7th Dismounted Cossacks"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-MJ2",
+    "parentId": "R-M3",
+    "name": "2nd Jäger",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Moscow militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 2nd Jäger"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-MJ3",
+    "parentId": "R-M3",
+    "name": "3rd Jäger",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Moscow militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 3rd Jäger"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-MD1",
+    "parentId": "R-M3",
+    "name": "1st Dismounted Cossacks",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Moscow militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 1st Dismounted Cossacks"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-MD3",
+    "parentId": "R-M3",
+    "name": "3rd Dismounted Cossacks",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Moscow militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 3rd Dismounted Cossacks"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-S01",
+    "parentId": "R-SMO",
+    "name": "Belsk district",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Smolensk militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Belsk district"
+      }
+    ],
+    "reportedRosterCount": 1341,
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-S02",
+    "parentId": "R-SMO",
+    "name": "Vyazma district",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Smolensk militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Vyazma district"
+      }
+    ],
+    "reportedRosterCount": 1143,
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-S03",
+    "parentId": "R-SMO",
+    "name": "Gzhatsk district",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Smolensk militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Gzhatsk district"
+      }
+    ],
+    "reportedRosterCount": 993,
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-S04",
+    "parentId": "R-SMO",
+    "name": "Dorogobouzh district",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Smolensk militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Dorogobouzh district"
+      }
+    ],
+    "reportedRosterCount": 1084,
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-S05",
+    "parentId": "R-SMO",
+    "name": "Dukhovo district",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Smolensk militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Dukhovo district"
+      }
+    ],
+    "reportedRosterCount": 1190,
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-S06",
+    "parentId": "R-SMO",
+    "name": "Yelna district",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Smolensk militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Yelna district"
+      }
+    ],
+    "reportedRosterCount": 1282,
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-S07",
+    "parentId": "R-SMO",
+    "name": "Krasnyi district",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Smolensk militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Krasnyi district"
+      }
+    ],
+    "reportedRosterCount": 212,
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-S08",
+    "parentId": "R-SMO",
+    "name": "Roslavl district",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Smolensk militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Roslavl district"
+      }
+    ],
+    "reportedRosterCount": 1293,
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-S09",
+    "parentId": "R-SMO",
+    "name": "Smolensk district",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Smolensk militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Smolensk district"
+      }
+    ],
+    "reportedRosterCount": 1203,
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-S10",
+    "parentId": "R-SMO",
+    "name": "Sychev district",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Smolensk militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Sychev district"
+      }
+    ],
+    "reportedRosterCount": 1336,
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-S11",
+    "parentId": "R-SMO",
+    "name": "Yukhnov district",
+    "side": "Russian armies",
+    "contingentLabels": [
+      "Smolensk militia"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Yukhnov district"
+      }
+    ],
+    "reportedRosterCount": 1453,
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-07B1",
+    "parentId": "R-07",
+    "name": "1st Brigade",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 1st Brigade"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-07B2",
+    "parentId": "R-07",
+    "name": "2nd Brigade",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 2nd Brigade"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-07B3",
+    "parentId": "R-07",
+    "name": "3rd Brigade",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 3rd Brigade"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-07M",
+    "parentId": "R-07B1",
+    "name": "Moscow Infantry",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 1st Brigade / Moscow Infantry"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-07P",
+    "parentId": "R-07B1",
+    "name": "Pskov Infantry",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 1st Brigade / Pskov Infantry"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-07L",
+    "parentId": "R-07B2",
+    "name": "Libau Infantry",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 2nd Brigade / Libau Infantry"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-07S",
+    "parentId": "R-07B2",
+    "name": "Sofia Infantry",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 2nd Brigade / Sofia Infantry"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-0711",
+    "parentId": "R-07B3",
+    "name": "11th Jäger",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 3rd Brigade / 11th Jäger"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "R-0736",
+    "parentId": "R-07B3",
+    "name": "36th Jäger",
+    "side": "Russian armies",
+    "contingentLabels": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 3rd Brigade / 36th Jäger"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-RU-001"
+    ],
+    "serviceContext": "Russian Empire"
+  },
+  {
+    "id": "GA-16B2",
+    "parentId": "GA-16",
+    "name": "2nd Brigade",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Polish"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 2nd Brigade"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-18B1",
+    "parentId": "GA-18",
+    "name": "1st Brigade",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Polish"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 1st Brigade"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-18B2",
+    "parentId": "GA-18",
+    "name": "2nd Brigade",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Polish"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 2nd Brigade"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-16R15",
+    "parentId": "GA-16B1",
+    "name": "15th Polish Line",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Polish"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 1st Brigade / 15th Polish Line"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-16R16",
+    "parentId": "GA-16B2",
+    "name": "16th Polish Line",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Polish"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 2nd Brigade / 16th Polish Line"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-18R2",
+    "parentId": "GA-18B1",
+    "name": "2nd Polish Line",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Polish"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 1st Brigade / 2nd Polish Line"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-18R8",
+    "parentId": "GA-18B1",
+    "name": "8th Polish Line",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Polish"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 1st Brigade / 8th Polish Line"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-18R12",
+    "parentId": "GA-18B2",
+    "name": "12th Polish Line",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Polish"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 2nd Brigade / 12th Polish Line"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-IVB13",
+    "parentId": "GA-IV",
+    "name": "13th Light Cavalry Brigade",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Italian"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Light Cavalry Brigade"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-IT2",
+    "parentId": "GA-IVB13",
+    "name": "2nd Italian Chasseurs",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Italian"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Light Cavalry Brigade / 2nd Italian Chasseurs"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-IT3",
+    "parentId": "GA-IVB13",
+    "name": "3rd Italian Chasseurs",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Italian"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Light Cavalry Brigade / 3rd Italian Chasseurs"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-B21",
+    "parentId": "GA-BC",
+    "name": "21st Light Cavalry Brigade",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Bavarian"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 21st Light Cavalry Brigade"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-B22",
+    "parentId": "GA-BC",
+    "name": "22nd Light Cavalry Brigade",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Bavarian"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 22nd Light Cavalry Brigade"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-BC3",
+    "parentId": "GA-B21",
+    "name": "3rd Bavarian Chevau-Légers",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Bavarian"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 21st Light Cavalry Brigade / 3rd Bavarian Chevau-Légers"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-BC6",
+    "parentId": "GA-B21",
+    "name": "6th Bavarian Chevau-Légers",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Bavarian"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 21st Light Cavalry Brigade / 6th Bavarian Chevau-Légers"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-BC4",
+    "parentId": "GA-B22",
+    "name": "4th Bavarian Chevau-Légers",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Bavarian"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 22nd Light Cavalry Brigade / 4th Bavarian Chevau-Légers"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  },
+  {
+    "id": "GA-BC5",
+    "parentId": "GA-B22",
+    "name": "5th Bavarian Chevau-Légers",
+    "side": "Grande Armée",
+    "contingentLabels": [
+      "Bavarian"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 22nd Light Cavalry Brigade / 5th Bavarian Chevau-Légers"
+      }
+    ],
+    "sourceIds": [
+      "SRC-OOB-FR-001"
+    ],
+    "serviceContext": "French Empire and allies"
+  }
+]

@@ -1,16 +1,23 @@
-# Structured historical data
+# Research registers
 
-This is the initial data contract, not an immutable schema. All JSON registers except the seed source catalogue are deliberately empty. Do not treat them as a historical baseline yet.
+The registers describe the evidence available for 5–7 September 1812. Earlier strength observations appear only as dated comparators. Use the [bibliography](../bibliography.md) to resolve source IDs.
 
-| File | Purpose | Suggested fields |
-| --- | --- | --- |
-| commanders.json | Individual identities | id, name, originalName, aliases, nationality, sourceIds |
-| formations.json | Historically documented organisations | id, name, type, parentId, affiliation, sourceIds |
-| appointments.json | Command relationships | id, commanderId, formationId, title, appointmentType, sourceIds |
-| locations.geojson | Validated historical geographical features | Feature ID, geometry, name, featureType, confidence, sourceIds |
-| sources.json | Source catalogue | id, author, title, type, language, url, reviewStatus, rightsStatus |
-| historical-claims.json | Evidence-backed assertions | id, subjectId, property, value, confidence, evidence, uncertaintyId |
+| File | Contents |
+| --- | --- |
+| [commanders.json](commanders.json) | One person per PER ID. Display names can be incomplete. Rank is the working period reading. Civil, royal and imperial distinctions are separate. Nationality may be null. |
+| [formations.json](formations.json) | Selected parent relationships following the roster headings. Intermediate levels can be missing. Labels preserve national, regional or service designations. Empty labels mean unclassified. |
+| [appointments.json](appointments.json) | APT records join people and formations. A dated attestation is evidence on one day only. Null means the source gives insufficient day-level resolution. |
+| [responsibilities.json](responsibilities.json) | DUT records refer to appointments. An office remit describes the normal scope implied by a post. Reported duties reflect specific evidence, including rival claims. |
+| [historical-claims.json](historical-claims.json) | STR records identify source, date, subject, population, qualifier and value in persons. Range arrays are inclusive. Null dates require a scope note. |
+| [sources.json](sources.json) | Catalogue of works. An extract review covers only relevant passages. Rights to reproduce material remain unassessed. |
+| [locations.geojson](locations.geojson) | Empty pending geographical review. Future GeoJSON coordinates use longitude then latitude. |
 
-Use stable IDs. Each evidence reference should contain sourceId and a precise locator (where one is available); preserve the original-language date or wording if it is material to interpretation. Link disputed alternatives rather than overwriting them. Source IDs referenced by other records must exist in sources.json. Use null or an explicit unknown classification for unavailable information rather than inventing a value. GeoJSON follows longitude, latitude coordinate order.
+The hierarchy is partial and organisational. A parent may represent the nearest catalogued ancestor. The two Spanish detachments share a regimentalGroup key. Each district roster count is a component of STR-025. No parent or child strength should be blindly added to the other.
 
-Future schema and validation tooling should be introduced separately when the data model has been reviewed.
+## Reading the records
+
+Resolve a PER ID through every matching commanderId, then look up the appointmentId in responsibilities. Listed posts provide a starting point. Nominal, absent, chef and appointment-only records carry no presumption of effective control. Concurrent, acting, interim and succeeding roles can overlap. Claimed and contested records are alternatives. No appointment implies a continuous date range or physical presence.
+
+Reported and recalculated strength figures describe the source’s numbers. Confidence in recording a number is independent of how accurately it represents attendance. Components are additive only inside that record. A subsetOf relation records inclusion, including rounded totals, and should never trigger addition across records.
+
+IDs are permanent. Append new IDs without renumbering. Run `python3 research/check.py` from the repository root to check the registers and index. Use `python3 research/check.py --write-index` to refresh the [officer index](../commanders/index.md) after edits.

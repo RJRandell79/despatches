@@ -4,14 +4,14 @@ Initial research questions from the project scoping discussion. These are open q
 
 | ID | Question | State | Evidence needed |
 | --- | --- | --- | --- |
-| U001 | French army strength and counting definitions | Open | Comparable returns and modern reconstructions |
-| U002 | Russian army strength and counting definitions | Open | Comparable returns, militia inclusion criteria |
-| U003 | Militia strength and classification | Open | Militia returns and documentary context |
+| U001 | French army strength and counting definitions | In review | [STR-001 to STR-009](armies/strength.md) · Match returns and expected personnel |
+| U002 | Russian army strength and counting definitions | In review | [STR-010 to STR-016 and STR-027](armies/strength.md) · Verify the 1997 compilation’s scope |
+| U003 | Militia strength and classification | In review | [STR-017 to STR-026](armies/strength.md) · Match duties, detachments and rolls |
 | U004 | Historical interpretation of Shevardino Redoubt | Open | Contemporary plans and accounts |
 | U005 | Earthwork dimensions and reconstruction status | Open | Engineering surveys and archaeological evidence |
 | U006 | Historical bridge and crossing classification | Open | Cartography, engineering records and accounts |
 | U007 | Extent and character of 1812 woodland | Open | Historical landscape surveys |
-| U008 | Identity of acting formation commanders | Open | Appointment records and competing accounts |
+| U008 | Identity of acting formation commanders | In review | [Command cases](commanders/README.md) · Resolve rival assertions against original documents |
 | U009 | Evidence concerning Napoleon's health | Open | Medical and contemporary documentary evidence |
 | U010 | Competing interpretations of Kutuzov's intentions | Open | Correspondence and scholarly interpretations |
 | U011 | Reliability of retrospective memoirs | Open | Comparison with contemporary documents |
