@@ -1271,12 +1271,16 @@
     "formationId": "RU",
     "title": "Commander-in-chief",
     "appointmentType": "listed",
-    "attestedDate": null,
+    "attestedDate": "1812-09-07",
     "confidence": "probable",
     "evidence": [
       {
         "sourceId": "SRC-OOB-RU-001",
         "locator": "Combined Russian armies / Main headquarters, commander-in-chief"
+      },
+      {
+        "sourceId": "SRC-BAT-004",
+        "locator": "PDF p. 4, Tatarinovo, Gorki and the headquarters staff"
       }
     ]
   },
@@ -1286,12 +1290,16 @@
     "formationId": "R1",
     "title": "Commander",
     "appointmentType": "listed",
-    "attestedDate": null,
+    "attestedDate": "1812-09-07",
     "confidence": "probable",
     "evidence": [
       {
         "sourceId": "SRC-OOB-RU-001",
         "locator": "Combined Russian armies / 1st Western Army / Tolly"
+      },
+      {
+        "sourceId": "SRC-BIO-018",
+        "locator": "Borodino, centre and right"
       }
     ]
   },
@@ -1301,12 +1309,16 @@
     "formationId": "R2",
     "title": "Commander",
     "appointmentType": "listed",
-    "attestedDate": null,
+    "attestedDate": "1812-09-07",
     "confidence": "probable",
     "evidence": [
       {
         "sourceId": "SRC-OOB-RU-001",
         "locator": "Combined Russian armies / 2nd Western Army / Bagration"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 114–116, counterattack and wound"
       }
     ]
   },
@@ -1376,12 +1388,16 @@
     "formationId": "R-VI",
     "title": "Commander",
     "appointmentType": "listed",
-    "attestedDate": null,
+    "attestedDate": "1812-09-07",
     "confidence": "probable",
     "evidence": [
       {
         "sourceId": "SRC-OOB-RU-001",
         "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / Dokhturov"
+      },
+      {
+        "sourceId": "SRC-BAT-002",
+        "locator": "PDF p. 9, Dokhturov’s remit and letter, notes 51–52"
       }
     ]
   },
@@ -1391,12 +1407,16 @@
     "formationId": "R-VII",
     "title": "Commander",
     "appointmentType": "listed",
-    "attestedDate": null,
+    "attestedDate": "1812-09-07",
     "confidence": "probable",
     "evidence": [
       {
         "sourceId": "SRC-OOB-RU-001",
         "locator": "Combined Russian armies / 2nd Western Army / VII Infantry Corps / Raevsky"
+      },
+      {
+        "sourceId": "SRC-DOC-RU-004",
+        "locator": "No. 280, deployment, counterattack and relief by Likhachev"
       }
     ]
   },
@@ -2479,8 +2499,13 @@
       {
         "sourceId": "SRC-OOB-RU-001",
         "locator": "Combined Russian armies / 2nd Western Army / note 106"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 119–120, interim leadership and Dokhturov’s arrival"
       }
-    ]
+    ],
+    "predecessorAppointmentId": "APT-0086"
   },
   {
     "id": "APT-0165",
@@ -2494,6 +2519,10 @@
       {
         "sourceId": "SRC-OOB-RU-001",
         "locator": "Combined Russian armies / 2nd Western Army / note 106"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 119–120, interim leadership and Dokhturov’s arrival"
       }
     ]
   },
@@ -2509,8 +2538,13 @@
       {
         "sourceId": "SRC-OOB-RU-001",
         "locator": "Combined Russian armies / 2nd Western Army / notes 68 and 106"
+      },
+      {
+        "sourceId": "SRC-BAT-002",
+        "locator": "PDF p. 9, Dokhturov’s remit and letter, notes 51–52"
       }
-    ]
+    ],
+    "predecessorAppointmentId": "APT-0164"
   },
   {
     "id": "APT-0167",
@@ -2525,7 +2559,8 @@
         "sourceId": "SRC-OOB-RU-001",
         "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / note 68 continuation"
       }
-    ]
+    ],
+    "predecessorAppointmentId": "APT-0091"
   },
   {
     "id": "APT-0168",

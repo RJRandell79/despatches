@@ -16,7 +16,7 @@ The hierarchy is partial and organisational. A parent may represent the nearest 
 
 ## Reading the records
 
-Where a biography exists, the person’s profile path is relative to the commanders directory. Birth and death years describe the individual’s lifetime. The [French profiles](../commanders/french/README.md) distinguish later honours from distinctions held during the study period.
+Where a biography exists, the person’s profile path is relative to the commanders directory. Birth and death years describe the individual’s lifetime. When birthYearClaims is present, birthYear is the working year for display. Each candidate year has a source ID and locator. Preserve the alternatives when exporting a profile. See the [Russian command study](../commanders/russian/README.md) and U017. The [French profiles](../commanders/french/README.md) distinguish later honours from distinctions held during the study period.
 
 A predecessorAppointmentId links successive holders of the same formation command. It establishes sequence only. Caulaincourt’s July headquarters appointment supplies background to his September service. Dated responsibilities identify reported actions on a particular day.
 

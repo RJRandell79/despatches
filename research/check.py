@@ -58,6 +58,13 @@ for key, person in people.items():
     profiles.add(path)
     body = path.read_text(encoding='utf-8')
     require(f'[{key}](../index.md)' in body, key)
+    alternatives = person.get('birthYearClaims', [])
+    if alternatives:
+        distinct = {item['year'] for item in alternatives}
+        require(len(distinct) >= 2 and person['birthYear'] in distinct, key)
+        for item in alternatives:
+            require(item['sourceId'] in person['sourceIds'] and item['locator'].strip(), key)
+            require(item['year'] < person['deathYear'], key)
     years = f"({person['birthYear']}–{person['deathYear']})"
     require(years in body.splitlines()[0], key)
     refs = set(re.findall(r'\bSRC-[A-Z0-9-]+', body))
@@ -78,6 +85,14 @@ for key, post in posts.items():
         previous = posts[post['predecessorAppointmentId']]
         require(previous['formationId'] == post['formationId'], key)
         require(previous['commanderId'] != post['commanderId'], key)
+        require(previous['appointmentType'] != 'appointment-only', key)
+        seen = {key}
+        while True:
+            require(previous['id'] not in seen, key)
+            seen.add(previous['id'])
+            if 'predecessorAppointmentId' not in previous:
+                break
+            previous = posts[previous['predecessorAppointmentId']]
     by_person[person['id']].append(post)
 require(by_person.keys() == people.keys(), 'unlinked person')
 for key, duty in duties.items():

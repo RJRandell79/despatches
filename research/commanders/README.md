@@ -21,7 +21,7 @@ Start with the [individual index](index.md). This first pass covers 201 named pe
 
 **Overlapping command.** The Russian roster assigns the II and III Reserve Cavalry Corps to Korf during Pahlen’s absence. Creitz’s memoir claim competes with that reading, and Dorokhov had a grouping of two brigades (notes 88, 93–95 and 97). U008 remains open. Selecting a single name by seniority would lose the disagreement.
 
-**Succession.** The Second Western Army records distinguish Bagration’s appointment, Konovnitsyn’s interim responsibility, Alexander of Württemberg’s appointment and Dokhturov’s effective succession. The source supports different kinds of evidence for each. It also identifies Kaptsevich’s additional corps responsibility (notes 23, 68 and 106). The records identify no precise handover times.
+**Succession.** The [Russian command study](russian/README.md) follows the testimony of Raevsky, Dokhturov and Uvarov. The Second Western Army records distinguish Bagration’s appointment, Konovnitsyn’s interim responsibility, Alexander of Württemberg’s appointment and Dokhturov’s effective succession. The source supports different kinds of evidence for each. It also identifies Kaptsevich’s additional corps responsibility (notes 23, 68 and 106). The records identify no precise handover times.
 
 **French and allied records.** The 3rd Division entry lists Gérard against a brigade as well as the division. Note 6 assigns nominal brigade command to Teullé. In V Corps the divisional and brigade entries for Krasiński disagree on grade, and note 17 credits Blumer with brigade leadership. The alternative grade is retained on the appointment (SRC-OOB-FR-001). Poniatowski’s French marshalship dates to 1813 (SRC-BIO-002).
 

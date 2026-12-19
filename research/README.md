@@ -8,6 +8,8 @@ The Battle of Borodino, including the preliminary engagement at Shevardino, 5–
 
 The [three-day comparison](armies/strength.md) separates 5, 6 and 7 September. The [individual register](commanders/index.md) covers 201 named people across both armies, including staff and militia officeholders. Its [case studies](commanders/README.md) explain how responsibility could differ from an officer’s appointment.
 
+The [French](commanders/french/README.md) and [Russian](commanders/russian/README.md) profiles trace ten officers through the command decisions, including the Guard request and the transfer of the Russian left wing.
+
 ## Workstreams
 
 | Stage | Objective | Deliverable | Status |
@@ -15,7 +17,7 @@ The [three-day comparison](armies/strength.md) separates 5, 6 and 7 September. T
 | 1 | Gather and catalogue sources | Bibliography, source registry | In progress |
 | 2 | Establish the two armies | Hierarchical orders of battle | In progress |
 | 3 | Identify commanders and appointments | Biographical register | In progress |
-| 4 | Reconstruct historical geography | Gazetteer and geographic data | Not started |
+| 4 | Reconstruct historical geography | Gazetteer and geographic data | In progress |
 | 5 | Research fortifications and crossings | Feature catalogue | Not started |
 | 6 | Reconcile competing accounts | Evidence and uncertainty register | U001–U003 and U008 in review |
 | 7 | Validate the historical baseline | Reviewed, versioned dataset | Not started |

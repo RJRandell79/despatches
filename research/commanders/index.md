@@ -127,7 +127,7 @@ See [coverage and interpretation](README.md). Names include partial identificati
 | PER-0153 | Chelishev | Colonel | R-MD6 · Regimental commander (listed) |
 | PER-0133 | Christian Trousson I | Lieutenant general | R1 · Chief of engineers (listed) |
 | PER-0113 | Cyprian Creitz | Colonel | R-C3B2 · Commander (listed) / R-C3 · Corps commander (claimed) |
-| PER-0087 | Dmitri Dokhturov | General of infantry | R-VI · Commander (listed) / R2 · Army commander (succeeding) |
+| PER-0087 | [Dmitri Dokhturov](russian/dmitri-dokhturov.md) | General of infantry | R-VI · Commander (listed) / R2 · Army commander (succeeding) |
 | PER-0168 | Dmitri Glinka | Major | R-S06 · District contingent head (listed) |
 | PER-0142 | Dmitri Golitsyn V | Lieutenant general | R2 · Army cavalry commander (listed) / R2 · Cuirassier oversight (concurrent) |
 | PER-0177 | Dmitri Lyapunov IV | Colonel | R-07B1 · Commander (listed) / R-07P · Regimental listing (listed) |
@@ -159,9 +159,9 @@ See [coverage and interpretation](README.md). Names include partial identificati
 | PER-0127 | Karl Wilhelm Toll | Colonel | RU · Assistant quartermaster-general (listed) / R1 · Quartermaster-general (nominal) |
 | PER-0123 | Leontii Bennigsen | General of cavalry | RU · Acting chief of staff (acting) |
 | PER-0108 | Matvei Platov | General of cavalry | R-IR1 · Commander (listed) |
-| PER-0081 | Mikhail Barclay de Tolly | General of infantry | R1 · Commander (listed) |
+| PER-0081 | [Mikhail Barclay de Tolly](russian/mikhail-barclay-de-tolly.md) | General of infantry | R1 · Commander (listed) |
 | PER-0089 | Mikhail Borozdin I | Lieutenant general | R-VIII · Commander (listed) |
-| PER-0080 | Mikhail Golenishchev-Kutuzov | General of infantry | RU · Commander-in-chief (listed) |
+| PER-0080 | [Mikhail Golenishchev-Kutuzov](russian/mikhail-kutuzov.md) | General of infantry, Prince | RU · Commander-in-chief (listed) |
 | PER-0140 | Mikhail Khomentovsky II | Lieutenant colonel | R2 · Acting quartermaster-general (acting) |
 | PER-0129 | Mikhail Levitsky | Major general | RU · Acting military police chief (acting) |
 | PER-0143 | Mikhail Miloradovich | General | R1 · Wing command (concurrent) |
@@ -181,7 +181,7 @@ See [coverage and interpretation](README.md). Names include partial identificati
 | PER-0086 | Nikolai Lavrov | Lieutenant general | R-V · Corps commander (acting) / R-GD · Division commander (concurrent) |
 | PER-0111 | Nikolai Lebedev | Lieutenant general | R-SMO · Commander (listed) |
 | PER-0150 | Nikolai Obreskov | Major general | R-MD4 · Regimental chef (chef) |
-| PER-0088 | Nikolai Raevsky | Lieutenant general | R-VII · Commander (listed) |
+| PER-0088 | [Nikolai Raevsky](russian/nikolai-raevsky.md) | Lieutenant general | R-VII · Commander (listed) |
 | PER-0084 | Nikolai Tuchkov I | Lieutenant general | R-III · Commander (listed) |
 | PER-0175 | Obolensky | Colonel | R-MD4 · Detached battalion leader (listed) |
 | PER-0128 | Paisii Kaisarov | Colonel | RU · Duty officer (listed) |
@@ -191,7 +191,7 @@ See [coverage and interpretation](README.md). Names include partial identificati
 | PER-0092 | Pavel Stroganov | Major general | R-G1 · Commander (listed) / R-III · Replacement corps commander (succeeding) |
 | PER-0144 | Peter von der Pahlen III | Lieutenant general | R-C3 · Original commander (absent) |
 | PER-0176 | Posnikov | Major | R-MJ3 · Detached battalion leader (listed) |
-| PER-0082 | Pyotr Bagration | General of infantry | R2 · Commander (listed) |
+| PER-0082 | [Pyotr Bagration](russian/pyotr-bagration.md) | General of infantry, Prince | R2 · Commander (listed) |
 | PER-0181 | Pyotr Eding | Major | R-07S · Acting commander (acting) |
 | PER-0124 | Pyotr Ivashev | Major general | RU · Chief of engineers (listed) |
 | PER-0096 | Pyotr Kaptsevich | Lieutenant general of artillery | R-07 · Commander (listed) / R-VI · Corps commander (succeeding) |

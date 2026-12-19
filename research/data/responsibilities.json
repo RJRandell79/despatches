@@ -2784,5 +2784,187 @@
       }
     ],
     "uncertaintyId": "U015"
+  },
+  {
+    "id": "DUT-0212",
+    "appointmentId": "APT-0084",
+    "scope": "Went from Tatarinovo to observe the Shevardino action.",
+    "basis": "reported",
+    "attestedDate": "1812-09-05",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BAT-004",
+        "locator": "PDF p. 4, Tatarinovo, Gorki and the headquarters staff"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0213",
+    "appointmentId": "APT-0084",
+    "scope": "Moved to Gorki for the night before battle. The main headquarters staff remained at Tatarinovo.",
+    "basis": "reported",
+    "attestedDate": "1812-09-06",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BAT-004",
+        "locator": "PDF p. 4, Tatarinovo, Gorki and the headquarters staff"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0214",
+    "appointmentId": "APT-0084",
+    "scope": "Issued instructions to Uvarov during the battle.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-DOC-RU-006",
+        "locator": "First and final paragraphs on instructions"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0215",
+    "appointmentId": "APT-0084",
+    "scope": "Considered renewed action before the withdrawal. Raevsky recalls being sent with a verbal message for Dokhturov.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-DOC-RU-005",
+        "locator": "1962 edition pp. 380–382, Semeyonovskoye, Likhachev and message to Dokhturov"
+      },
+      {
+        "sourceId": "SRC-BAT-003",
+        "locator": "PDF pp. 22–24, withdrawal disposition and reports"
+      }
+    ],
+    "uncertaintyId": "U010"
+  },
+  {
+    "id": "DUT-0216",
+    "appointmentId": "APT-0085",
+    "scope": "Directed First Army operations on the right and in the centre. Uvarov reports receiving instructions from both army and overall command.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-DOC-RU-006",
+        "locator": "First and final paragraphs on instructions"
+      },
+      {
+        "sourceId": "SRC-BIO-018",
+        "locator": "Borodino and Fili paragraphs"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0217",
+    "appointmentId": "APT-0086",
+    "scope": "Directed the left wing at the flèches until wounded during a counterattack.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 114–117, alternative chronologies and evacuation"
+      }
+    ],
+    "uncertaintyId": "U016"
+  },
+  {
+    "id": "DUT-0218",
+    "appointmentId": "APT-0091",
+    "scope": "Directed First Western Army troops in the centre. Raevsky’s VII Corps remained under the Second Army.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BAT-002",
+        "locator": "PDF p. 9, Dokhturov’s remit and letter, notes 51–52"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0219",
+    "appointmentId": "APT-0166",
+    "scope": "Reorganised the left wing and requested reinforcements after assuming Second Army command.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BAT-002",
+        "locator": "PDF p. 9, Dokhturov’s remit and letter, notes 51–52"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 119–120, interim leadership and Dokhturov’s arrival"
+      },
+      {
+        "sourceId": "SRC-DOC-RU-005",
+        "locator": "1962 edition pp. 380–382, Semeyonovskoye, Likhachev and message to Dokhturov"
+      }
+    ],
+    "uncertaintyId": "U008"
+  },
+  {
+    "id": "DUT-0220",
+    "appointmentId": "APT-0092",
+    "scope": "Organised the defence at the mound and directed troops during the Russian recapture of the redoubt.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-DOC-RU-004",
+        "locator": "No. 280, deployment, counterattack and relief by Likhachev"
+      },
+      {
+        "sourceId": "SRC-DOC-RU-005",
+        "locator": "1962 edition pp. 380–382, Semeyonovskoye, Likhachev and message to Dokhturov"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0221",
+    "appointmentId": "APT-0092",
+    "scope": "After his corps dispersed, undertook to carry Kutuzov’s oral message to Dokhturov. Delivery time unknown.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-DOC-RU-005",
+        "locator": "1962 edition pp. 380–382, Semeyonovskoye, Likhachev and message to Dokhturov"
+      }
+    ],
+    "uncertaintyId": "U010"
+  },
+  {
+    "id": "DUT-0222",
+    "appointmentId": "APT-0102",
+    "scope": "Took charge of the Great Redoubt after the earlier defence by Raevsky’s troops. Exact transfer time uncertain.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-DOC-RU-004",
+        "locator": "Report no. 280, paragraph on the subsequent actions of VII Corps"
+      },
+      {
+        "sourceId": "SRC-DOC-RU-005",
+        "locator": "Raevsky’s return from Semeyonovskoye"
+      }
+    ]
   }
 ]

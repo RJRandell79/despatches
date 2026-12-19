@@ -1827,7 +1827,9 @@
     "name": "Mikhail Golenishchev-Kutuzov",
     "aliases": [
       "Mikhail Kutuzov",
-      "Михаил Кутузов"
+      "Михаил Кутузов",
+      "Михаил Илларионович Голенищев-Кутузов",
+      "Михаил Илларионович Кутузов"
     ],
     "side": "Russian armies",
     "nationality": null,
@@ -1839,7 +1841,9 @@
       }
     ],
     "rank": "General of infantry",
-    "dignities": [],
+    "dignities": [
+      "Prince"
+    ],
     "evidence": [
       {
         "sourceId": "SRC-OOB-RU-001",
@@ -1848,19 +1852,53 @@
       {
         "sourceId": "SRC-BIO-005",
         "locator": "September 1812 promotion"
+      },
+      {
+        "sourceId": "SRC-BIO-017",
+        "locator": "Career and death at Bunzlau"
+      },
+      {
+        "sourceId": "SRC-BAT-004",
+        "locator": "PDF p. 4, title used for Kutuzov at Gorki"
       }
     ],
     "sourceIds": [
       "SRC-OOB-RU-001",
-      "SRC-BIO-005"
+      "SRC-BIO-005",
+      "SRC-BIO-016",
+      "SRC-BIO-017",
+      "SRC-BIO-027",
+      "SRC-BAT-002",
+      "SRC-BAT-004",
+      "SRC-DOC-RU-006",
+      "SRC-DOC-RU-005",
+      "SRC-BAT-003",
+      "SRC-BOOK-001"
     ],
-    "personType": "military or staff record"
+    "personType": "military or staff record",
+    "profile": "russian/mikhail-kutuzov.md",
+    "birthYear": 1747,
+    "deathYear": 1813,
+    "birthYearClaims": [
+      {
+        "year": 1747,
+        "sourceId": "SRC-BIO-016",
+        "locator": "1759 petition and age at registration"
+      },
+      {
+        "year": 1745,
+        "sourceId": "SRC-BIO-017",
+        "locator": "Opening paragraphs, 1813 biography and tomb inscription"
+      }
+    ]
   },
   {
     "id": "PER-0081",
     "name": "Mikhail Barclay de Tolly",
     "aliases": [
-      "Michael Andreas Barclay de Tolly"
+      "Michael Andreas Barclay de Tolly",
+      "Михаил Богданович Барклай-де-Толли",
+      "Michael Barclay de Tolly"
     ],
     "side": "Russian armies",
     "nationality": null,
@@ -1877,20 +1915,60 @@
       {
         "sourceId": "SRC-OOB-RU-001",
         "locator": "Combined Russian armies / 1st Western Army / Tolly"
+      },
+      {
+        "sourceId": "SRC-BIO-018",
+        "locator": "Heading and opening biographical dates"
       }
     ],
     "sourceIds": [
       "SRC-OOB-RU-001",
-      "SRC-BIO-004"
+      "SRC-BIO-004",
+      "SRC-BIO-019",
+      "SRC-BIO-018",
+      "SRC-BAT-002",
+      "SRC-DOC-RU-006",
+      "SRC-DOC-RU-005"
     ],
-    "personType": "military or staff record"
+    "personType": "military or staff record",
+    "profile": "russian/mikhail-barclay-de-tolly.md",
+    "birthYear": 1757,
+    "deathYear": 1818,
+    "birthYearClaims": [
+      {
+        "year": 1757,
+        "sourceId": "SRC-BIO-004",
+        "locator": "Opening paragraph"
+      },
+      {
+        "year": 1761,
+        "sourceId": "SRC-BIO-019",
+        "locator": "Opening date"
+      },
+      {
+        "year": 1755,
+        "sourceId": "SRC-BIO-018",
+        "locator": "Opening list of alternatives"
+      },
+      {
+        "year": 1756,
+        "sourceId": "SRC-BIO-018",
+        "locator": "Opening list of alternatives"
+      },
+      {
+        "year": 1759,
+        "sourceId": "SRC-BIO-018",
+        "locator": "Opening list of alternatives"
+      }
+    ]
   },
   {
     "id": "PER-0082",
     "name": "Pyotr Bagration",
     "aliases": [
       "Peter Bagration",
-      "Пётр Багратион"
+      "Пётр Багратион",
+      "Пётр Иванович Багратион"
     ],
     "side": "Russian armies",
     "nationality": null,
@@ -1902,18 +1980,34 @@
       }
     ],
     "rank": "General of infantry",
-    "dignities": [],
+    "dignities": [
+      "Prince"
+    ],
     "evidence": [
       {
         "sourceId": "SRC-OOB-RU-001",
         "locator": "Combined Russian armies / 2nd Western Army / Bagration"
+      },
+      {
+        "sourceId": "SRC-BIO-003",
+        "locator": "Heading and closing paragraph on death at Simy"
+      },
+      {
+        "sourceId": "SRC-BIO-025",
+        "locator": "PDF p. 8, Saint-Priest’s report naming Prince Bagration"
       }
     ],
     "sourceIds": [
       "SRC-OOB-RU-001",
-      "SRC-BIO-003"
+      "SRC-BIO-003",
+      "SRC-BOOK-001",
+      "SRC-BIO-025",
+      "SRC-BIO-026"
     ],
-    "personType": "military or staff record"
+    "personType": "military or staff record",
+    "profile": "russian/pyotr-bagration.md",
+    "birthYear": 1765,
+    "deathYear": 1812
   },
   {
     "id": "PER-0083",
@@ -1998,44 +2092,101 @@
   {
     "id": "PER-0087",
     "name": "Dmitri Dokhturov",
-    "aliases": [],
+    "aliases": [
+      "Дмитрий Сергеевич Дохтуров",
+      "Dmitry Dokhturov"
+    ],
     "side": "Russian armies",
     "nationality": null,
-    "identityEvidence": [],
+    "identityEvidence": [
+      {
+        "sourceId": "SRC-BIO-020",
+        "locator": "Opening dates and 1812 command",
+        "kind": "service",
+        "description": "Russian imperial service"
+      }
+    ],
     "rank": "General of infantry",
     "dignities": [],
     "evidence": [
       {
         "sourceId": "SRC-OOB-RU-001",
         "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / Dokhturov"
+      },
+      {
+        "sourceId": "SRC-BIO-020",
+        "locator": "Opening dates and 1812 command"
       }
     ],
     "sourceIds": [
-      "SRC-OOB-RU-001"
+      "SRC-OOB-RU-001",
+      "SRC-BIO-020",
+      "SRC-BIO-021",
+      "SRC-BIO-022",
+      "SRC-BAT-002",
+      "SRC-BOOK-001",
+      "SRC-DOC-RU-005"
     ],
-    "personType": "military or staff record"
+    "personType": "military or staff record",
+    "profile": "russian/dmitri-dokhturov.md",
+    "birthYear": 1759,
+    "deathYear": 1816,
+    "birthYearClaims": [
+      {
+        "year": 1759,
+        "sourceId": "SRC-BIO-020",
+        "locator": "Entry heading and opening dates"
+      },
+      {
+        "year": 1756,
+        "sourceId": "SRC-BIO-021",
+        "locator": "Portrait catalogue title"
+      }
+    ]
   },
   {
     "id": "PER-0088",
     "name": "Nikolai Raevsky",
     "aliases": [
-      "Nikolay Rayevsky"
+      "Nikolay Rayevsky",
+      "Николай Николаевич Раевский",
+      "Nikolay Raevsky",
+      "Nikolai Rayevsky"
     ],
     "side": "Russian armies",
     "nationality": null,
-    "identityEvidence": [],
+    "identityEvidence": [
+      {
+        "sourceId": "SRC-BIO-023",
+        "locator": "Birth, 1808 promotion and death in 1829",
+        "kind": "service",
+        "description": "Russian imperial service"
+      }
+    ],
     "rank": "Lieutenant general",
     "dignities": [],
     "evidence": [
       {
         "sourceId": "SRC-OOB-RU-001",
         "locator": "Combined Russian armies / 2nd Western Army / VII Infantry Corps / Raevsky"
+      },
+      {
+        "sourceId": "SRC-BIO-023",
+        "locator": "Birth, 1808 promotion and death in 1829"
       }
     ],
     "sourceIds": [
-      "SRC-OOB-RU-001"
+      "SRC-OOB-RU-001",
+      "SRC-BIO-023",
+      "SRC-BIO-024",
+      "SRC-DOC-RU-004",
+      "SRC-DOC-RU-005",
+      "SRC-BIO-028"
     ],
-    "personType": "military or staff record"
+    "personType": "military or staff record",
+    "profile": "russian/nikolai-raevsky.md",
+    "birthYear": 1771,
+    "deathYear": 1829
   },
   {
     "id": "PER-0089",

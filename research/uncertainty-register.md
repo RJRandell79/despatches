@@ -13,12 +13,16 @@ Initial research questions from the project scoping discussion. These are open q
 | U007 | Extent and character of 1812 woodland | Open | Historical landscape surveys |
 | U008 | Identity of acting formation commanders | In review | [Command cases](commanders/README.md) · Resolve rival assertions against original documents |
 | U009 | Evidence concerning Napoleon's health | In review | [Reported symptoms](commanders/french/napoleon-bonaparte.md) · Compare dated medical testimony with retrospective accounts before inferring causation |
-| U010 | Competing interpretations of Kutuzov's intentions | Open | Correspondence and scholarly interpretations |
-| U011 | Reliability of retrospective memoirs | Open | Comparison with contemporary documents |
+| U010 | Competing interpretations of Kutuzov's intentions | In review | [Kutuzov](commanders/russian/mikhail-kutuzov.md) · Compare Raevsky’s oral commission and the signed withdrawal disposition |
+| U011 | Reliability of retrospective memoirs | In review | [Raevsky](commanders/russian/nikolai-raevsky.md) · Compare report no. 280 with his notes. Check the sons’ individual service separately from the Saltanovka story |
 | U012 | Battalion-level personnel totals | Open | Dated unit returns |
 | U013 | Weather and ground conditions | Open | Contemporary descriptions |
 | U014 | Historical road alignment and condition | Open | Historical cartography and surveys |
 | U015 | Who entered and who secured the Great Redoubt? | In review | [Caulaincourt](commanders/french/auguste-de-caulaincourt.md) · Compare the 18th Bulletin with Saxon, Polish, French infantry and Russian testimony. Check the location and sequence of his death. |
+| U016 | When was Bagration wounded? | In review | [Competing chronologies](commanders/russian/pyotr-bagration.md) · Check the first assault on the redoubt, II Corps arrival and Dokhturov’s handover together |
+| U017 | Which birth years should be used for Kutuzov, Barclay and Dokhturov? | In review | Compare birthYearClaims in [people](data/commanders.json) with registers, service lists and genealogies. The display years are provisional |
+| U018 | How many horses did Barclay lose at Borodino? | In review | [Four or five](commanders/russian/mikhail-barclay-de-tolly.md) · Seek contemporary staff testimony and distinguish mounts hit, killed or replaced |
+| U019 | What treatment did Bagration decline? | In review | [Treatment history](commanders/russian/pyotr-bagration.md) · Compare the Moscow consultation with testimony specifically identifying a proposed amputation |
 
 ## Resolution template
 
