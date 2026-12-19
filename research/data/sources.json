@@ -1,0 +1,222 @@
+[
+  {
+    "id": "SRC-OOB-FR-001",
+    "author": "Alexander Mikaberidze",
+    "title": "The Battle of Borodino: French Order of Battle",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon-series.org/military-info/battles/1812/Russia/Borodino/Mikaberidze/OrdersofBattle/c_MikaberidzeOOB2.html",
+    "notes": "Initial French formation and officer catalogue; underlying references to be checked.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-OOB-RU-001",
+    "author": "Alexander Mikaberidze",
+    "title": "The Battle of Borodino: Order of Battle of the Russian Army",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon-series.org/military-info/battles/1812/Russia/Borodino/Mikaberidze/OrdersofBattle/c_MikaberidzeOOB1.html",
+    "notes": "Initial Russian formation and officer catalogue; review annotations and source references.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-OOB-RU-002",
+    "author": "George Nafziger",
+    "title": "Russian Order of Battle for Borodino, 5–7 September 1812",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon-series.org/nafzigger/812ICB.pdf",
+    "notes": "Independent comparison candidate; assess shared sources.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-OOB-FR-002",
+    "author": null,
+    "title": "French Numbered Infantry Regiments at Borodino, 5–7 September 1812",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon-series.org/military-info/battles/1812/Russia/Borodino/c_french1812.html",
+    "notes": "Regimental reference; verify attribution.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-OOB-RU-003",
+    "author": "Alexander Mikaberidze",
+    "title": "Russian Artillery on the Eve of the Battle of Borodino: Order-of-Battle",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon-series.org/military-info/organization/c_rusarty3.html",
+    "notes": "Specialist organisational reference.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-DOC-RU-001",
+    "author": null,
+    "title": "Бородино: Документы, письма, воспоминания (1962)",
+    "type": "primary-document-collection",
+    "language": "ru",
+    "url": "https://militera.lib.ru/docs/da/borodino/index.html",
+    "notes": "Digitised documentary collection; consult individual document references.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-DOC-RU-002",
+    "author": "Mikhail Kutuzov",
+    "title": "Report concerning Shevardino, 25 August 1812 (Old Style)",
+    "type": "primary-document",
+    "language": "ru",
+    "url": "https://docs.historyrussia.org/ru/nodes/511989",
+    "notes": "Archival catalogue and published document.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-DOC-RU-003",
+    "author": null,
+    "title": "Реляция о Бородинском сражении",
+    "type": "primary-document",
+    "language": "ru",
+    "url": "https://docs.historyrussia.org/ru/nodes/499682",
+    "notes": "Russian official account; verify edition and provenance.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-DOC-FR-001",
+    "author": "Napoleon Bonaparte / Fondation Napoléon (editor)",
+    "title": "Correspondance générale, Tome XII: La campagne de Russie 1812",
+    "type": "primary-document-collection",
+    "language": "fr",
+    "url": "https://fondationnapoleon.org/en/correspondance/volume-xii-la-campagne-de-russie-1812/",
+    "notes": "2012 modern edited collection; locate relevant individual letters.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-MAP-FR-001",
+    "author": "A. A. Paramonova; A. L. Alexandrovsky",
+    "title": "Историко-картографический анализ французского плана Бородинского поля 1812 года (2023)",
+    "type": "secondary-cartography",
+    "language": "ru",
+    "url": "https://heritage-institute.ru/?books=paramonova-a-a-aleksandrovskij-a-l-istoriko-kartograficheskij-analiz-franczuzskogo-plana-borodinskogo-polya-1812-goda-plan-pressa-shevrie-i-reno-m-institut-naslediya-2023",
+    "notes": "Study of the Pressat, Chevrier and Regnault survey; ISBN 978-5-86443-410-9.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-MAP-RU-001",
+    "author": "Karl Toll",
+    "title": "План сражения при селе Бородине (prepared 1814, published 1838)",
+    "type": "historical-cartography",
+    "language": "ru",
+    "url": "https://search.rsl.ru/ru/record/01005375291",
+    "notes": "Russian State Library, historical map catalogue.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-MAP-FR-002",
+    "author": null,
+    "title": "Carte de la bataille de Borodino, 1812",
+    "type": "historical-cartography",
+    "language": "fr",
+    "url": "https://www.servicehistorique.sga.defense.gouv.fr/les-tresors-du-shd/carte-de-la-bataille-de-borodino",
+    "notes": "Service historique de la Défense, Vincennes, GR 6 M LIII 385.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-MAP-EN-001",
+    "author": "Archibald Alison; Alexander Keith Johnston",
+    "title": "Battle of Borodino, 7 September 1812",
+    "type": "historical-cartography",
+    "language": "en",
+    "url": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~317694~90086545%3ABattle-of-Borodino%2C-7-September-181",
+    "notes": "David Rumsey Historical Map Collection; later comparative map.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-LAND-001",
+    "author": "UNESCO",
+    "title": "Cultural Landscape Prize: Laureate 2007",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://whc.unesco.org/en/culturallandscapesprize/2007/",
+    "notes": "Preservation context; distinguish 1812 features from later additions.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BOOK-001",
+    "author": "Alexander Mikaberidze",
+    "title": "The Battle of Borodino: Napoleon Against Kutuzov (2007)",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.pen-and-sword.co.uk/The-Battle-of-Borodino-Paperback/p/1443",
+    "notes": "Priority modern dedicated study.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BOOK-002",
+    "author": "Christopher Duffy",
+    "title": "Borodino and the War of 1812 (1972)",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://books.google.com/books/about/Borodino_and_the_War_of_1812.html?id=nwFoAAAAMAAJ",
+    "notes": "Earlier synthesis for comparison.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BOOK-003",
+    "author": "Alexander Mikaberidze",
+    "title": "Kutuzov: A Life in War and Peace (2022)",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://academic.oup.com/book/43775",
+    "notes": "Command biography and institutional context.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BOOK-004",
+    "author": "Carl von Clausewitz",
+    "title": "The Campaign of 1812 in Russia",
+    "type": "participant-account",
+    "language": "en",
+    "url": "https://catalogue.nli.ie/Record/vtls000161060",
+    "notes": "Catalogue of the 1843 English edition; assess retrospective perspective.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BOOK-005",
+    "author": "Dominic Lieven",
+    "title": "Russia Against Napoleon (2009)",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.penguin.co.uk/books/54322/russia-against-napoleon-by-dominic-lieven/9780141984605",
+    "notes": "Wider contextual history.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BIB-001",
+    "author": "Alexander Mikaberidze",
+    "title": "Russian Campaign of 1812, Oxford Bibliographies",
+    "type": "bibliography",
+    "language": "en",
+    "url": "https://academic.oup.com/reference/62399/reference-article-abstract/555374004",
+    "notes": "Further scholarly leads.",
+    "reviewStatus": "identified",
+    "rightsStatus": "not-assessed"
+  }
+]
