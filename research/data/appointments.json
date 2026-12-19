@@ -230,12 +230,24 @@
     "formationId": "GA-C2",
     "title": "Commander",
     "appointmentType": "listed",
-    "attestedDate": null,
+    "attestedDate": "1812-09-07",
     "confidence": "probable",
     "evidence": [
       {
         "sourceId": "SRC-OOB-FR-001",
         "locator": "Grande Armée / Cavalry Reserve / II Reserve Cavalry Corps / Montbrun"
+      },
+      {
+        "sourceId": "SRC-BIO-015",
+        "locator": "Caulincourt, 7 September and 18th Bulletin extract"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 171–172, replacement of Montbrun"
+      },
+      {
+        "sourceId": "SRC-BAT-001",
+        "locator": "7 September, II Reserve Cavalry Corps at the redoubt"
       }
     ]
   },
@@ -3444,5 +3456,49 @@
         "locator": "III Infantry Corps, notes 17 and 23"
       }
     ]
+  },
+  {
+    "id": "APT-0230",
+    "commanderId": "PER-0201",
+    "formationId": "GA",
+    "title": "Commandant du grand quartier général impérial",
+    "appointmentType": "listed",
+    "attestedDate": "1812-07-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BIO-015",
+        "locator": "Caulincourt, appointment of 7 July 1812"
+      },
+      {
+        "sourceId": "SRC-BIO-014",
+        "locator": "Russian campaign, headquarters command"
+      }
+    ]
+  },
+  {
+    "id": "APT-0231",
+    "commanderId": "PER-0201",
+    "formationId": "GA-C2",
+    "title": "Commander",
+    "appointmentType": "succeeding",
+    "attestedDate": "1812-09-07",
+    "predecessorAppointmentId": "APT-0016",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BIO-015",
+        "locator": "Caulincourt, 7 September and 18th Bulletin extract"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 171–172, replacement of Montbrun"
+      },
+      {
+        "sourceId": "SRC-BAT-001",
+        "locator": "7 September, II Reserve Cavalry Corps at the redoubt"
+      }
+    ],
+    "uncertaintyId": "U008"
   }
 ]

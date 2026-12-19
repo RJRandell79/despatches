@@ -16,6 +16,10 @@ The hierarchy is partial and organisational. A parent may represent the nearest 
 
 ## Reading the records
 
+Where a biography exists, the person’s profile path is relative to the commanders directory. Birth and death years describe the individual’s lifetime. The [French profiles](../commanders/french/README.md) distinguish later honours from distinctions held during the study period.
+
+A predecessorAppointmentId links successive holders of the same formation command. It establishes sequence only. Caulaincourt’s July headquarters appointment supplies background to his September service. Dated responsibilities identify reported actions on a particular day.
+
 Resolve a PER ID through every matching commanderId, then look up the appointmentId in responsibilities. Listed posts provide a starting point. Nominal, absent, chef and appointment-only records carry no presumption of effective control. Concurrent, acting, interim and succeeding roles can overlap. Claimed and contested records are alternatives. No appointment implies a continuous date range or physical presence.
 
 Reported and recalculated strength figures describe the source’s numbers. Confidence in recording a number is independent of how accurately it represents attendance. Components are additive only inside that record. A subsetOf relation records inclusion, including rounded totals, and should never trigger addition across records.

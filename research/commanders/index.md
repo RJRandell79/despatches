@@ -11,6 +11,7 @@ See [coverage and interpretation](README.md). Names include partial identificati
 | PER-0068 | Armand Charles Guilleminot | Général de brigade | GA-IV · Chief of staff (listed) |
 | PER-0042 | Armand Lebrun de La Houssaye | Général de division | GA-H6 · Commander (listed) |
 | PER-0071 | Auguste-Daniel Belliard | Général de division | GA-C · Chief of staff (listed) |
+| PER-0201 | [Auguste-Jean-Gabriel de Caulaincourt](french/auguste-de-caulaincourt.md) | Général de division, Comte de l’Empire | GA · Commandant du grand quartier général impérial (listed) / GA-C2 · Commander (succeeding) |
 | PER-0193 | Banko | Colonel | GA-IT2 · Commander (listed) |
 | PER-0185 | Beganski | Général de brigade | GA-18B1 · Commander (listed) |
 | PER-0045 | Blumer | Colonel | GA-16B1 · Commander (acting) / GA-16R3 · Regimental commander (listed) |
@@ -34,7 +35,7 @@ See [coverage and interpretation](README.md). Names include partial identificati
 | PER-0196 | Elbracht | Colonel | GA-BC3 · Commander (listed) |
 | PER-0017 | Emmanuel de Grouchy | Général de division | GA-C3 · Commander (listed) |
 | PER-0057 | Ernst von Hügel | Major general | GA-25W · Joint listing (listed) |
-| PER-0011 | Eugène de Beauharnais | Viceroy of Italy | GA-IV · Commander (listed) |
+| PER-0011 | [Eugène de Beauharnais](french/eugene-de-beauharnais.md) | Viceroy of Italy | GA-IV · Commander (listed) |
 | PER-0069 | Fiszer | Général de division | GA-V · Chief of staff (listed) |
 | PER-0065 | Flahaut | Colonel | GA · Aide-de-camp (listed) |
 | PER-0002 | François Joseph Lefebvre | Maréchal de l’Empire | GA-G-O · Commander (listed) |
@@ -62,16 +63,16 @@ See [coverage and interpretation](README.md). Names include partial identificati
 | PER-0064 | Lejeune | Colonel | GA · Aide-de-camp (listed) |
 | PER-0054 | Leyser | Colonel | GA-H7S · Commander (listed) |
 | PER-0058 | Louis-Alexandre Berthier | Maréchal de l’Empire | GA · Major-général (listed) |
-| PER-0009 | Louis-Nicolas Davout | Maréchal de l’Empire | GA-I · Commander (listed) |
+| PER-0009 | [Louis-Nicolas Davout](french/louis-nicolas-davout.md) | Maréchal de l’Empire, Duc d’Auerstädt, Prince d’Eckmühl | GA-I · Commander (listed) |
 | PER-0016 | Louis-Pierre Montbrun | Général de division | GA-C2 · Commander (listed) |
 | PER-0041 | Louis-Pierre-Aimé Chastel | Général de division | GA-L3 · Commander (listed) |
 | PER-0055 | Malachowski | Colonel | GA-H7P · Commander (listed) |
 | PER-0026 | Marchand | Général de division | GA-25 · Commander (listed) |
 | PER-0049 | Marko Šljivarić | Colonel | GA-13CR · Commander (listed) |
 | PER-0191 | Mathias Wiezbinski | Colonel | GA-18R12 · Commander (listed) |
-| PER-0010 | Michel Ney | Maréchal de l’Empire | GA-III · Commander (listed) |
+| PER-0010 | [Michel Ney](french/michel-ney.md) | Maréchal de l’Empire | GA-III · Commander (listed) |
 | PER-0019 | Morand | Général de division | GA-01 · Commander (listed) |
-| PER-0001 | Napoleon Bonaparte | Emperor of the French | GA · Commander-in-chief (listed) |
+| PER-0001 | [Napoleon Bonaparte](french/napoleon-bonaparte.md) | Emperor of the French | GA · Commander-in-chief (listed) |
 | PER-0072 | Ornano | Général de division | GA-IV · Corps cavalry commander (listed) |
 | PER-0184 | Paszkowski | Général de brigade | GA-16B2 · Commander (listed) |
 | PER-0039 | Pierre Watier | Général de division | GA-H2 · Commander (listed) |

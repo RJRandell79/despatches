@@ -27,7 +27,7 @@ The following sources were identified during project scoping. Their inclusion is
 
 ## Books and academic bibliography
 
-- **SRC-BOOK-001** — Alexander Mikaberidze. [The Battle of Borodino: Napoleon Against Kutuzov (2007)](https://www.pen-and-sword.co.uk/The-Battle-of-Borodino-Paperback/p/1443). Priority modern dedicated study.
+- **SRC-BOOK-001** — Alexander Mikaberidze. [The Battle of Borodino: Napoleon Against Kutuzov (2007)](https://www.pen-and-sword.co.uk/The-Battle-of-Borodino-Paperback/p/1443). 2010 reprint, ISBN 9781848844049. Selected passages on Napoleon’s health, the Guard, corps succession and conflicting accounts of the Great Redoubt. Page references follow the printed pagination.
 - **SRC-BOOK-002** — Christopher Duffy. [Borodino and the War of 1812 (1972)](https://books.google.com/books/about/Borodino_and_the_War_of_1812.html?id=nwFoAAAAMAAJ). Earlier synthesis for comparison.
 - **SRC-BOOK-003** — Alexander Mikaberidze. [Kutuzov: A Life in War and Peace (2022)](https://academic.oup.com/book/43775). Command biography and institutional context.
 - **SRC-BOOK-004** — Carl von Clausewitz. [The Campaign of 1812 in Russia](https://catalogue.nli.ie/Record/vtls000161060). Catalogue of the 1843 English edition; assess retrospective perspective.
@@ -55,3 +55,13 @@ These references have been checked for specific passages. The archive references
 - **SRC-LAW-001** — French Senate. [Sénatus-consulte organique du 28 floréal an XII (18 May 1804)](https://www.napoleon.org/histoire-des-2-empires/articles/senatus-consulte-organique-du-28-floreal-xii-18-mai-1804/). Article 48 on grand officers of the Empire.
 - **SRC-BIO-009** — Alexander Mikaberidze. [A Guide to the French Marshals — General Information](https://www.napoleon-series.org/research/biographies/c_marshalsindex1.html). Check dates of nomination against 1812.
 - **SRC-OFF-001** — Dmitry Tselorungo. [The Russian Officer Corps in 1812](https://www.napoleon-series.org/military-info/organization/c_russianofficers.html). Translated by Eman Vovsi. Army-wide personnel-file sample, not a list of Borodino participants.
+
+## French command profiles
+
+- **SRC-BIO-010** — Fondation Napoléon. [The life of Napoleon I](https://www.napoleon.org/en/young-historians/napodoc/chrono-consulat-1er-empire/). Major dates only. Introductory chronology.
+- **SRC-BIO-011** — Fondation Napoléon. [1769–1793. Napoleon Bonaparte’s early years](https://www.napoleon.org/en/history-of-the-two-empires/timelines/1769-1793-napoleon-bonapartes-early-years/). Corsican background and artillery service.
+- **SRC-BIO-012** — Fondation Napoléon. [Ney, Michel, duc d’Elchingen, prince de la Moskowa, 1769–1815](https://www.napoleon.org/histoire-des-2-empires/biographies/ney-michel-duc-delchingen-prince-de-la-moskowa-1769-1815-marechal/). Birth and early career. Compare the dates in SRC-BIO-007.
+- **SRC-BIO-013** — Fondation Napoléon. [Portrait of Eugène de Beauharnais](https://www.napoleon.org/en/history-of-the-two-empires/paintings/portrait-of-eugene-de-beauharnais/). Biographical text on his family, Italian office, IV Corps and later command.
+- **SRC-BIO-014** — Nathan D. Jensen. [Auguste Jean Gabriel de Caulaincourt (1777–1812)](https://www.frenchempire.net/biographies/caulaincourt2/). Family, grade and headquarters appointment. The First Corps wording conflicts with the II Corps evidence in SRC-BIO-015 and SRC-OOB-FR-001.
+- **SRC-BIO-015** — Biographie des célébrités militaires des armées de terre et de mer de 1789 à 1850. [Volume C, notice on Auguste de Caulincourt](https://fr.wikisource.org/wiki/Biographie_des_c%C3%A9l%C3%A9brit%C3%A9s_militaires_des_arm%C3%A9es_de_terre_et_de_mer_de_1789_%C3%A0_1850/C). Wikisource transcription. Includes an extract attributed to the 18th Bulletin. The bulletin and its quotation here count as a single tradition.
+- **SRC-BAT-001** — Napoléon & Empire. [Battle of Borodino](https://www.napoleon-empire.org/en/battles/borodino.php). Narrative for 5–7 September. Compare its account of the redoubt with SRC-BOOK-001, pp. 189–192.

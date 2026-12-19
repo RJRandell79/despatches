@@ -160,8 +160,8 @@
     "type": "secondary",
     "language": "en",
     "url": "https://www.pen-and-sword.co.uk/The-Battle-of-Borodino-Paperback/p/1443",
-    "notes": "Priority modern dedicated study.",
-    "reviewStatus": "identified",
+    "notes": "2010 reprint, ISBN 9781848844049. Selected passages on Napoleon’s health, the Guard, corps succession and conflicting accounts of the Great Redoubt. Page references follow the printed pagination.",
+    "reviewStatus": "extract-reviewed",
     "rightsStatus": "not-assessed"
   },
   {
@@ -403,6 +403,83 @@
     "language": "en",
     "url": "https://www.napoleon-series.org/military-info/organization/c_russianofficers.html",
     "notes": "Translated by Eman Vovsi. Army-wide personnel-file sample, not a list of Borodino participants.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BIO-010",
+    "author": "Fondation Napoléon",
+    "title": "The life of Napoleon I",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon.org/en/young-historians/napodoc/chrono-consulat-1er-empire/",
+    "notes": "Major dates only. Introductory chronology.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BIO-011",
+    "author": "Fondation Napoléon",
+    "title": "1769–1793. Napoleon Bonaparte’s early years",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon.org/en/history-of-the-two-empires/timelines/1769-1793-napoleon-bonapartes-early-years/",
+    "notes": "Corsican background and artillery service.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BIO-012",
+    "author": "Fondation Napoléon",
+    "title": "Ney, Michel, duc d’Elchingen, prince de la Moskowa, 1769–1815",
+    "type": "secondary",
+    "language": "fr",
+    "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/ney-michel-duc-delchingen-prince-de-la-moskowa-1769-1815-marechal/",
+    "notes": "Birth and early career. Compare the dates in SRC-BIO-007.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BIO-013",
+    "author": "Fondation Napoléon",
+    "title": "Portrait of Eugène de Beauharnais",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon.org/en/history-of-the-two-empires/paintings/portrait-of-eugene-de-beauharnais/",
+    "notes": "Biographical text on his family, Italian office, IV Corps and later command.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BIO-014",
+    "author": "Nathan D. Jensen",
+    "title": "Auguste Jean Gabriel de Caulaincourt (1777–1812)",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.frenchempire.net/biographies/caulaincourt2/",
+    "notes": "Family, grade and headquarters appointment. The First Corps wording conflicts with the II Corps evidence in SRC-BIO-015 and SRC-OOB-FR-001.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BIO-015",
+    "author": "Biographie des célébrités militaires des armées de terre et de mer de 1789 à 1850",
+    "title": "Volume C, notice on Auguste de Caulincourt",
+    "type": "secondary",
+    "language": "fr",
+    "url": "https://fr.wikisource.org/wiki/Biographie_des_c%C3%A9l%C3%A9brit%C3%A9s_militaires_des_arm%C3%A9es_de_terre_et_de_mer_de_1789_%C3%A0_1850/C",
+    "notes": "Wikisource transcription. Includes an extract attributed to the 18th Bulletin. The bulletin and its quotation here count as a single tradition.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BAT-001",
+    "author": "Napoléon & Empire",
+    "title": "Battle of Borodino",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon-empire.org/en/battles/borodino.php",
+    "notes": "Narrative for 5–7 September. Compare its account of the redoubt with SRC-BOOK-001, pp. 189–192.",
     "reviewStatus": "extract-reviewed",
     "rightsStatus": "not-assessed"
   }

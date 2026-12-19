@@ -2,10 +2,20 @@
   {
     "id": "PER-0001",
     "name": "Napoleon Bonaparte",
-    "aliases": [],
+    "aliases": [
+      "Napoléon Ier",
+      "Napoleon I"
+    ],
     "side": "Grande Armée",
     "nationality": null,
-    "identityEvidence": [],
+    "identityEvidence": [
+      {
+        "sourceId": "SRC-BIO-010",
+        "locator": "1769 and 1821 entries",
+        "kind": "birthplace",
+        "description": "Born in Ajaccio, Corsica"
+      }
+    ],
     "rank": null,
     "dignities": [
       "Emperor of the French"
@@ -14,12 +24,23 @@
       {
         "sourceId": "SRC-OOB-FR-001",
         "locator": "Grande Armée / Emperor Napoleon I"
+      },
+      {
+        "sourceId": "SRC-BIO-010",
+        "locator": "1769 and 1821 entries"
       }
     ],
     "sourceIds": [
-      "SRC-OOB-FR-001"
+      "SRC-OOB-FR-001",
+      "SRC-BIO-010",
+      "SRC-BOOK-001",
+      "SRC-BAT-001",
+      "SRC-BIO-011"
     ],
-    "personType": "sovereign commander"
+    "personType": "sovereign commander",
+    "birthYear": 1769,
+    "deathYear": 1821,
+    "profile": "french/napoleon-bonaparte.md"
   },
   {
     "id": "PER-0002",
@@ -229,7 +250,9 @@
     ],
     "rank": null,
     "dignities": [
-      "Maréchal de l’Empire"
+      "Maréchal de l’Empire",
+      "Duc d’Auerstädt",
+      "Prince d’Eckmühl"
     ],
     "evidence": [
       {
@@ -239,15 +262,24 @@
       {
         "sourceId": "SRC-BIO-009",
         "locator": "Nomination table, Davout"
+      },
+      {
+        "sourceId": "SRC-BIO-006",
+        "locator": "Heading and career, 1808–1809"
       }
     ],
     "sourceIds": [
       "SRC-OOB-FR-001",
       "SRC-BIO-006",
       "SRC-LAW-001",
-      "SRC-BIO-009"
+      "SRC-BIO-009",
+      "SRC-BOOK-001",
+      "SRC-BAT-001"
     ],
-    "personType": "military or staff record"
+    "personType": "military or staff record",
+    "birthYear": 1770,
+    "deathYear": 1823,
+    "profile": "french/louis-nicolas-davout.md"
   },
   {
     "id": "PER-0010",
@@ -266,6 +298,12 @@
         "locator": "Nomination table",
         "description": "French imperial marshalship",
         "kind": "national office"
+      },
+      {
+        "sourceId": "SRC-BIO-012",
+        "locator": "Heading and opening paragraph",
+        "kind": "birthplace",
+        "description": "Born in Sarrelouis in Lorraine"
       }
     ],
     "rank": null,
@@ -280,15 +318,25 @@
       {
         "sourceId": "SRC-BIO-009",
         "locator": "Nomination table, Ney"
+      },
+      {
+        "sourceId": "SRC-BIO-012",
+        "locator": "Heading and opening paragraph"
       }
     ],
     "sourceIds": [
       "SRC-OOB-FR-001",
       "SRC-BIO-007",
       "SRC-LAW-001",
-      "SRC-BIO-009"
+      "SRC-BIO-009",
+      "SRC-BIO-012",
+      "SRC-BOOK-001",
+      "SRC-BAT-001"
     ],
-    "personType": "military or staff record"
+    "personType": "military or staff record",
+    "birthYear": 1769,
+    "deathYear": 1815,
+    "profile": "french/michel-ney.md"
   },
   {
     "id": "PER-0011",
@@ -296,7 +344,14 @@
     "aliases": [],
     "side": "Grande Armée",
     "nationality": null,
-    "identityEvidence": [],
+    "identityEvidence": [
+      {
+        "sourceId": "SRC-BIO-013",
+        "locator": "Opening and closing biographical paragraphs",
+        "kind": "birthplace",
+        "description": "Born in Paris"
+      }
+    ],
     "rank": null,
     "dignities": [
       "Viceroy of Italy"
@@ -305,12 +360,22 @@
       {
         "sourceId": "SRC-OOB-FR-001",
         "locator": "Grande Armée / IV Corps / Beauharnais"
+      },
+      {
+        "sourceId": "SRC-BIO-013",
+        "locator": "Opening and closing biographical paragraphs"
       }
     ],
     "sourceIds": [
-      "SRC-OOB-FR-001"
+      "SRC-OOB-FR-001",
+      "SRC-BIO-013",
+      "SRC-BOOK-001",
+      "SRC-BAT-001"
     ],
-    "personType": "military or staff record"
+    "personType": "military or staff record",
+    "birthYear": 1781,
+    "deathYear": 1824,
+    "profile": "french/eugene-de-beauharnais.md"
   },
   {
     "id": "PER-0012",
@@ -4225,5 +4290,52 @@
       "SRC-OOB-RU-001"
     ],
     "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0201",
+    "name": "Auguste-Jean-Gabriel de Caulaincourt",
+    "aliases": [
+      "Auguste Jean Gabriel de Caulaincourt",
+      "Caulincourt"
+    ],
+    "side": "Grande Armée",
+    "nationality": null,
+    "identityEvidence": [
+      {
+        "sourceId": "SRC-BIO-014",
+        "locator": "Birth and death details",
+        "kind": "birthplace",
+        "description": "Born in Caulaincourt, Aisne"
+      }
+    ],
+    "rank": "Général de division",
+    "dignities": [
+      "Comte de l’Empire"
+    ],
+    "evidence": [
+      {
+        "sourceId": "SRC-BIO-015",
+        "locator": "Caulincourt, promotions and 1812 service"
+      },
+      {
+        "sourceId": "SRC-BIO-014",
+        "locator": "Career, 1809–1812"
+      },
+      {
+        "sourceId": "SRC-BIO-014",
+        "locator": "Birth and death details"
+      }
+    ],
+    "sourceIds": [
+      "SRC-BIO-015",
+      "SRC-BIO-014",
+      "SRC-BOOK-001",
+      "SRC-BAT-001",
+      "SRC-OOB-FR-001"
+    ],
+    "personType": "military or staff record",
+    "birthYear": 1777,
+    "deathYear": 1812,
+    "profile": "french/auguste-de-caulaincourt.md"
   }
 ]

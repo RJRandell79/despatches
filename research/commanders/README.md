@@ -1,6 +1,6 @@
 # Who held the post, and who did the work?
 
-Start with the [individual index](index.md). This first pass covers 200 named people, including staff, militia officeholders, and commanders recorded as absent. Each person has one stable ID. The roster is a starting point for checking identities, not a count of officers on the field. Some secondary sources provide only surnames or conflicting grades.
+Start with the [individual index](index.md). This first pass covers 201 named people, including staff, militia officeholders, and commanders recorded as absent. Each person has one stable ID. The roster is a starting point for checking identities, not a count of officers on the field. Some secondary sources provide only surnames or conflicting grades.
 
 ## Rank, appointment and responsibility
 
@@ -12,6 +12,8 @@ Start with the [individual index](index.md). This first pass covers 200 named pe
 | What authority or work is documented? | [Responsibilities](../data/responsibilities.json) | Vovsi documents the flow of personnel reports through Berthier’s staff (SRC-STR-FR-001, p. 41). A staff function by itself confers no command of a corps. |
 
 ## Cases to test against the records
+
+**Command during the action.** The [five French profiles](french/README.md) distinguish a headquarters post from Caulaincourt’s succession to Montbrun. The Guard request shows how officers asking for support, messengers, observers and the final decision-maker could report different things.
 
 **An appointment without a handover.** On 5 September Kostenetsky was appointed to the 2nd Brigade of the Russian 7th Division. The compiler credits Colonel Aigustov with continuing to lead it on the 7th (SRC-OOB-RU-001, note 70). Both records belong under R-07B2. The appointment provides no evidence of an actual transfer on the 6th. Aigustov also has a regimental entry.
 

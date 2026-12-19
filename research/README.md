@@ -6,7 +6,7 @@ The Battle of Borodino, including the preliminary engagement at Shevardino, 5–
 
 ## First results
 
-The [three-day comparison](armies/strength.md) separates 5, 6 and 7 September. The [individual register](commanders/index.md) covers 200 named people across both armies, including staff and militia officeholders. Its [case studies](commanders/README.md) explain how responsibility could differ from an officer’s appointment.
+The [three-day comparison](armies/strength.md) separates 5, 6 and 7 September. The [individual register](commanders/index.md) covers 201 named people across both armies, including staff and militia officeholders. Its [case studies](commanders/README.md) explain how responsibility could differ from an officer’s appointment.
 
 ## Workstreams
 

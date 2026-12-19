@@ -2647,5 +2647,142 @@
         "locator": "Kikin requests on 25–26 August OS, note 11"
       }
     ]
+  },
+  {
+    "id": "DUT-0204",
+    "appointmentId": "APT-0001",
+    "scope": "Weighed reports on the Russian line and withheld the main Guard infantry reserve.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 161–162, Belliard and Bessières"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0205",
+    "appointmentId": "APT-0009",
+    "scope": "Directed I Corps troops at the flèches and joined requests for the Guard.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BAT-001",
+        "locator": "7 September, Compans and Davout at the flèches"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 161–162, Belliard and Bessières"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0206",
+    "appointmentId": "APT-0010",
+    "scope": "Led III Corps troops in support at the flèches and joined requests for the Guard.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BAT-001",
+        "locator": "7 September, Ney reinforces Davout"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 161–162, Belliard and Bessières"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0207",
+    "appointmentId": "APT-0011",
+    "scope": "Directed operations at Borodino village and the Great Redoubt, including attached troops.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BAT-001",
+        "locator": "7 September, Delzons at Borodino"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "p. 192, infantry serving under the Viceroy"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0208",
+    "appointmentId": "APT-0014",
+    "scope": "Sent his chief of staff Belliard to request the Guard.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 161–162, Belliard and Bessières"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0209",
+    "appointmentId": "APT-0073",
+    "scope": "Conveyed the request to Napoleon and returned with a second assessment.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 161–162, Belliard and Bessières"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0210",
+    "appointmentId": "APT-0004",
+    "scope": "Reported to Napoleon that Russian troops were taking up a second position.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 161–162, Belliard and Bessières"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0211",
+    "appointmentId": "APT-0231",
+    "scope": "Led cavalry in the assault on the Great Redoubt after replacing Montbrun. The order of entry is disputed.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BIO-015",
+        "locator": "Caulincourt, 7 September and 18th Bulletin extract"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 171–172, replacement of Montbrun"
+      },
+      {
+        "sourceId": "SRC-BAT-001",
+        "locator": "7 September, II Reserve Cavalry Corps at the redoubt"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 189–192, rival accounts"
+      }
+    ],
+    "uncertaintyId": "U015"
   }
 ]

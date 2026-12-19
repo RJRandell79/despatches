@@ -1,6 +1,7 @@
 """Check the historical registers and refresh the Markdown index on request."""
 import argparse
 import json
+import re
 from pathlib import Path
 from collections import defaultdict
 
@@ -48,11 +49,35 @@ for key, unit in forms.items():
         seen.add(parent)
         parent = forms[parent]['parentId']
 
+profiles = set()
+for key, person in people.items():
+    if 'profile' not in person:
+        continue
+    path = root / 'commanders' / person['profile']
+    require(path.is_file() and path not in profiles, key)
+    profiles.add(path)
+    body = path.read_text(encoding='utf-8')
+    require(f'[{key}](../index.md)' in body, key)
+    years = f"({person['birthYear']}–{person['deathYear']})"
+    require(years in body.splitlines()[0], key)
+    refs = set(re.findall(r'\bSRC-[A-Z0-9-]+', body))
+    require(refs and refs <= set(person['sourceIds']), f'{key} profile sources {refs - set(person["sourceIds"])}')
+    for uid in re.findall(r'\bU[0-9]{3}\b', body):
+        require('| ' + uid + ' |' in uncertainties, uid)
+    for pid in re.findall(r'\bPER-[0-9]{4}\b', body):
+        require(pid in people, pid)
+    for aid in re.findall(r'\bAPT-[0-9]{4}\b', body):
+        require(aid in posts, aid)
+
 by_person = defaultdict(list)
 for key, post in posts.items():
     person = people[post['commanderId']]
     unit = forms[post['formationId']]
     require(person['side'] == unit['side'], key)
+    if 'predecessorAppointmentId' in post:
+        previous = posts[post['predecessorAppointmentId']]
+        require(previous['formationId'] == post['formationId'], key)
+        require(previous['commanderId'] != post['commanderId'], key)
     by_person[person['id']].append(post)
 require(by_person.keys() == people.keys(), 'unlinked person')
 for key, duty in duties.items():
@@ -78,7 +103,8 @@ for side in sorted({p['side'] for p in people.values()}):
             continue
         labels = [p['rank'] or ''] + p['dignities']
         links = [f"{a['formationId']} · {a['title']} ({a['appointmentType']})" for a in by_person[p['id']]]
-        cells = [p['id'], p['name'], ', '.join(filter(None, labels)), ' / '.join(links)]
+        name = f"[{p['name']}]({p['profile']})" if 'profile' in p else p['name']
+        cells = [p['id'], name, ', '.join(filter(None, labels)), ' / '.join(links)]
         lines.append('| ' + ' | '.join(x.replace('|', r'\|') for x in cells) + ' |')
     lines.append('')
 path = root / 'commanders' / 'index.md'
