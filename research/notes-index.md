@@ -7,7 +7,7 @@ SRC-NOTE-001 is a working synthesis. Its 58 questions keep their original IDs he
 | Original lines | Contents | Follow-up |
 | --- | --- | --- |
 | 7–79, 80–144 | Commanders, rosters, casualties and national contingents | [Units and artillery](armies/organisation.md) and U021. A casualty marker is a claim about an individual, not an extra person. |
-| 145–208 | Sectors, settlements, works, crossings and maps | [Geographical leads](geography/evidence.md) |
+| 145–208 | Sectors, settlements, works, crossings and maps | [Place names](geography/alignment.md) · [Crossings](geography/crossings/README.md) · [Fieldworks](geography/fortifications/README.md) |
 | 210–290 | Reports, recollections, histories and modern references | See the [source leads](sources/leads.md). Match works by author, edition and page in the bibliography. Several cited works were known only through other writers. |
 | 291–322 | Strength comparisons | [Estimates below](#strength-leads) |
 | 324–394 | Disputes | Cross-reference below |

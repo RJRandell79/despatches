@@ -1,5 +1,7 @@
 # Settlements
 
+Check the [French labels and terrain](../alignment.md#read-the-landscape-before-the-lettering) before matching Fomkino, Shevardino or Aleksinki.
+
 ## Russian command locations, 5–7 September 1812
 
 Gorbunov distinguishes the position of the commander from the accommodation of his headquarters staff. These identifications follow his reconstruction in SRC-BAT-004, PDF pp. 1–4, especially the concluding paragraphs. See [Kutuzov’s profile](../../commanders/russian/mikhail-kutuzov.md) and the [bibliography](../../bibliography.md).

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 600" width="1040" height="600" role="img" aria-labelledby="title desc">
+<title id="title">Borodino reference points and the three flèches</title>
+<desc id="desc">North up, using the eight modern references. In the enlarged right panel the central marker is 135 metres east of the forward line. No historical boundaries are drawn.</desc>
+<rect width="1040" height="600" fill="#f7f5ed"/>
+<g font-family="DejaVu Sans, sans-serif" font-size="17" fill="#183343">
+<g font-weight="bold" font-size="21"><text x="30" y="38">Borodino  ·  Modern reference points</text><text x="646" y="38">The three flèches</text></g>
+<path d="M30 59H1010M616 59V540M30 540H1010" fill="none" stroke="#a7b6b1"/>
+<!-- Origin REF-FN at (460,325), 94 units per km, north up. -->
+<path d="M84 90V513M178 90V513M272 90V513M366 90V513M460 90V513M554 90V513M48 137H587M48 231H587M48 325H587M48 419H587M48 513H587" fill="none" stroke="#daddd3"/>
+<path d="M61 152V106M54 116L61 102L68 116" stroke="#183343" stroke-width="2" fill="none"/><text x="54" y="90">N</text>
+<g fill="#116964"><circle cx="78.4" cy="313" r="6"/><circle cx="411.7" cy="92.5" r="6"/><circle cx="553.2" cy="516.5" r="6"/></g>
+<g fill="#9d4024"><circle cx="274.8" cy="388.3" r="6"/><circle cx="453.8" cy="179.4" r="6"/><circle cx="460" cy="325" r="4"/><circle cx="471.8" cy="334.1" r="4"/><circle cx="457.1" cy="354.7" r="4"/></g>
+<rect x="441" y="311" width="48" height="58" fill="none" stroke="#9d4024" stroke-dasharray="4 3"/>
+<text x="91" y="307">Fomkino</text><text x="424" y="99">Borodino</text><text x="440" y="183" text-anchor="end">Great Redoubt</text><text x="260" y="395" text-anchor="end">Shevardino Redoubt</text><text x="496" y="345">Flèches</text><text x="539" y="522" text-anchor="end">Utitsa</text>
+<path d="M57 490V500H151V490" fill="none" stroke="#183343" stroke-width="3"/><text x="104" y="480" text-anchor="middle">1 km</text>
+<!-- Inset origin at (748,130), one unit per metre. -->
+<path d="M748 130L717.2 445.8M739.8 214.1L873.9 227.2" stroke="#617b7a" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+<path d="M738.8 224.1L748.8 225.1L749.8 215.1" stroke="#617b7a" fill="none"/>
+<g fill="#9d4024"><circle cx="748" cy="130" r="7"/><circle cx="873.9" cy="227.2" r="7"/><circle cx="717.2" cy="445.8" r="7"/></g>
+<text x="765" y="136">Northern</text><text x="889" y="233">Central</text><text x="735" y="452">Southern</text>
+<g fill="#116964" font-weight="bold"><text x="771" y="207">135 m</text><text transform="translate(700 337) rotate(-84.4)">317 m</text></g>
+<path d="M880 490V500H980V490" fill="none" stroke="#183343" stroke-width="3"/><text x="930" y="480" text-anchor="middle">100 m</text>
+<text x="30" y="574" font-size="15">Source  ·  SRC-BAT-001     /     Both panels face north. Dashed lines measure spacing only. The 1812 boundaries remain open.</text>
+</g></svg>

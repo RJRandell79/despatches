@@ -19,8 +19,8 @@ The following sources were identified during project scoping. Their inclusion is
 
 ## Cartography and landscape
 
-- **SRC-MAP-FR-001** — A. A. Paramonova; A. L. Alexandrovsky. [Историко-картографический анализ французского плана Бородинского поля 1812 года (2023)](https://heritage-institute.ru/?books=paramonova-a-a-aleksandrovskij-a-l-istoriko-kartograficheskij-analiz-franczuzskogo-plana-borodinskogo-polya-1812-goda-plan-pressa-shevrie-i-reno-m-institut-naslediya-2023). Study of the Pressat, Chevrier and Regnault survey; ISBN 978-5-86443-410-9.
-- **SRC-MAP-RU-001** — Karl Toll. [План сражения при селе Бородине (prepared 1814, published 1838)](https://search.rsl.ru/ru/record/01005375291). Russian State Library, historical map catalogue.
+- **SRC-MAP-FR-001** — A. A. Paramonova; A. L. Alexandrovsky. [Историко-картографический анализ французского плана Бородинского поля 1812 года (2023)](https://heritage-institute.ru/?books=paramonova-a-a-aleksandrovskij-a-l-istoriko-kartograficheskij-analiz-franczuzskogo-plana-borodinskogo-polya-1812-goda-plan-pressa-shevrie-i-reno-m-institut-naslediya-2023). ISBN 978-5-86443-410-9. Chapters 4–5, especially pp. 94–97, 115–118, 131–150 and 186–190. Printed pages and figure references follow the study. The searchable text is a reading aid, not a second source. [Searchable edition](https://djvu.online/file/Xq9XmM4lnUnqk).
+- **SRC-MAP-RU-001** — Karl Toll. [План сражения при селе Бородине (prepared 1814, published 1838)](https://search.rsl.ru/ru/record/01005375291). Russian State Library catalogue, two sheets with eight maps. Compare the edition and scales in SRC-MAP-FR-001, pp. 143–144.
 - **SRC-MAP-FR-002** — [Carte de la bataille de Borodino, 1812](https://www.servicehistorique.sga.defense.gouv.fr/les-tresors-du-shd/carte-de-la-bataille-de-borodino). Service historique de la Défense, Vincennes, GR 6 M LIII 385.
 - **SRC-MAP-EN-001** — Archibald Alison; Alexander Keith Johnston. [Battle of Borodino, 7 September 1812](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~317694~90086545%3ABattle-of-Borodino%2C-7-September-181). David Rumsey Historical Map Collection; later comparative map.
 - **SRC-LAND-001** — UNESCO. [Cultural Landscape Prize: Laureate 2007](https://whc.unesco.org/en/culturallandscapesprize/2007/). Preservation context; distinguish 1812 features from later additions.
@@ -96,3 +96,17 @@ These references have been checked for specific passages. The archive references
 - **SRC-ORG-001** — A. V. Viskovatov. [Historical Description of the Clothing and Arms of the Russian Army, vol. 8](https://www.scribd.com/document/1094459283/Uniforms-of-Russian-army-during-the-Napoleonic-War-Vol-8-pdf). Indexed English extract, provisions 7–9 on the grenadier companies of second battalions. Original regulation not inspected.
 - **SRC-ORG-002** — A. I. Mikhailovsky-Danilevsky. [Описание Отечественной войны в 1812 году](https://www.litres.ru/book/aleksandr-mihaylovskiy-danilevskiy/opisanie-otechestvennoy-voyny-v-1812-godu-4941727/chitat-onlayn/). Artillery section, indexed extract on establishments of battery, light and horse companies.
 - **SRC-NOTE-001** — Project research notes. Untangling who fought where at Borodino. Battle of Borodino 1812 research.md, 421 lines, received 20 December 2026. Research leads compiled from summaries. Original identifiers preserved. No independent evidential weight.
+
+## Crossings, fieldworks and their later history
+
+- **SRC-GEO-001** — D. B. Solovyev. [Неприступная крепость или слабое укрепление?](https://history.milportal.ru/nepristupnaya-krepost-ili-slaboe-ukreplenie/?print=print). Military History Journal. Online extract through note 20. The author describes excavations of the Raevsky Battery in 2007–12. The full article and field drawings remain to be checked.
+
+- **SRC-GEO-002** — A. V. Kibovsky and O. G. Leonov. [300 лет российской морской пехоте, vol. I, book 2](https://military.wikireading.ru/aoa1BZNKen). Guard Naval Crew chapter, Borodino section through note 39. Includes M. M. Petrov’s recollections. His quoted words and the authors’ account form one transmission chain.
+
+- **SRC-GEO-003** — M. Emminger after C. W. von Faber du Faur. [Мост через Колочь у Бородино](https://ar.culture.ru/ru/subject/most-cherez-koloch-u-borodino). Artefact collection record and caption. Lithograph of the 1830s depicting 17 September 1812. Used for dating only.
+
+- **SRC-GEO-004** — V. Khlestkin. [Укрепления Бородинского поля](https://rusk.ru/st.php?idar=800727). Московский журнал, 2003. Shevardino area argument at note 14 and differing enumerations near Semyonovskoye at notes 22–30.
+
+- **SRC-GEO-005** — A. V. Gorbunov. [Бородино – это лучший учебник истории](https://opentextnn.ru/history/archeology/gorbunov-a-v-borodino-jeto-luchshij-uchebnik-istorii/). Discussion of restoration and conservation before the paragraph on new markers. Lists three centenary interventions.
+
+- **SRC-GEO-006** — Borodino Museum-Reserve. [Багратионовы флеши](https://www.borodino.ru/muzej/pamyatniki-borodinskogo-polya/bagrationovy-fleshi/). Indexed museum caption for the southern flèche only. Restoration dates require checking against work reports.

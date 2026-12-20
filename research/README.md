@@ -10,7 +10,7 @@ The [three-day comparison](armies/strength.md) separates 5, 6 and 7 September. T
 
 The [French](commanders/french/README.md) and [Russian](commanders/russian/README.md) profiles trace ten officers through the command decisions, including the Guard request and the transfer of the Russian left wing.
 
-See the [regiments and artillery](armies/organisation.md), [geographical leads](geography/evidence.md) and [58-question cross-reference](notes-index.md). The project keeps unverified research leads separate from cited findings.
+See the [regiments and artillery](armies/organisation.md), [battlefield geography](geography/README.md) and [58-question cross-reference](notes-index.md). The project keeps unverified research leads separate from cited findings.
 
 ## Workstreams
 

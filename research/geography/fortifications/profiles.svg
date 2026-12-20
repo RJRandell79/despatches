@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 484" width="1000" height="484" role="img" aria-labelledby="title desc">
+<title id="title">Great Redoubt, two readings of the forward angle</title>
+<desc id="desc">Common scale comparison of a conventional pair of equal 72 metre faces at 100 degrees and reconstructed central ditch lengths of 50 and 23.5 metres at 145 degrees. The dashed line measures between ends.</desc>
+<rect width="1000" height="484" fill="#f7f5ed"/>
+<g font-family="DejaVu Sans, sans-serif" font-size="18" fill="#183343">
+<g font-size="21" font-weight="bold"><text x="28" y="37">Conventional faces</text><text x="530" y="37">Excavated central ditch</text></g>
+<path d="M28 55H972M500 55V420M28 420H972" stroke="#a7b6b1" fill="none"/>
+<!-- 2.8 units per metre. The angle bisectors are horizontal for comparison. -->
+<path d="M244.59 84.56L115 239L244.59 393.44" stroke="#9d4024" stroke-width="6" stroke-linejoin="round" fill="none"/>
+<path d="M629.79 176.24L610 239L652.1 372.52" stroke="#116964" stroke-width="6" stroke-linejoin="round" fill="none"/>
+<path d="M244.59 84.56V393.44M629.79 176.24L652.1 372.52" stroke="#62737b" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+<text x="100" y="148">72 m</text><text x="100" y="343">72 m</text><text x="145" y="245">100°</text>
+<text x="536" y="181">23.5 m</text><text x="554" y="328">50 m</text><text x="542" y="245">145°</text>
+<text x="264" y="228" fill="#51656e">End to end</text><text x="264" y="255" font-weight="bold">110.3 m</text>
+<text x="665" y="260" fill="#51656e">End to end</text><text x="665" y="287" font-weight="bold">70.5 m</text>
+<path d="M798 366V376H938V366" stroke="#183343" stroke-width="3" fill="none"/><text x="868" y="354" text-anchor="middle">50 m</text>
+<text x="28" y="445" font-size="15">Mikaberidze p. 82   /   Solovyev, before note 19. Each pair is rotated for comparison. Bearings are schematic.</text>
+<text x="28" y="468" font-size="15">Dashed lines are calculated spans. The flanks, 16 m return and later extensions are omitted.</text>
+</g></svg>

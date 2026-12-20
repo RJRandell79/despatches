@@ -1,6 +1,6 @@
 # Ground, works and crossings
 
-The settlement and fortification tables in SRC-NOTE-001, lines 162–208, mix modern landmarks, named villages and reported wartime positions. The [source catalogue](../bibliography.md) identifies the works checked below. Coordinates are candidate references in latitude, longitude order. They have not been accepted into the [historical layer](../data/locations.geojson).
+The settlement and fortification tables in SRC-NOTE-001, lines 162–208, mix modern landmarks, named villages and reported wartime positions. The [source catalogue](../bibliography.md) identifies the works checked below. Coordinates are candidate references in latitude, longitude order. The [reference layer](../data/locations.geojson) contains only modern reference points from SRC-BAT-001. See the [alignment results](alignment.md) for the comparison with the notes and the [fieldworks](fortifications/README.md) for W1–W8.
 
 ## Different places under similar names
 
@@ -23,6 +23,8 @@ The settlement and fortification tables in SRC-NOTE-001, lines 162–208, mix mo
 
 ## Crossings
 
+The [crossing register](crossings/README.md) develops these initial leads. Petrov’s account in SRC-GEO-002 distinguishes pile and floating bridges. It qualifies the single-bridge wording below.
+
 | Evidence | What it establishes | What it leaves open |
 | --- | --- | --- |
 | SRC-BOOK-001, p. 35, Shevardino action | French engineers were building bridges on the Kolocha on 5 September. The passage also describes Compans crossing at Fomkino. | Which structure he used and what remained usable on the 7th. |
@@ -31,10 +33,10 @@ The settlement and fortification tables in SRC-NOTE-001, lines 162–208, mix mo
 | SRC-OOB-FR-001, III Corps auxiliaries | 8th Company, 1st Pontoon Battalion. | Its project or location. |
 | SRC-OOB-RU-001, Second Army artillery reserve and engineer headings | 4th Pontoon Company under Shishkin and a separate pioneer company under Zotov. | Which crossings either built or maintained. |
 
-U006 remains open. An engineer unit on a roster provides no proof that a given bridge floated on pontoons. Avoid identifying the Moscow bridge of a similar name with a battlefield crossing.
+U006 remains in review. An engineer unit on a roster provides no proof that a given bridge floated on pontoons. Avoid identifying the Moscow bridge of a similar name with a battlefield crossing.
 
 ## Map comparison
 
-Use the 1814 Toll plan (SRC-MAP-RU-001) alongside the [1852 Johnston plate](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~317694~90086545%3ABattle-of-Borodino%2C-7-September-181) (SRC-MAP-EN-001). The [Herder plan catalogue](https://maps.hungaricana.hu/en/HTITerkeptar/25730) and [Rickard overview](https://www.historyofwar.org/Maps/maps_borodino_battlefield.html) are leads from line 208. The Herder record and reported 1:40,000 scale await verification.
+For a later atlas comparison, use the 1814 Toll plan (SRC-MAP-RU-001) alongside the [1852 Johnston plate](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~317694~90086545%3ABattle-of-Borodino%2C-7-September-181) (SRC-MAP-EN-001). The [Herder plan catalogue](https://maps.hungaricana.hu/en/HTITerkeptar/25730) and [Rickard overview](https://www.historyofwar.org/Maps/maps_borodino_battlefield.html) are leads from line 208. The Herder record and reported 1:40,000 scale await verification.
 
 Compare stable features distributed across each sheet and reserve independent points for checking error. Using the very redoubts under investigation as the only anchors would obscure errors at those works. Record edition, date represented, transformations and local residuals before publishing a geometry.

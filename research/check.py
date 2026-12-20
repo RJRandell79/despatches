@@ -1,5 +1,6 @@
 """Check the historical registers and refresh the Markdown index on request."""
 import argparse
+import csv
 import json
 import re
 from pathlib import Path
@@ -42,6 +43,32 @@ for register in (people, forms, posts, duties, claims, returns):
         require(set(row.get('sourceIds', [])) <= sources.keys(), key)
         if 'uncertaintyId' in row:
             require('| ' + row['uncertaintyId'] + ' |' in uncertainties, key)
+# Keep observations with overlapping identities apart from modern points.
+with (root / 'data' / 'field-evidence.csv').open(encoding='utf-8', newline='') as file:
+    field = list(csv.DictReader(file))
+field_ids = {row['id'] for row in field}
+require(field and len(field_ids) == len(field), 'missing or duplicate field records')
+for row in field:
+    require(None not in row and all(v and v.strip() for v in row.values()), row)
+    require(row['sourceId'] in sources, row)
+    require('| ' + row['uncertaintyId'] + ' |' in uncertainties, row)
+
+locations = json.loads((root / 'data' / 'locations.geojson').read_text(encoding='utf-8'))
+require(locations['type'] == 'FeatureCollection', 'locations')
+points = locations['features']
+require(points and len({p['id'] for p in points}) == len(points), 'missing or duplicate points')
+for point in points:
+    props = point['properties']
+    require(point['type'] == 'Feature' and point['geometry']['type'] == 'Point', point)
+    require(props['status'] == 'modern-reference-only', point)
+    lon, lat = point['geometry']['coordinates']
+    # Broad bounds for the battlefield catch latitude/longitude transpositions.
+    require(35 < lon < 36 and 55 < lat < 56, point)
+    require(props['relatedRecord'] is None or props['relatedRecord'] in field_ids, point)
+    require(props['evidence'] and all(item['sourceId'] in sources and item['locator'].strip()
+                                      for item in props['evidence']), point)
+print(f'Checked {len(field)} field records and {len(points)} modern reference points.')
+
 for key, unit in forms.items():
     seen = set()
     parent = key

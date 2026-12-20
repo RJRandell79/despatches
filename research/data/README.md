@@ -11,7 +11,8 @@ The registers describe the evidence available for 5–7 September 1812. Earlier 
 | [responsibilities.json](responsibilities.json) | DUT records refer to appointments. An office remit describes the normal scope implied by a post. Reported duties reflect specific evidence, including rival claims. |
 | [historical-claims.json](historical-claims.json) | STR records identify source, date, subject, population, qualifier and value in persons. Range arrays are inclusive. Null dates require a scope note. |
 | [sources.json](sources.json) | Catalogue of works. An extract review covers only relevant passages. Rights to reproduce material remain unassessed. |
-| [locations.geojson](locations.geojson) | Empty pending geographical review. Future GeoJSON coordinates use longitude then latitude. |
+| [locations.geojson](locations.geojson) | Published modern reference points in longitude, latitude order. Unknown accuracy is null. A relatedRecord identifies the relevant sector or work, without asserting exact coincidence. |
+| [field-evidence.csv](field-evidence.csv) | Observations of crossings and works. Each row gives its source, locator and open question. Period describes the observation or event, never guaranteed availability. See the [field guide](../geography/README.md). |
 
 The hierarchy is partial and organisational. A parent may represent the nearest catalogued ancestor. The two Spanish detachments share a regimentalGroup key. Each district roster count is a component of STR-025. No parent or child strength should be blindly added to the other.
 

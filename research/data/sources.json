@@ -105,8 +105,8 @@
     "type": "secondary-cartography",
     "language": "ru",
     "url": "https://heritage-institute.ru/?books=paramonova-a-a-aleksandrovskij-a-l-istoriko-kartograficheskij-analiz-franczuzskogo-plana-borodinskogo-polya-1812-goda-plan-pressa-shevrie-i-reno-m-institut-naslediya-2023",
-    "notes": "Study of the Pressat, Chevrier and Regnault survey; ISBN 978-5-86443-410-9.",
-    "reviewStatus": "identified",
+    "notes": "ISBN 978-5-86443-410-9. Chapters 4–5, especially pp. 94–97, 115–118, 131–150 and 186–190. Printed pages and figure references follow the study. The searchable text is a reading aid, not a second source.",
+    "reviewStatus": "extract-reviewed",
     "rightsStatus": "not-assessed"
   },
   {
@@ -116,8 +116,8 @@
     "type": "historical-cartography",
     "language": "ru",
     "url": "https://search.rsl.ru/ru/record/01005375291",
-    "notes": "Russian State Library, historical map catalogue.",
-    "reviewStatus": "identified",
+    "notes": "Russian State Library catalogue, two sheets with eight maps. Compare the edition and scales in SRC-MAP-FR-001, pp. 143–144.",
+    "reviewStatus": "catalogue-reviewed",
     "rightsStatus": "not-assessed"
   },
   {
@@ -756,6 +756,72 @@
     "url": null,
     "notes": "Battle of Borodino 1812 research.md, 421 lines, received 20 December 2026. Research leads compiled from summaries. Original identifiers preserved. No independent evidential weight.",
     "reviewStatus": "indexed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-001",
+    "author": "D. B. Solovyev",
+    "title": "Неприступная крепость или слабое укрепление?",
+    "type": "archaeology",
+    "language": "ru",
+    "url": "https://history.milportal.ru/nepristupnaya-krepost-ili-slaboe-ukreplenie/?print=print",
+    "notes": "Military History Journal. Online extract through note 20. The author describes excavations of the Raevsky Battery in 2007–12. The full article and field drawings remain to be checked.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-002",
+    "author": "A. V. Kibovsky and O. G. Leonov",
+    "title": "300 лет российской морской пехоте, vol. I, book 2",
+    "type": "secondary",
+    "language": "ru",
+    "url": "https://military.wikireading.ru/aoa1BZNKen",
+    "notes": "Guard Naval Crew chapter, Borodino section through note 39. Includes M. M. Petrov’s recollections. His quoted words and the authors’ account form one transmission chain.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-003",
+    "author": "M. Emminger after C. W. von Faber du Faur",
+    "title": "Мост через Колочь у Бородино",
+    "type": "iconography",
+    "language": "ru",
+    "url": "https://ar.culture.ru/ru/subject/most-cherez-koloch-u-borodino",
+    "notes": "Artefact collection record and caption. Lithograph of the 1830s depicting 17 September 1812. Used for dating only.",
+    "reviewStatus": "catalogue-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-004",
+    "author": "V. Khlestkin",
+    "title": "Укрепления Бородинского поля",
+    "type": "secondary",
+    "language": "ru",
+    "url": "https://rusk.ru/st.php?idar=800727",
+    "notes": "Московский журнал, 2003. Shevardino area argument at note 14 and differing enumerations near Semyonovskoye at notes 22–30.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-005",
+    "author": "A. V. Gorbunov",
+    "title": "Бородино – это лучший учебник истории",
+    "type": "heritage",
+    "language": "ru",
+    "url": "https://opentextnn.ru/history/archeology/gorbunov-a-v-borodino-jeto-luchshij-uchebnik-istorii/",
+    "notes": "Discussion of restoration and conservation before the paragraph on new markers. Lists three centenary interventions.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-006",
+    "author": "Borodino Museum-Reserve",
+    "title": "Багратионовы флеши",
+    "type": "heritage",
+    "language": "ru",
+    "url": "https://www.borodino.ru/muzej/pamyatniki-borodinskogo-polya/bagrationovy-fleshi/",
+    "notes": "Indexed museum caption for the southern flèche only. Restoration dates require checking against work reports.",
+    "reviewStatus": "snippet-reviewed",
     "rightsStatus": "not-assessed"
   }
 ]
