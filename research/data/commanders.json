@@ -2002,7 +2002,11 @@
       "SRC-BIO-003",
       "SRC-BOOK-001",
       "SRC-BIO-025",
-      "SRC-BIO-026"
+      "SRC-BIO-026",
+      "SRC-BAT-005",
+      "SRC-BAT-006",
+      "SRC-NOTE-001",
+      "SRC-BIO-029"
     ],
     "personType": "military or staff record",
     "profile": "russian/pyotr-bagration.md",

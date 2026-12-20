@@ -12,13 +12,23 @@ Bagration commanded the left wing at the flèches on 7 September. During a count
 
 ### U016 · When was Bagration wounded?
 
-| Reported time on 7 September | How it relates to other events |
-| --- | --- |
-| 09:00–09:30 | Before II Corps arrived. Mikaberidze favours this reconstruction. |
-| About 11:30 | Before the first French assault on the Great Redoubt in this version. |
-| Around noon | After that assault in accounts grouped by Mikaberidze with Yermolov and Glinka. |
+| Reported time on 7 September | Whose claim? | What it dates |
+| --- | --- | --- |
+| About 09:00 | Saint-Priest, quoted by Vasilyev and Ivchenko (SRC-BAT-006) | His diary associates Bagration’s injury with his own. It describes another recapture by grenadiers. It gives no measured interval between the two events. |
+| 09:00–09:30 | Mikaberidze, SRC-BOOK-001, pp. 114–115 | His preferred reconstruction places the counterattack and wound before the arrival of II Corps. He questions the eight-assault sequence. |
+| About 10:00 | Harrison W. Mark, SRC-BAT-005, *Attack on the Great Redoubt*, paragraph 2 | The wound itself. The article supplies no end time of 11:30. |
+| About 11:00 | SRC-NOTE-001, P2, line 346 | An indirect attribution via Wikipedia. Edition and page unverified. Exclude from any consensus estimate. |
+| About 11:30 | Jomini, Bogdanovich and Skugarevsky as grouped by Mikaberidze, p. 114 | Before the first French attack on the Great Redoubt in their sequence. |
+| Around noon | Mikaberidze’s longer Napoleon Series biography (SRC-BIO-029) and accounts discussed on p. 114 of his book | The biography links the injury to an eighth assault beginning at noon. The book identifies a noon tradition including Yermolov and Glinka but prefers the earlier timing. |
 
-These are competing sequences. Combining a noon wound with Dokhturov’s reported arrival at 10:30–11:00 would put the replacement in command before the event that prompted it. The register records the day and the succession without selecting an exact hour.
+**Working assessment.** The early chronology has specific support from a nearby participant. Keep a provisional preference for it, with no exact time assigned to the command transfer. Saint-Priest’s diary and his reported letter represent one witness. Mikaberidze’s two narratives show a change of interpretation by one historian. Neither pair constitutes independent votes. The short biography SRC-BIO-003 confirms the wound without specifying the hour.
+
+#### What happened next?
+
+- **Strike.** The book associates the counterattack with the 2nd Grenadier Division and 1st Combined Grenadier Brigade. Saint-Priest’s quoted diary calls the projectile a bullet. The shell-fragment account and the fractured left tibia are supported by SRC-BOOK-001, p. 116, and the treatment history in SRC-BIO-025. The precise spot at a particular flèche remains uncertain.
+- **Still mounted.** The book describes brief concealment, heavy bleeding and removal by aides. The longer biography quotes **N. B. Golitsyn** on Bagration waiting for the result of the 2nd Cuirassier Division’s charge. The quoted passage gives no clock time. It does not establish that he personally led the cavalry. The Boris Golitsyn named in the death report below is a separate reference.
+- **Evacuation.** The treatment history places James Wylie (Я. В. Виллие) at the dressing station. The sources checked do not fix arrival or examination at 11:30–12:00. The initial assessment and later recognition of the fracture should be distinguished.
+- **Command.** Lieutenant General Pyotr Konovnitsyn (PER-0093) exercised interim authority. News reached headquarters before the appointments described on p. 120. Dokhturov’s estimated arrival at 10:30–11:00 belongs to Mikaberidze’s early reconstruction. It cannot be combined with a noon wound. The actual receipt time at headquarters is unknown. See [effective succession](README.md#who-took-over-from-bagration) and [Dokhturov’s subsequent tenure](dmitri-dokhturov.md).
 
 ## Aftermath
 

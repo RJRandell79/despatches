@@ -51,7 +51,7 @@
     "language": "en",
     "url": "https://www.napoleon-series.org/military-info/organization/c_rusarty3.html",
     "notes": "Specialist organisational reference.",
-    "reviewStatus": "identified",
+    "reviewStatus": "extract-reviewed",
     "rightsStatus": "not-assessed"
   },
   {
@@ -690,6 +690,72 @@
     "url": "https://old.pushkinmuseum.ru/?q=node%2F3094",
     "notes": "Exhibition description on Pushkin’s Crimean journey with the Raevsky family in 1820.",
     "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BAT-005",
+    "author": "Harrison W. Mark",
+    "title": "Battle of Borodino",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.worldhistory.org/article/2274/battle-of-borodino/",
+    "notes": "Attack on the Great Redoubt, second paragraph, 30 August 2023. Approximate wound time.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BIO-029",
+    "author": "Alexander Mikaberidze",
+    "title": "Peter Bagration, Borodino chapter",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.napoleon-series.org/research/biographies/bagration/c_bagration12.html",
+    "notes": "The Fight for the Fleches and Bagration Falls Wounded. Separate from SRC-BIO-003 and SRC-BOOK-001.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-BAT-006",
+    "author": "A. Vasilyev and L. Ivchenko",
+    "title": "Девять на двенадцать, Rodina 6–7 (1992)",
+    "type": "secondary",
+    "language": "ru",
+    "url": "https://djvu.online/file/qNwRhPDzVt7Bi",
+    "notes": "OCR, passage citing Saint-Priest’s diary and letter. The authors quote the diary. Original manuscripts unchecked.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-ORG-001",
+    "author": "A. V. Viskovatov",
+    "title": "Historical Description of the Clothing and Arms of the Russian Army, vol. 8",
+    "type": "secondary",
+    "language": "en",
+    "url": "https://www.scribd.com/document/1094459283/Uniforms-of-Russian-army-during-the-Napoleonic-War-Vol-8-pdf",
+    "notes": "Indexed English extract, provisions 7–9 on the grenadier companies of second battalions. Original regulation not inspected.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-ORG-002",
+    "author": "A. I. Mikhailovsky-Danilevsky",
+    "title": "Описание Отечественной войны в 1812 году",
+    "type": "secondary",
+    "language": "ru",
+    "url": "https://www.litres.ru/book/aleksandr-mihaylovskiy-danilevskiy/opisanie-otechestvennoy-voyny-v-1812-godu-4941727/chitat-onlayn/",
+    "notes": "Artillery section, indexed extract on establishments of battery, light and horse companies.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-NOTE-001",
+    "author": "Project research notes",
+    "title": "Untangling who fought where at Borodino",
+    "type": "research-notes",
+    "language": "en",
+    "url": null,
+    "notes": "Battle of Borodino 1812 research.md, 421 lines, received 20 December 2026. Research leads compiled from summaries. Original identifiers preserved. No independent evidential weight.",
+    "reviewStatus": "indexed",
     "rightsStatus": "not-assessed"
   }
 ]

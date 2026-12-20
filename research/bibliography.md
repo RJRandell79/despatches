@@ -87,3 +87,12 @@ These references have been checked for specific passages. The archive references
 - **SRC-DOC-RU-006** — Fyodor Uvarov. [Report to Barclay de Tolly, 3/15 September 1812](https://www.napoleon-series.org/military-info/battles/Borodino/Mikaberidze/Documents/c_MikaberidzeReports8.html). English text published by the Napoleon Series. Separate references to instructions from Kutuzov and Barclay.
 - **SRC-BIO-027** — Sergiy V. Kushchayev and colleagues. [Two bullets to the head and an early winter](https://doi.org/10.3171/2015.3.FOCUS1596). Neurosurgical Focus (2015), The First Bullet. Distinguishes reports about the eye from descriptions of vision.
 - **SRC-BIO-028** — State Pushkin Museum. [Прекрасны вы, брега Тавриды…](https://old.pushkinmuseum.ru/?q=node%2F3094). Exhibition description on Pushkin’s Crimean journey with the Raevsky family in 1820.
+
+## Chronology and organisation
+
+- **SRC-BAT-005** — Harrison W. Mark. [Battle of Borodino](https://www.worldhistory.org/article/2274/battle-of-borodino/). Attack on the Great Redoubt, second paragraph, 30 August 2023. Approximate wound time.
+- **SRC-BIO-029** — Alexander Mikaberidze. [Peter Bagration, Borodino chapter](https://www.napoleon-series.org/research/biographies/bagration/c_bagration12.html). The Fight for the Fleches and Bagration Falls Wounded. Separate from SRC-BIO-003 and SRC-BOOK-001.
+- **SRC-BAT-006** — A. Vasilyev and L. Ivchenko. [Девять на двенадцать, Rodina 6–7 (1992)](https://djvu.online/file/qNwRhPDzVt7Bi). OCR, passage citing Saint-Priest’s diary and letter. The authors quote the diary. Original manuscripts unchecked.
+- **SRC-ORG-001** — A. V. Viskovatov. [Historical Description of the Clothing and Arms of the Russian Army, vol. 8](https://www.scribd.com/document/1094459283/Uniforms-of-Russian-army-during-the-Napoleonic-War-Vol-8-pdf). Indexed English extract, provisions 7–9 on the grenadier companies of second battalions. Original regulation not inspected.
+- **SRC-ORG-002** — A. I. Mikhailovsky-Danilevsky. [Описание Отечественной войны в 1812 году](https://www.litres.ru/book/aleksandr-mihaylovskiy-danilevskiy/opisanie-otechestvennoy-voyny-v-1812-godu-4941727/chitat-onlayn/). Artillery section, indexed extract on establishments of battery, light and horse companies.
+- **SRC-NOTE-001** — Project research notes. Untangling who fought where at Borodino. Battle of Borodino 1812 research.md, 421 lines, received 20 December 2026. Research leads compiled from summaries. Original identifiers preserved. No independent evidential weight.

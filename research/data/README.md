@@ -5,6 +5,7 @@ The registers describe the evidence available for 5–7 September 1812. Earlier 
 | File | Contents |
 | --- | --- |
 | [commanders.json](commanders.json) | One person per PER ID. Display names can be incomplete. Rank is the working period reading. Civil, royal and imperial distinctions are separate. Nationality may be null. |
+| [unit-returns.json](unit-returns.json) | Selected Borodino roster entries. Each UNIT ID identifies a reported quantity or an unquantified listing, with a parent formation, service label and source locator. |
 | [formations.json](formations.json) | Selected parent relationships following the roster headings. Intermediate levels can be missing. Labels preserve national, regional or service designations. Empty labels mean unclassified. |
 | [appointments.json](appointments.json) | APT records join people and formations. A dated attestation is evidence on one day only. Null means the source gives insufficient day-level resolution. |
 | [responsibilities.json](responsibilities.json) | DUT records refer to appointments. An office remit describes the normal scope implied by a post. Reported duties reflect specific evidence, including rival claims. |
@@ -13,6 +14,10 @@ The registers describe the evidence available for 5–7 September 1812. Earlier 
 | [locations.geojson](locations.geojson) | Empty pending geographical review. Future GeoJSON coordinates use longitude then latitude. |
 
 The hierarchy is partial and organisational. A parent may represent the nearest catalogued ancestor. The two Spanish detachments share a regimentalGroup key. Each district roster count is a component of STR-025. No parent or child strength should be blindly added to the other.
+
+## Unit returns
+
+Use the [reading guide](../armies/organisation.md). A unitId points to the same unit already present in formations. The formationId groups it under the relevant division or higher headquarters. A count is in the stated measure. A null count means no squadron figure was transcribed. An absent regimentalGuns field makes no claim about guns. Rows cover the Borodino roster as a whole. They do not imply attendance on every day or engagement in combat. The source field identifies the published compilation, not an original archival return.
 
 ## Reading the records
 

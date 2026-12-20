@@ -29,11 +29,12 @@ forms = read('formations')
 posts = read('appointments')
 duties = read('responsibilities')
 claims = read('historical-claims')
+returns = read('unit-returns')
 uncertainties = (root / 'uncertainty-register.md').read_text(encoding='utf-8')
 bibliography = (root / 'bibliography.md').read_text(encoding='utf-8')
 for sid in sources:
     require('**' + sid + '**' in bibliography, sid)
-for register in (people, forms, posts, duties, claims):
+for register in (people, forms, posts, duties, claims, returns):
     for key, row in register.items():
         require(row['evidence'], key)
         for item in row['evidence'] + row.get('identityEvidence', []):
@@ -48,6 +49,49 @@ for key, unit in forms.items():
         require(parent in forms and parent not in seen, key)
         seen.add(parent)
         parent = forms[parent]['parentId']
+
+# The source subtotal is a check on its component rows, never another component.
+totals = defaultdict(int)
+seen_units = set()
+for key, row in returns.items():
+    parent = row['formationId']
+    require(parent in forms and row['contingent'].strip(), key)
+    identity = parent, row['contingent'], row['unit']
+    require(identity not in seen_units, key)
+    seen_units.add(identity)
+    if 'unitId' in row:
+        child = row['unitId']
+        while child and child != parent:
+            child = forms[child]['parentId']
+        require(child == parent, key)
+    measure, number = row['measure'], row['count']
+    require(measure in {'battalions', 'companies', 'squadrons', 'sotnyas', 'guns'}, key)
+    require((number is None and measure == 'squadrons') or
+            (type(number) is int and number > 0), key)
+    if 'battalionNumbers' in row:
+        require(measure == 'battalions' and len(set(row['battalionNumbers'])) == number, key)
+    if 'regimentalGuns' in row:
+        require(measure == 'battalions' and row['regimentalGuns'] > 0, key)
+    while parent:
+        if number is not None:
+            totals[parent, measure] += number
+        totals[parent, 'guns'] += row.get('regimentalGuns', 0)
+        parent = forms[parent]['parentId']
+
+# SRC-OOB-FR-002, SRC-OOB-FR-001 and SRC-OOB-RU-001, see armies/organisation.md.
+for formation, guns in {
+        'GA-01': 26, 'GA-02': 26, 'GA-03': 28, 'GA-04': 22, 'GA-05': 30,
+        'GA-10': 14, 'GA-11': 14, 'GA-25': 16, 'GA-13': 22, 'GA-14': 22,
+        'GA-I': 156, 'GA-III': 75, 'GA-V': 50, 'GA-VIII': 30,
+        'R-V': 66, 'R-04': 36, 'R-17': 36, 'R-07': 36, 'R-24': 36}.items():
+    require(totals[formation, 'guns'] == guns, formation + ' guns')
+for i, squadrons in enumerate((27, 24, 32, 32), start=1):
+    corps = f'R-C{i}'
+    require(totals[corps, 'squadrons'] == squadrons and totals[corps, 'guns'] == 12, corps)
+require(totals['R-C1', 'sotnyas'] == 1 and totals['R-IR2', 'sotnyas'] == 40, 'sotnyas')
+for division in ('R-04', 'R-12', 'R-24', 'R-G1', 'R-G2'):
+    require(totals[division, 'battalions'] == 12, division)
+require(totals['R-GD', 'battalions'] == 18, 'Guard infantry')
 
 profiles = set()
 for key, person in people.items():
@@ -127,4 +171,4 @@ index = '\n'.join(lines)
 if args.write_index:
     path.write_text(index, encoding='utf-8')
 require(path.read_text(encoding='utf-8') == index, 'Refresh index with --write-index')
-print(f'Checked {len(people)} people, {len(forms)} formations, {len(posts)} posts, {len(duties)} duties, {len(claims)} strength records and {len(sources)} sources.')
+print(f'Checked {len(people)} people, {len(forms)} formations, {len(returns)} unit entries, {len(posts)} posts, {len(duties)} duties, {len(claims)} strength records and {len(sources)} sources.')

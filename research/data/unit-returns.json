@@ -1,0 +1,3941 @@
+[
+  {
+    "id": "UNIT-001",
+    "formationId": "GA-01",
+    "unit": "13th Light",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 5,
+    "status": "listed",
+    "regimentalGuns": 4,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "1st Division / 13th Light"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-002",
+    "formationId": "GA-01",
+    "unit": "17th Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 5,
+    "status": "listed",
+    "regimentalGuns": 4,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "1st Division / 17th Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-003",
+    "formationId": "GA-01",
+    "unit": "30th Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 5,
+    "status": "listed",
+    "regimentalGuns": 4,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "1st Division / 30th Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-004",
+    "formationId": "GA-02",
+    "unit": "15th Light",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 5,
+    "status": "listed",
+    "regimentalGuns": 4,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "2nd Division / 15th Light"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-005",
+    "formationId": "GA-02",
+    "unit": "33rd Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 5,
+    "status": "listed",
+    "regimentalGuns": 4,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "2nd Division / 33rd Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-006",
+    "formationId": "GA-02",
+    "unit": "48th Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 5,
+    "status": "listed",
+    "regimentalGuns": 4,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "2nd Division / 48th Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-007",
+    "formationId": "GA-03",
+    "unit": "7th Light",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 5,
+    "status": "listed",
+    "regimentalGuns": 4,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "3rd Division / 7th Light"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-008",
+    "formationId": "GA-03",
+    "unit": "12th Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 5,
+    "status": "listed",
+    "regimentalGuns": 4,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "3rd Division / 12th Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-009",
+    "formationId": "GA-03",
+    "unit": "21st Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 5,
+    "status": "listed",
+    "regimentalGuns": 4,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "3rd Division / 21st Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-010",
+    "formationId": "GA-04",
+    "unit": "85th Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 5,
+    "status": "listed",
+    "regimentalGuns": 4,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "4th Division / 85th Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-011",
+    "formationId": "GA-04",
+    "unit": "108th Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 5,
+    "status": "listed",
+    "regimentalGuns": 4,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "4th Division / 108th Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-012",
+    "formationId": "GA-05",
+    "unit": "25th Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 5,
+    "status": "listed",
+    "unitId": "GA-05R25",
+    "regimentalGuns": 4,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "5th Division / 25th Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-013",
+    "formationId": "GA-05",
+    "unit": "57th Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 5,
+    "status": "listed",
+    "unitId": "GA-05R57",
+    "regimentalGuns": 4,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "5th Division / 57th Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-014",
+    "formationId": "GA-05",
+    "unit": "61st Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 5,
+    "status": "listed",
+    "unitId": "GA-05R61",
+    "regimentalGuns": 4,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "5th Division / 61st Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-015",
+    "formationId": "GA-05",
+    "unit": "111th Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 5,
+    "status": "listed",
+    "unitId": "GA-05R111",
+    "regimentalGuns": 4,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "5th Division / 111th Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-016",
+    "formationId": "GA-03",
+    "unit": "127th Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 2,
+    "status": "park escort",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "3rd Division / 127th Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-017",
+    "formationId": "GA-03",
+    "unit": "1st Mecklenburg Battalion",
+    "contingent": "Mecklenburg",
+    "measure": "battalions",
+    "count": 1,
+    "status": "park escort",
+    "unitId": "GA-03M",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "3rd Division / 1st Mecklenburg Battalion"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-018",
+    "formationId": "GA-04",
+    "unit": "Leib Regiment II",
+    "contingent": "Hesse-Darmstadt",
+    "measure": "battalions",
+    "count": 1,
+    "status": "park escort",
+    "unitId": "GA-04H",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "4th Division / Leib Regiment II"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-019",
+    "formationId": "GA-02",
+    "unit": "Joseph Napoleon, II and III",
+    "contingent": "Spanish",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "unitId": "GA-02ES",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "2nd Division / Joseph Napoleon, II and III"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-020",
+    "formationId": "GA-14",
+    "unit": "Joseph Napoleon, I and IV",
+    "contingent": "Spanish",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "unitId": "GA-14ES",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "14th Division / Joseph Napoleon, I and IV"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-021",
+    "formationId": "GA-10",
+    "unit": "24th Light",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "10th Division / 24th Light"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-022",
+    "formationId": "GA-10",
+    "unit": "46th Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "10th Division / 46th Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-023",
+    "formationId": "GA-10",
+    "unit": "72nd Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "10th Division / 72nd Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-024",
+    "formationId": "GA-11",
+    "unit": "18th Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "11th Division / 18th Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-025",
+    "formationId": "GA-11",
+    "unit": "4th Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "11th Division / 4th Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-026",
+    "formationId": "GA-11",
+    "unit": "93rd Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "11th Division / 93rd Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-027",
+    "formationId": "GA-10",
+    "unit": "1st Portuguese Line",
+    "contingent": "Portuguese",
+    "measure": "battalions",
+    "count": 1,
+    "status": "listed",
+    "unitId": "GA-10P",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "10th Division / 1st Portuguese Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-028",
+    "formationId": "GA-11",
+    "unit": "2nd Portuguese Line",
+    "contingent": "Portuguese",
+    "measure": "battalions",
+    "count": 1,
+    "status": "listed",
+    "unitId": "GA-11P",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "11th Division / 2nd Portuguese Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-029",
+    "formationId": "GA-25",
+    "unit": "Temporary infantry regiment",
+    "contingent": "Württemberg",
+    "measure": "battalions",
+    "count": 3,
+    "status": "listed",
+    "unitId": "GA-25W",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "25th Division / Temporary infantry regiment"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-030",
+    "formationId": "GA-13",
+    "unit": "8th Light",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "13th Division / 8th Light"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-031",
+    "formationId": "GA-13",
+    "unit": "84th Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 4,
+    "status": "listed",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "13th Division / 84th Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-032",
+    "formationId": "GA-13",
+    "unit": "92nd Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 4,
+    "status": "listed",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "13th Division / 92nd Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-033",
+    "formationId": "GA-13",
+    "unit": "106th Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 4,
+    "status": "listed",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "13th Division / 106th Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-034",
+    "formationId": "GA-13",
+    "unit": "1st Provisional Croat",
+    "contingent": "Croatian",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "unitId": "GA-13CR",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "13th Division / 1st Provisional Croat"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-035",
+    "formationId": "GA-14",
+    "unit": "18th Light",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "14th Division / 18th Light"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-036",
+    "formationId": "GA-14",
+    "unit": "53rd Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 4,
+    "status": "listed",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "14th Division / 53rd Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-037",
+    "formationId": "GA-14",
+    "unit": "9th Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 4,
+    "status": "listed",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "14th Division / 9th Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-038",
+    "formationId": "GA-14",
+    "unit": "35th Line",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 4,
+    "status": "listed",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "14th Division / 35th Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-039",
+    "formationId": "GA-IG",
+    "unit": "Royal Velites",
+    "contingent": "Italian",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Italian Royal Guard / Royal Velites"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-040",
+    "formationId": "GA-IG",
+    "unit": "Guard Infantry",
+    "contingent": "Italian",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Italian Royal Guard / Guard Infantry"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-041",
+    "formationId": "GA-IG",
+    "unit": "Guard Conscripts",
+    "contingent": "Italian",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Italian Royal Guard / Guard Conscripts"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-042",
+    "formationId": "GA-16",
+    "unit": "3rd Polish Line",
+    "contingent": "Polish",
+    "measure": "battalions",
+    "count": 3,
+    "status": "listed",
+    "unitId": "GA-16R3",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "16th Division / 3rd Polish Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-043",
+    "formationId": "GA-16",
+    "unit": "15th Polish Line",
+    "contingent": "Polish",
+    "measure": "battalions",
+    "count": 3,
+    "status": "listed",
+    "unitId": "GA-16R15",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "16th Division / 15th Polish Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-044",
+    "formationId": "GA-16",
+    "unit": "16th Polish Line",
+    "contingent": "Polish",
+    "measure": "battalions",
+    "count": 3,
+    "status": "listed",
+    "unitId": "GA-16R16",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "16th Division / 16th Polish Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-045",
+    "formationId": "GA-18",
+    "unit": "2nd Polish Line",
+    "contingent": "Polish",
+    "measure": "battalions",
+    "count": 3,
+    "status": "listed",
+    "unitId": "GA-18R2",
+    "regimentalGuns": 1,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "18th Division / 2nd Polish Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-046",
+    "formationId": "GA-18",
+    "unit": "8th Polish Line",
+    "contingent": "Polish",
+    "measure": "battalions",
+    "count": 3,
+    "status": "listed",
+    "unitId": "GA-18R8",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "18th Division / 8th Polish Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-047",
+    "formationId": "GA-18",
+    "unit": "12th Polish Line",
+    "contingent": "Polish",
+    "measure": "battalions",
+    "count": 3,
+    "status": "listed",
+    "unitId": "GA-18R12",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "18th Division / 12th Polish Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-048",
+    "formationId": "GA-G-V",
+    "unit": "1st Vistula",
+    "contingent": "Polish",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Vistula Legion / 1st Vistula"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-049",
+    "formationId": "GA-G-V",
+    "unit": "2nd Vistula",
+    "contingent": "Polish",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Vistula Legion / 2nd Vistula"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-050",
+    "formationId": "GA-G-V",
+    "unit": "3rd Vistula",
+    "contingent": "Polish",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Vistula Legion / 3rd Vistula"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-051",
+    "formationId": "GA-G-Y",
+    "unit": "4th Voltigeurs",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Young Guard / 4th Voltigeurs"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-052",
+    "formationId": "GA-G-Y",
+    "unit": "5th Voltigeurs",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Young Guard / 5th Voltigeurs"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-053",
+    "formationId": "GA-G-3",
+    "unit": "1st Foot Chasseurs",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "3rd Guard Division / 1st Foot Chasseurs"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-054",
+    "formationId": "GA-G-3",
+    "unit": "2nd Foot Chasseurs",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "3rd Guard Division / 2nd Foot Chasseurs"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-055",
+    "formationId": "GA-G-3",
+    "unit": "1st Foot Grenadiers",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "3rd Guard Division / 1st Foot Grenadiers"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-056",
+    "formationId": "GA-G-3",
+    "unit": "2nd Foot Grenadiers",
+    "contingent": "French",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "3rd Guard Division / 2nd Foot Grenadiers"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-057",
+    "formationId": "GA-23",
+    "unit": "2nd Line",
+    "contingent": "Westphalian",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "23rd Division / 2nd Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-058",
+    "formationId": "GA-23",
+    "unit": "6th Line",
+    "contingent": "Westphalian",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "23rd Division / 6th Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-059",
+    "formationId": "GA-23",
+    "unit": "3rd Line",
+    "contingent": "Westphalian",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "23rd Division / 3rd Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-060",
+    "formationId": "GA-23",
+    "unit": "7th Line",
+    "contingent": "Westphalian",
+    "measure": "battalions",
+    "count": 3,
+    "status": "listed",
+    "regimentalGuns": 2,
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "23rd Division / 7th Line"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-061",
+    "formationId": "GA-23",
+    "unit": "3rd Light Battalion",
+    "contingent": "Westphalian",
+    "measure": "battalions",
+    "count": 1,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "23rd Division / 3rd Light Battalion"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-062",
+    "formationId": "GA-23",
+    "unit": "2nd Light Battalion",
+    "contingent": "Westphalian",
+    "measure": "battalions",
+    "count": 1,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "23rd Division / 2nd Light Battalion"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-063",
+    "formationId": "GA-24",
+    "unit": "Guard Grenadiers",
+    "contingent": "Westphalian",
+    "measure": "battalions",
+    "count": 1,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "24th Division / Guard Grenadiers"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-064",
+    "formationId": "GA-24",
+    "unit": "Guard Chasseurs-Carabiniers",
+    "contingent": "Westphalian",
+    "measure": "battalions",
+    "count": 1,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "24th Division / Guard Chasseurs-Carabiniers"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-065",
+    "formationId": "GA-24",
+    "unit": "Guard Chasseurs",
+    "contingent": "Westphalian",
+    "measure": "battalions",
+    "count": 1,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "24th Division / Guard Chasseurs"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-066",
+    "formationId": "GA-24",
+    "unit": "1st Light Battalion",
+    "contingent": "Westphalian",
+    "measure": "battalions",
+    "count": 1,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "24th Division / 1st Light Battalion"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-067",
+    "formationId": "GA-01",
+    "unit": "Foot 1/7",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "1st Division / Foot 1/7"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-068",
+    "formationId": "GA-01",
+    "unit": "Horse 7/1",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "1st Division / Horse 7/1"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-069",
+    "formationId": "GA-02",
+    "unit": "Foot 2/7",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "2nd Division / Foot 2/7"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-070",
+    "formationId": "GA-02",
+    "unit": "Horse 5/3",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "2nd Division / Horse 5/3"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-071",
+    "formationId": "GA-03",
+    "unit": "Foot 3/7",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "3rd Division / Foot 3/7"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-072",
+    "formationId": "GA-03",
+    "unit": "Horse 4/3",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "3rd Division / Horse 4/3"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-073",
+    "formationId": "GA-04",
+    "unit": "Foot 9/7",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "4th Division / Foot 9/7"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-074",
+    "formationId": "GA-04",
+    "unit": "Horse 2/5",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "4th Division / Horse 2/5"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-075",
+    "formationId": "GA-05",
+    "unit": "Foot 17/7",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "5th Division / Foot 17/7"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-076",
+    "formationId": "GA-05",
+    "unit": "Horse 2/6",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "5th Division / Horse 2/6"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-077",
+    "formationId": "GA-10",
+    "unit": "Foot 12/5",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "10th Division / Foot 12/5"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-078",
+    "formationId": "GA-10",
+    "unit": "Horse 5/6",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "10th Division / Horse 5/6"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-079",
+    "formationId": "GA-11",
+    "unit": "Foot 18/5",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "11th Division / Foot 18/5"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-080",
+    "formationId": "GA-11",
+    "unit": "Horse 6/5",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "11th Division / Horse 6/5"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-081",
+    "formationId": "GA-13",
+    "unit": "Foot 9/2",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "13th Division / Foot 9/2"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-082",
+    "formationId": "GA-13",
+    "unit": "Horse 2/4",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "13th Division / Horse 2/4"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-083",
+    "formationId": "GA-14",
+    "unit": "Foot 7/2",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "14th Division / Foot 7/2"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-084",
+    "formationId": "GA-14",
+    "unit": "Horse 3/4",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "14th Division / Horse 3/4"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-085",
+    "formationId": "GA-I",
+    "unit": "Reserve foot 3/1",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "I Corps / Reserve foot 3/1"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-086",
+    "formationId": "GA-I",
+    "unit": "Reserve foot 17/1",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "I Corps / Reserve foot 17/1"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-087",
+    "formationId": "GA-I",
+    "unit": "Reserve foot 6/7",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "I Corps / Reserve foot 6/7"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-088",
+    "formationId": "GA-25",
+    "unit": "1st Foot",
+    "contingent": "Württemberg",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "25th Division / 1st Foot"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-089",
+    "formationId": "GA-25",
+    "unit": "2nd Foot",
+    "contingent": "Württemberg",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "25th Division / 2nd Foot"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-090",
+    "formationId": "GA-25",
+    "unit": "1st Horse",
+    "contingent": "Württemberg",
+    "measure": "guns",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "25th Division / 1st Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-091",
+    "formationId": "GA-III",
+    "unit": "2nd Horse",
+    "contingent": "Württemberg",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "III Corps / 2nd Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-092",
+    "formationId": "GA-III",
+    "unit": "Reserve battery",
+    "contingent": "Württemberg",
+    "measure": "guns",
+    "count": 5,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "III Corps / Reserve battery"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-093",
+    "formationId": "GA-III",
+    "unit": "Regimental artillery",
+    "contingent": "Württemberg",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "III Corps / Regimental artillery"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-094",
+    "formationId": "GA-III",
+    "unit": "Reserve foot 16/1",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "III Corps / Reserve foot 16/1"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-095",
+    "formationId": "GA-IG",
+    "unit": "1st Foot",
+    "contingent": "Italian",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Italian Royal Guard / 1st Foot"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-096",
+    "formationId": "GA-IG",
+    "unit": "2nd Foot",
+    "contingent": "Italian",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Italian Royal Guard / 2nd Foot"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-097",
+    "formationId": "GA-IG",
+    "unit": "1st Horse",
+    "contingent": "Italian",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Italian Royal Guard / 1st Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-098",
+    "formationId": "GA-BC",
+    "unit": "1st Horse",
+    "contingent": "Bavarian",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Bavarian Cavalry Division / 1st Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-099",
+    "formationId": "GA-16",
+    "unit": "Foot company 3",
+    "contingent": "Polish",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "16th Division / Foot company 3"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-100",
+    "formationId": "GA-16",
+    "unit": "Foot company 12",
+    "contingent": "Polish",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "16th Division / Foot company 12"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-101",
+    "formationId": "GA-18",
+    "unit": "Foot company 4",
+    "contingent": "Polish",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "18th Division / Foot company 4"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-102",
+    "formationId": "GA-18",
+    "unit": "Foot company 5",
+    "contingent": "Polish",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "18th Division / Foot company 5"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-103",
+    "formationId": "GA-V",
+    "unit": "14th Foot",
+    "contingent": "Polish",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "V Corps / 14th Foot"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-104",
+    "formationId": "GA-V",
+    "unit": "2nd Horse",
+    "contingent": "Polish",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "V Corps / 2nd Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-105",
+    "formationId": "GA-V",
+    "unit": "Regimental artillery group",
+    "contingent": "Polish",
+    "measure": "guns",
+    "count": 3,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "V Corps / Regimental artillery group"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-106",
+    "formationId": "GA-23",
+    "unit": "1st Foot",
+    "contingent": "Westphalian",
+    "measure": "guns",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "23rd Division / 1st Foot"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-107",
+    "formationId": "GA-24",
+    "unit": "2nd Foot",
+    "contingent": "Westphalian",
+    "measure": "guns",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "24th Division / 2nd Foot"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-108",
+    "formationId": "GA-24",
+    "unit": "Guard horse, two companies",
+    "contingent": "Westphalian",
+    "measure": "guns",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "24th Division / Guard horse, two companies"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-109",
+    "formationId": "GA-VIII",
+    "unit": "Guard horse, cavalry detachment",
+    "contingent": "Westphalian",
+    "measure": "guns",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "VIII Corps / Guard horse, cavalry detachment"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-110",
+    "formationId": "GA-G",
+    "unit": "Old Guard reserve foot company 4",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Imperial Guard / Old Guard reserve foot company 4"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-111",
+    "formationId": "GA-G",
+    "unit": "Old Guard reserve foot company 5",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Imperial Guard / Old Guard reserve foot company 5"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-112",
+    "formationId": "GA-G",
+    "unit": "Old Guard reserve foot company 6",
+    "contingent": "French",
+    "measure": "guns",
+    "count": 9,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Imperial Guard / Old Guard reserve foot company 6"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-113",
+    "formationId": "GA-C4",
+    "unit": "3rd Horse",
+    "contingent": "Polish",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "IV Reserve Cavalry Corps / 3rd Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-114",
+    "formationId": "GA-C4",
+    "unit": "4th Horse",
+    "contingent": "Polish",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "IV Reserve Cavalry Corps / 4th Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-115",
+    "formationId": "GA-H7",
+    "unit": "2nd Horse",
+    "contingent": "Westphalian",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "7th Cuirassier Division / 2nd Horse (Westphalian)"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-116",
+    "formationId": "GA-H7",
+    "unit": "2nd Horse",
+    "contingent": "Saxon",
+    "measure": "guns",
+    "count": 6,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "7th Cuirassier Division / 2nd Horse (Saxon)"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-117",
+    "formationId": "GA-IG",
+    "unit": "Guard Dragoons",
+    "contingent": "Italian",
+    "measure": "squadrons",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Italian Royal Guard / Guard Dragoons"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-118",
+    "formationId": "GA-IG",
+    "unit": "Queen’s Dragoons",
+    "contingent": "Italian",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Italian Royal Guard / Queen’s Dragoons"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-119",
+    "formationId": "GA-IV",
+    "unit": "2nd Chasseurs",
+    "contingent": "Italian",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "unitId": "GA-IT2",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "IV Corps / 2nd Chasseurs"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-120",
+    "formationId": "GA-IV",
+    "unit": "3rd Chasseurs",
+    "contingent": "Italian",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "unitId": "GA-IT3",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "IV Corps / 3rd Chasseurs"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-121",
+    "formationId": "GA-BC",
+    "unit": "3rd Light Horse",
+    "contingent": "Bavarian",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "unitId": "GA-BC3",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Bavarian Cavalry Division / 3rd Light Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-122",
+    "formationId": "GA-BC",
+    "unit": "6th Light Horse",
+    "contingent": "Bavarian",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "unitId": "GA-BC6",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Bavarian Cavalry Division / 6th Light Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-123",
+    "formationId": "GA-BC",
+    "unit": "4th Light Horse",
+    "contingent": "Bavarian",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "unitId": "GA-BC4",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Bavarian Cavalry Division / 4th Light Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-124",
+    "formationId": "GA-BC",
+    "unit": "5th Light Horse",
+    "contingent": "Bavarian",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "unitId": "GA-BC5",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Bavarian Cavalry Division / 5th Light Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-125",
+    "formationId": "GA-V",
+    "unit": "4th Chasseurs",
+    "contingent": "Polish",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "V Corps / 4th Chasseurs"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-126",
+    "formationId": "GA-V",
+    "unit": "12th Uhlans",
+    "contingent": "Polish",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "V Corps / 12th Uhlans"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-127",
+    "formationId": "GA-V",
+    "unit": "5th Chasseurs",
+    "contingent": "Polish",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "V Corps / 5th Chasseurs"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-128",
+    "formationId": "GA-V",
+    "unit": "13th Hussars",
+    "contingent": "Polish",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "V Corps / 13th Hussars"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-129",
+    "formationId": "GA-V",
+    "unit": "1st Chasseurs",
+    "contingent": "Polish",
+    "measure": "squadrons",
+    "count": 1,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "V Corps / 1st Chasseurs"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-130",
+    "formationId": "GA-VIII",
+    "unit": "1st Hussars",
+    "contingent": "Westphalian",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "VIII Corps / 1st Hussars"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-131",
+    "formationId": "GA-VIII",
+    "unit": "2nd Hussars",
+    "contingent": "Westphalian",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "VIII Corps / 2nd Hussars"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-132",
+    "formationId": "GA-L1",
+    "unit": "6th Uhlans",
+    "contingent": "Polish",
+    "measure": "squadrons",
+    "count": null,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "1st Light Cavalry Division / 6th Uhlans"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-133",
+    "formationId": "GA-L1",
+    "unit": "8th Uhlans",
+    "contingent": "Polish",
+    "measure": "squadrons",
+    "count": null,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "1st Light Cavalry Division / 8th Uhlans"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-134",
+    "formationId": "GA-L2",
+    "unit": "10th Hussars",
+    "contingent": "Polish",
+    "measure": "squadrons",
+    "count": null,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "2nd Light Cavalry Division / 10th Hussars"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-135",
+    "formationId": "GA-L2",
+    "unit": "1st Uhlans",
+    "contingent": "Prussian",
+    "measure": "squadrons",
+    "count": null,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "2nd Light Cavalry Division / 1st Uhlans"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-136",
+    "formationId": "GA-H4",
+    "unit": "1st Carabiniers",
+    "contingent": "French",
+    "measure": "squadrons",
+    "count": null,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "4th Cuirassier Division / 1st Carabiniers"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-137",
+    "formationId": "GA-H4",
+    "unit": "2nd Carabiniers",
+    "contingent": "French",
+    "measure": "squadrons",
+    "count": null,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "4th Cuirassier Division / 2nd Carabiniers"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-138",
+    "formationId": "GA-H6",
+    "unit": "28th Dragoons",
+    "contingent": "French",
+    "measure": "squadrons",
+    "count": null,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "6th Heavy Cavalry Division / 28th Dragoons"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-139",
+    "formationId": "GA-L4",
+    "unit": "3rd Uhlans",
+    "contingent": "Polish",
+    "measure": "squadrons",
+    "count": null,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "4th Light Cavalry Division / 3rd Uhlans"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-140",
+    "formationId": "GA-L4",
+    "unit": "15th Uhlans",
+    "contingent": "Polish",
+    "measure": "squadrons",
+    "count": null,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "4th Light Cavalry Division / 15th Uhlans"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-141",
+    "formationId": "GA-L4",
+    "unit": "16th Uhlans",
+    "contingent": "Polish",
+    "measure": "squadrons",
+    "count": null,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "4th Light Cavalry Division / 16th Uhlans"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-142",
+    "formationId": "GA-H7",
+    "unit": "14th Cuirassiers",
+    "contingent": "Polish",
+    "measure": "squadrons",
+    "count": null,
+    "status": "listed",
+    "unitId": "GA-H7P",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "7th Cuirassier Division / 14th Cuirassiers"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-143",
+    "formationId": "GA-H7",
+    "unit": "Garde du Corps",
+    "contingent": "Saxon",
+    "measure": "squadrons",
+    "count": null,
+    "status": "listed",
+    "unitId": "GA-H7S",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "7th Cuirassier Division / Garde du Corps"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-144",
+    "formationId": "R-04",
+    "unit": "Tobolsk",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "unitId": "R-04T",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "4th Division / Tobolsk"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 1
+  },
+  {
+    "id": "UNIT-145",
+    "formationId": "R-04",
+    "unit": "Volhynia",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "unitId": "R-04V",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "4th Division / Volhynia"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 1
+  },
+  {
+    "id": "UNIT-146",
+    "formationId": "R-04",
+    "unit": "Kremenchug",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "unitId": "R-04K",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "4th Division / Kremenchug"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 2
+  },
+  {
+    "id": "UNIT-147",
+    "formationId": "R-04",
+    "unit": "Minsk",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "unitId": "R-04M",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "4th Division / Minsk"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 2
+  },
+  {
+    "id": "UNIT-148",
+    "formationId": "R-04",
+    "unit": "34th Jäger",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "unitId": "R-0434",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "4th Division / 34th Jäger"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 3
+  },
+  {
+    "id": "UNIT-149",
+    "formationId": "R-04",
+    "unit": "4th Jäger",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "unitId": "R-0404",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "4th Division / 4th Jäger"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 3
+  },
+  {
+    "id": "UNIT-150",
+    "formationId": "R-G1",
+    "unit": "Leib Grenadiers",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "1st Grenadier Division / Leib Grenadiers"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 1
+  },
+  {
+    "id": "UNIT-151",
+    "formationId": "R-G1",
+    "unit": "Count Arakcheyev Grenadiers",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "1st Grenadier Division / Count Arakcheyev Grenadiers"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 1
+  },
+  {
+    "id": "UNIT-152",
+    "formationId": "R-G1",
+    "unit": "Pavlovsk Grenadiers",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "1st Grenadier Division / Pavlovsk Grenadiers"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 2
+  },
+  {
+    "id": "UNIT-153",
+    "formationId": "R-G1",
+    "unit": "Yekaterinoslav Grenadiers",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "1st Grenadier Division / Yekaterinoslav Grenadiers"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 2
+  },
+  {
+    "id": "UNIT-154",
+    "formationId": "R-G1",
+    "unit": "St Petersburg Grenadiers",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "1st Grenadier Division / St Petersburg Grenadiers"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 3
+  },
+  {
+    "id": "UNIT-155",
+    "formationId": "R-G1",
+    "unit": "Tavrida Grenadiers",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "1st Grenadier Division / Tavrida Grenadiers"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 3
+  },
+  {
+    "id": "UNIT-156",
+    "formationId": "R-G2",
+    "unit": "Kiev Grenadiers",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "2nd Grenadier Division / Kiev Grenadiers"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 1
+  },
+  {
+    "id": "UNIT-157",
+    "formationId": "R-G2",
+    "unit": "Moscow Grenadiers",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "2nd Grenadier Division / Moscow Grenadiers"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 1
+  },
+  {
+    "id": "UNIT-158",
+    "formationId": "R-G2",
+    "unit": "Astrakhan Grenadiers",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "2nd Grenadier Division / Astrakhan Grenadiers"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 2
+  },
+  {
+    "id": "UNIT-159",
+    "formationId": "R-G2",
+    "unit": "Fanagoria Grenadiers",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "2nd Grenadier Division / Fanagoria Grenadiers"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 2
+  },
+  {
+    "id": "UNIT-160",
+    "formationId": "R-G2",
+    "unit": "Siberia Grenadiers",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "2nd Grenadier Division / Siberia Grenadiers"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 3
+  },
+  {
+    "id": "UNIT-161",
+    "formationId": "R-G2",
+    "unit": "Malorossia Grenadiers",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "2nd Grenadier Division / Malorossia Grenadiers"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 3
+  },
+  {
+    "id": "UNIT-162",
+    "formationId": "R-12",
+    "unit": "Narva",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "12th Division / Narva"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 1
+  },
+  {
+    "id": "UNIT-163",
+    "formationId": "R-12",
+    "unit": "Smolensk",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "12th Division / Smolensk"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 1
+  },
+  {
+    "id": "UNIT-164",
+    "formationId": "R-12",
+    "unit": "New Ingermanland",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "12th Division / New Ingermanland"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 2
+  },
+  {
+    "id": "UNIT-165",
+    "formationId": "R-12",
+    "unit": "Aleksopol",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "12th Division / Aleksopol"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 2
+  },
+  {
+    "id": "UNIT-166",
+    "formationId": "R-12",
+    "unit": "6th Jäger",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "12th Division / 6th Jäger"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 3
+  },
+  {
+    "id": "UNIT-167",
+    "formationId": "R-12",
+    "unit": "41st Jäger",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "12th Division / 41st Jäger"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 3
+  },
+  {
+    "id": "UNIT-168",
+    "formationId": "R-24",
+    "unit": "Ufa",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "24th Division / Ufa"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 1
+  },
+  {
+    "id": "UNIT-169",
+    "formationId": "R-24",
+    "unit": "Shirvan",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "24th Division / Shirvan"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 1
+  },
+  {
+    "id": "UNIT-170",
+    "formationId": "R-24",
+    "unit": "Butyrsk",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "24th Division / Butyrsk"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 2
+  },
+  {
+    "id": "UNIT-171",
+    "formationId": "R-24",
+    "unit": "Tomsk",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "24th Division / Tomsk"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 2
+  },
+  {
+    "id": "UNIT-172",
+    "formationId": "R-24",
+    "unit": "19th Jäger",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "24th Division / 19th Jäger"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 3
+  },
+  {
+    "id": "UNIT-173",
+    "formationId": "R-24",
+    "unit": "40th Jäger",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "24th Division / 40th Jäger"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      3
+    ],
+    "brigadeNumber": 3
+  },
+  {
+    "id": "UNIT-174",
+    "formationId": "R-GD",
+    "unit": "Preobrazhensky",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 3,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Guard Infantry Division / Preobrazhensky"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "UNIT-175",
+    "formationId": "R-GD",
+    "unit": "Semyonovsky",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 3,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Guard Infantry Division / Semyonovsky"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "UNIT-176",
+    "formationId": "R-GD",
+    "unit": "Izmailovsky",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 3,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Guard Infantry Division / Izmailovsky"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "UNIT-177",
+    "formationId": "R-GD",
+    "unit": "Lithuanian",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 3,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Guard Infantry Division / Lithuanian"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "UNIT-178",
+    "formationId": "R-GD",
+    "unit": "Life Guard Jägers",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 3,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Guard Infantry Division / Life Guard Jägers"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "UNIT-179",
+    "formationId": "R-GD",
+    "unit": "Finland",
+    "contingent": "Russian imperial",
+    "measure": "battalions",
+    "count": 3,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Guard Infantry Division / Finland"
+      }
+    ],
+    "battalionNumbers": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "UNIT-180",
+    "formationId": "R-03",
+    "unit": "Combined Grenadier Battalion 1",
+    "contingent": "Russian imperial",
+    "measure": "companies",
+    "count": 3,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "3rd Division / Combined Grenadier Battalion 1"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-181",
+    "formationId": "R-03",
+    "unit": "Combined Grenadier Battalion 2",
+    "contingent": "Russian imperial",
+    "measure": "companies",
+    "count": 3,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "3rd Division / Combined Grenadier Battalion 2"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-182",
+    "formationId": "R-04",
+    "unit": "4th Battery",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "4th Division / 4th Battery"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-183",
+    "formationId": "R-04",
+    "unit": "7th Light",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "4th Division / 7th Light"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-184",
+    "formationId": "R-04",
+    "unit": "8th Light",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "4th Division / 8th Light"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-185",
+    "formationId": "R-17",
+    "unit": "17th Battery",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "17th Division / 17th Battery"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-186",
+    "formationId": "R-17",
+    "unit": "32nd Light",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "17th Division / 32nd Light"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-187",
+    "formationId": "R-17",
+    "unit": "33rd Light",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "17th Division / 33rd Light"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-188",
+    "formationId": "R-07",
+    "unit": "7th Position",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "7th Division / 7th Position"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-189",
+    "formationId": "R-07",
+    "unit": "12th Light",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "7th Division / 12th Light"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-190",
+    "formationId": "R-07",
+    "unit": "13th Light",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "7th Division / 13th Light"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-191",
+    "formationId": "R-24",
+    "unit": "24th Battery",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "24th Division / 24th Battery"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-192",
+    "formationId": "R-24",
+    "unit": "45th Light",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "24th Division / 45th Light"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-193",
+    "formationId": "R-24",
+    "unit": "46th Light",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "24th Division / 46th Light"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-194",
+    "formationId": "R-G2",
+    "unit": "11th Battery",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "2nd Grenadier Division / 11th Battery"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-195",
+    "formationId": "R-G2",
+    "unit": "21st Light detachment",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "2nd Grenadier Division / 21st Light detachment"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-196",
+    "formationId": "R-V",
+    "unit": "1st Guard Battery",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "V Infantry Corps / 1st Guard Battery"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-197",
+    "formationId": "R-V",
+    "unit": "2nd Guard Battery",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "V Infantry Corps / 2nd Guard Battery"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-198",
+    "formationId": "R-V",
+    "unit": "1st Guard Light",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "V Infantry Corps / 1st Guard Light"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-199",
+    "formationId": "R-V",
+    "unit": "2nd Guard Light",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "V Infantry Corps / 2nd Guard Light"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-200",
+    "formationId": "R-V",
+    "unit": "Guard Equipazh attachment",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 2,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "V Infantry Corps / Guard Equipazh attachment"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-201",
+    "formationId": "R-V",
+    "unit": "1st Guard Horse",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "V Infantry Corps / 1st Guard Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-202",
+    "formationId": "R-V",
+    "unit": "2nd Guard Horse",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "V Infantry Corps / 2nd Guard Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-203",
+    "formationId": "R-C1",
+    "unit": "2nd Horse",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "I Reserve Cavalry Corps / 2nd Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-204",
+    "formationId": "R-C2",
+    "unit": "6th Horse",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "II Reserve Cavalry Corps / 6th Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-205",
+    "formationId": "R-C3",
+    "unit": "7th Horse",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "III Reserve Cavalry Corps / 7th Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-206",
+    "formationId": "R-C4",
+    "unit": "8th Horse",
+    "contingent": "Russian imperial",
+    "measure": "guns",
+    "count": 12,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "IV Reserve Cavalry Corps / 8th Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-207",
+    "formationId": "R-H1",
+    "unit": "Chevalier Guard",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "1st Cuirassier Division / Chevalier Guard"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-208",
+    "formationId": "R-H1",
+    "unit": "Life Guard Horse",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "1st Cuirassier Division / Life Guard Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-209",
+    "formationId": "R-H1",
+    "unit": "His Majesty’s Cuirassiers",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "1st Cuirassier Division / His Majesty’s Cuirassiers"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-210",
+    "formationId": "R-H1",
+    "unit": "Her Majesty’s Cuirassiers",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "1st Cuirassier Division / Her Majesty’s Cuirassiers"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-211",
+    "formationId": "R-C1",
+    "unit": "Life Guard Dragoons",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "I Reserve Cavalry Corps / Life Guard Dragoons"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-212",
+    "formationId": "R-C1",
+    "unit": "Life Guard Cossacks",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "I Reserve Cavalry Corps / Life Guard Cossacks"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-213",
+    "formationId": "R-C1",
+    "unit": "Nezhinsk Dragoons",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "I Reserve Cavalry Corps / Nezhinsk Dragoons"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-214",
+    "formationId": "R-C1",
+    "unit": "Life Guard Uhlans",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 3,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "I Reserve Cavalry Corps / Life Guard Uhlans"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-215",
+    "formationId": "R-C1",
+    "unit": "Elisavetgrad Hussars",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "I Reserve Cavalry Corps / Elisavetgrad Hussars"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-216",
+    "formationId": "R-C2",
+    "unit": "Moscow Dragoons",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "II Reserve Cavalry Corps / Moscow Dragoons"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-217",
+    "formationId": "R-C2",
+    "unit": "Pskov Dragoons",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "II Reserve Cavalry Corps / Pskov Dragoons"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-218",
+    "formationId": "R-C3",
+    "unit": "Siberia Dragoons",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "III Reserve Cavalry Corps / Siberia Dragoons"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-219",
+    "formationId": "R-C3",
+    "unit": "Mariupol Hussars",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "III Reserve Cavalry Corps / Mariupol Hussars"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-220",
+    "formationId": "R-C3",
+    "unit": "Sumsk Hussars",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "III Reserve Cavalry Corps / Sumsk Hussars"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-221",
+    "formationId": "R-C4",
+    "unit": "Kharkov Dragoons",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "IV Reserve Cavalry Corps / Kharkov Dragoons"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-222",
+    "formationId": "R-C4",
+    "unit": "Chernigov Dragoons",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "IV Reserve Cavalry Corps / Chernigov Dragoons"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-223",
+    "formationId": "R-C4",
+    "unit": "Novorossiisk Dragoons",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "IV Reserve Cavalry Corps / Novorossiisk Dragoons"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-224",
+    "formationId": "R-C4",
+    "unit": "Akhtyrsk Hussars",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "IV Reserve Cavalry Corps / Akhtyrsk Hussars"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-225",
+    "formationId": "R-C4",
+    "unit": "Lithuanian Uhlans",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "IV Reserve Cavalry Corps / Lithuanian Uhlans"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-226",
+    "formationId": "R-C1",
+    "unit": "Black Sea Guard Sotnya",
+    "contingent": "Black Sea Cossack",
+    "measure": "sotnyas",
+    "count": 1,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "I Reserve Cavalry Corps / Black Sea Guard Sotnya"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-227",
+    "formationId": "R-IR1",
+    "unit": "Ataman",
+    "contingent": "Don Cossack",
+    "measure": "sotnyas",
+    "count": 7,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Irregular forces / Ataman"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-228",
+    "formationId": "R-IR1",
+    "unit": "1st Bashkir",
+    "contingent": "Bashkir",
+    "measure": "sotnyas",
+    "count": 5,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Irregular forces / 1st Bashkir"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-229",
+    "formationId": "R-IR1",
+    "unit": "Perekop Horse",
+    "contingent": "Tatar",
+    "measure": "sotnyas",
+    "count": 5,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Irregular forces / Perekop Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-230",
+    "formationId": "R-IR1",
+    "unit": "Simferopol Horse",
+    "contingent": "Tatar",
+    "measure": "sotnyas",
+    "count": 5,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Irregular forces / Simferopol Horse"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-231",
+    "formationId": "R-IR2",
+    "unit": "Bykhalov I",
+    "contingent": "Don Cossack",
+    "measure": "sotnyas",
+    "count": 5,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Irregular troops / Bykhalov I"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-232",
+    "formationId": "R-IR2",
+    "unit": "Grekov XXI",
+    "contingent": "Don Cossack",
+    "measure": "sotnyas",
+    "count": 5,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Irregular troops / Grekov XXI"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-233",
+    "formationId": "R-IR2",
+    "unit": "Ilovaisky X",
+    "contingent": "Don Cossack",
+    "measure": "sotnyas",
+    "count": 5,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Irregular troops / Ilovaisky X"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-234",
+    "formationId": "R-IR2",
+    "unit": "Ilovaisky XI",
+    "contingent": "Don Cossack",
+    "measure": "sotnyas",
+    "count": 5,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Irregular troops / Ilovaisky XI"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-235",
+    "formationId": "R-IR2",
+    "unit": "Karpov II",
+    "contingent": "Don Cossack",
+    "measure": "sotnyas",
+    "count": 5,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Irregular troops / Karpov II"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-236",
+    "formationId": "R-IR2",
+    "unit": "Komissarov I",
+    "contingent": "Don Cossack",
+    "measure": "sotnyas",
+    "count": 5,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Irregular troops / Komissarov I"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-237",
+    "formationId": "R-IR2",
+    "unit": "Melnikov IV",
+    "contingent": "Don Cossack",
+    "measure": "sotnyas",
+    "count": 5,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Irregular troops / Melnikov IV"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-238",
+    "formationId": "R-IR2",
+    "unit": "Sysoyev III",
+    "contingent": "Don Cossack",
+    "measure": "sotnyas",
+    "count": 5,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Irregular troops / Sysoyev III"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-239",
+    "formationId": "R-C1",
+    "unit": "Life Guard Hussars",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "I Reserve Cavalry Corps / Life Guard Hussars"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-240",
+    "formationId": "R-C2",
+    "unit": "Izumsk Hussars",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "II Reserve Cavalry Corps / Izumsk Hussars"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-241",
+    "formationId": "R-C2",
+    "unit": "Polish Uhlans",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 8,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "II Reserve Cavalry Corps / Polish Uhlans"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-242",
+    "formationId": "R-C3",
+    "unit": "Courland Dragoons",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "III Reserve Cavalry Corps / Courland Dragoons"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-243",
+    "formationId": "R-C3",
+    "unit": "Orenburg Dragoons",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "III Reserve Cavalry Corps / Orenburg Dragoons"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-244",
+    "formationId": "R-C3",
+    "unit": "Irkutsk Dragoons",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "III Reserve Cavalry Corps / Irkutsk Dragoons"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-245",
+    "formationId": "R-C4",
+    "unit": "Kiev Dragoons",
+    "contingent": "Russian imperial",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "IV Reserve Cavalry Corps / Kiev Dragoons"
+      }
+    ]
+  },
+  {
+    "id": "UNIT-246",
+    "formationId": "GA-VIII",
+    "unit": "Guard Light Horse",
+    "contingent": "Westphalian",
+    "measure": "squadrons",
+    "count": 4,
+    "status": "listed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "VIII Corps / Guard Light Horse"
+      }
+    ]
+  }
+]

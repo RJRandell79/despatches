@@ -19,10 +19,12 @@ Initial research questions from the project scoping discussion. These are open q
 | U013 | Weather and ground conditions | Open | Contemporary descriptions |
 | U014 | Historical road alignment and condition | Open | Historical cartography and surveys |
 | U015 | Who entered and who secured the Great Redoubt? | In review | [Caulaincourt](commanders/french/auguste-de-caulaincourt.md) · Compare the 18th Bulletin with Saxon, Polish, French infantry and Russian testimony. Check the location and sequence of his death. |
-| U016 | When was Bagration wounded? | In review | [Competing chronologies](commanders/russian/pyotr-bagration.md) · Check the first assault on the redoubt, II Corps arrival and Dokhturov’s handover together |
+| U016 | When was Bagration wounded? | In review | [Competing chronologies](commanders/russian/pyotr-bagration.md) · P2 · Separate the wound, evacuation, receipt of news and arrival of Dokhturov. Check the original Saint-Priest and N. B. Golitsyn texts |
 | U017 | Which birth years should be used for Kutuzov, Barclay and Dokhturov? | In review | Compare birthYearClaims in [people](data/commanders.json) with registers, service lists and genealogies. The display years are provisional |
 | U018 | How many horses did Barclay lose at Borodino? | In review | [Four or five](commanders/russian/mikhail-barclay-de-tolly.md) · Seek contemporary staff testimony and distinguish mounts hit, killed or replaced |
 | U019 | What treatment did Bagration decline? | In review | [Treatment history](commanders/russian/pyotr-bagration.md) · Compare the Moscow consultation with testimony specifically identifying a proposed amputation |
+| U020 | Which guns count towards each formation? | In review | [Artillery reconciliation](armies/organisation.md) · Resolve IV Corps reserve and actual equipment by date |
+| U021 | Who was killed, wounded or captured and when? | Open | [N4–N9 and P7–P11](notes-index.md) · Link each report to a person, distinguish wound date from death and reconcile the 5–7 September window before aggregating |
 
 ## Resolution template
 
