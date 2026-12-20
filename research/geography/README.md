@@ -6,7 +6,7 @@ Start with [historical map alignment](alignment.md), then follow the [Kolocha cr
 
 ## Milestone 2.1
 
-[French survey diagnostic and reproduction](pressat.md) · [Source audit](pressat-sources.md) · [Residual plot](pressat.svg)
+[French survey diagnostic and reproduction](pressat.md) · [Source audit](pressat-sources.md) · [Full Russian edition](pressat-russian.md) · [Residual plot](pressat.svg)
 
 ## Latest findings
 

@@ -4,7 +4,7 @@
 
 ![Native WebP fitted to a local grid, showing ten comparisons and six caution areas](pressat.svg)
 
-[Full plot](pressat.svg) · [Source and date audit](pressat-sources.md) · [Raw observations](../data/pressat-picks.csv) · [Matrices and residuals](../data/pressat-results.json) · [Modern references](../data/gazetteer.csv)
+[Russian edition follow-up](pressat-russian.md) · [Full plot](pressat.svg) · [Source and date audit](pressat-sources.md) · [Raw observations](../data/pressat-picks.csv) · [Matrices and residuals](../data/pressat-results.json) · [Modern references](../data/gazetteer.csv)
 
 ## What the measurements support
 
@@ -50,7 +50,7 @@ FR01–04 repeat the church and three separated settlement proxies of P01–04 f
 English pp. 4–5, 56–58, figs. 1 and 52 correspond to Russian fig. 100 for damage. Follow the prose on p. 58 where internal numbering differs. [Plot code](pressat_plot.py) stores broad review windows on the original grid. These are not surveyed tear polygons.
 
 - **A · Semyonovskoye.** The lettering, track and rays from work 5 indicate a clockwise skew. FR07 alone cannot separate translation from rotation or settlement change. A sensitivity test rotates it −2°, 0°, +2° about the warning centre (783.5,705.5). Errors are 80.27, 79.53, 82.06 m. The pivot and angles are assumptions. Obtain corresponding pencil lines and track segments on both sides before correction.
-- **B · Borodino, lower Gorki and Raevsky.** Fit only Doronino and Utitsa and compare the FR01–02 pair. Matching their midpoint would require +71 E, −102 N, then +1.34° counterclockwise and a 1.138 scale factor about that midpoint. This two-to-two comparison has no redundancy. Gorki may straddle the tear. The large scale discrepancy precludes interpreting the result as a rigid repair. Check the displaced road, Stonets crossing of the tear and two pencil lines against the 1911 photograph. Keep work 6 out.
+- **B · Borodino, lower Gorki and Raevsky.** Fit only Doronino and Utitsa and compare the FR01–02 pair. Matching their midpoint would require +71 E, −102 N, then +1.34° counterclockwise and a 1.138 scale factor about that midpoint. This two-to-two comparison has no redundancy. Gorki may straddle the tear. The large scale discrepancy precludes interpreting the result as a rigid repair. Check the displaced road, Stonets crossing of the tear and two pencil lines against M24 and M43. The 1911 photograph already shows major damage (PA p. 142). Keep work 6 out.
 - **C · Gryaz.** The reported 4–5 mm overlap towards Bezzubovo implies 57.6–72 m at nominal scale, about 6–8 WebP pixels. No matched Gryaz control or internal baseline. Direction in page space matters. No estimated rotation or correction. The adjacent legend also moved.
 - **D–F.** Fig. 1 flags the added eastern strip, the erroneous Moskva course and a western edge patch. Do not extend the central fit using these. The separately mounted Ilyinskoe detail needs its own test.
 
@@ -79,6 +79,6 @@ done
 
 Run `python3 -B research/geography/pressat.py --write` to rebuild JSON and SVG. Without that flag the script compares both outputs, checks IDs, role order, bounds, references, extent and conversions. Use normal Python with assertions enabled. To inspect a private raster locally, run `python3 -B research/geography/pressat.py --overlay /outside/repo/IMG_5901.webp`. Open the new pressat-private.svg beside the source in a browser. The hash is checked and existing output is never overwritten. Keep it private.
 
-Validation passed for 39 catalogue rows, 52 gazetteer records, 15 Toll picks, 8 modern reference points, 117 sources and the existing military registers. M02 adds 24 image observations of 12 candidate sites, including two excluded sites. M03 is the only other fitted map family. The 62 field observations remain 19 K, 6 T, 35 R and 2 F. No new crossing, settlement boundary or work reconstructed. Network, elevation and historical state checks await those datasets.
+Initial validation at `270f5a5` passed for 39 catalogue rows, 52 gazetteer records, 15 Toll picks, 8 modern reference points, 117 sources and the existing military registers. M02 adds 24 image observations of 12 candidate sites, including two excluded sites. M03 is the only other fitted map family. The 62 field observations remain 19 K, 6 T, 35 R and 2 F. No new crossing, settlement boundary or work reconstructed. Network, elevation and historical state checks await those datasets.
 
 **Review gate.** For 2.2 show the source image only where authorised, with the control/check split, warning areas, uncertainty and source access visible at every zoom. Keep transformed points separate from historical features. Before tracing, secure independent terrain checks around each repair and outside the present hull, then compare held-out errors against this baseline.

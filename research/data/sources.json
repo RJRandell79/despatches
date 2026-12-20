@@ -1285,5 +1285,16 @@
     "notes": "Napoleonic series, three Borodino situations. Index only.",
     "reviewStatus": "extract-reviewed",
     "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-NOTE-006",
+    "author": "Project research notes",
+    "title": "What the complete Russian edition changes",
+    "type": "research-notes",
+    "language": "en",
+    "url": "geography/pressat-russian.md",
+    "notes": "Index to SRC-MAP-FR-001. Derived source, no additional survey.",
+    "reviewStatus": "indexed",
+    "rightsStatus": "not-assessed"
   }
 ]

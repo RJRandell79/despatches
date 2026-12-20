@@ -166,3 +166,4 @@ The page numbers in this group refer to the English PDFs compiled and translated
 - **SRC-GEO-026** — Sobory.ru. [Бородино, Смоленская церковь](https://sobory.ru/article/?object=00458). Entry 00458, coordinate field and construction interval. Reference point unspecified.
 - **SRC-GEO-027** — Borodino parish. [Храм Иконы Божией Матери Смоленская в Бородино](https://borodino.cerkov.ru/). Parish history, 1941 damage and later restoration.
 - **SRC-MAP-EN-002** — West Point Digital History Center. [Atlases](https://dhc.westpoint.edu/atlases/). Napoleonic series, three Borodino situations. Index only.
+- **SRC-NOTE-006** — Project research notes. [What the complete Russian edition changes](geography/pressat-russian.md). M40–43 and the M36 comparison, derived from SRC-MAP-FR-001.

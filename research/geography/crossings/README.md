@@ -37,7 +37,7 @@ Petrov places Yermolov with Seslavin and attributes the order to Yermolov. Karpe
 ## Engineering and the cavalry raid
 
 - **K14 and T06.** Vikkel (SRC-GEO-011, PDF p. 2, n. 9) reports repairs on the Kolotsky approach on the night of 2–3 September. The bridge repaired on the Kolocha cannot yet be equated with K09. Four bridges and fifteen prepared descents on 4–6 September concerned internal communications throughout the position. The journal is cited through Vikkel. Do not assign all four to this river.
-- **K07–K08 and T03–T04.** First trace the Kolocha approaches by Novoye and Maloye. Then trace the Voina near Bezzubovo. Foord pp. 213–214 describes the Italian Guard using the mill dam and the Cossacks finding a ford. Nechaev (SRC-GEO-018) places Platov’s passage north of the village. The dam and the ford are distinct route hypotheses. Keep Maloye separate from Staroye Selo pending identification.
+- **K07–K08 and T03–T04.** First trace the Kolocha approaches by Novoye and Maloye. Then trace the Voina near Bezzubovo. Foord pp. 213–214 describes the Italian Guard using the mill dam and the Cossacks finding a ford. Nechaev (SRC-GEO-018) places Platov’s passage north of the village. The dam and the ford are distinct route hypotheses. Keep Maloye separate from Staroye Selo. PA Russian pp. 121, 123 and 231 assign the French label *Maloe* to Goroshkovo. The unnamed village at the fold, mill and downstream ford is the [K08 candidate](../pressat-russian.md). Leave the landing points unset.
 - **T05.** Saint-Hilaire p. 16 places Dufour across the Semyonovsky ravine. The passage establishes movement without specifying any structure.
 
 ## Reading the survey after the fighting
