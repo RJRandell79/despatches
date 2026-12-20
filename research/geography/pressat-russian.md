@@ -33,6 +33,8 @@ The implied widths agree within about 1%. Tick selection alone can explain that 
 
 **Repair priority.** PA p. 142 reports that the main damage was already visible in 1911. The date of individual repairs remains uncertain. The 87 × 80 cm photographic object in fig. 139 comprises four mounted pieces and has its own joins. Use it to compare damage. To test earlier continuity, request sheet 2 dated 5 March 1815 and compare surviving road and drainage strokes across each tear. Allow for copied simplification and corrections. Do not use the copy to set an absolute position.
 
+[Survey diagrams and Chapter 4 area check](pressat-controls.md) distinguish the modelled traverses, physical punctures and modern registration. The reported 127 km² supports the fitted scale over the printed bars.
+
 ## Control and identity decisions
 
 - **Maloye.** PA pp. 121, 123 and 231 assign the French word *Maloe* to Goroshkovo. Actual Maloye has no name on the manuscript. PA describes a fold, mill and downstream ford on the Kolocha. This supports the identity test for K08, not exact coordinates. Keep G15 separate. The editorial names on fig. 48 may differ from the original ink.

@@ -56,6 +56,8 @@ PA, SRC-MAP-FR-001 pp. 94–97, table 1 and figs. 61–63, report **nine bridge 
 
 Keep T01 on the Voinka and T02 on the Stonets outside the nine. The Russian engineer report of four bridges in three days, quoted in SRC-BOOK-001 p. 79, counts construction across the position. It cannot simply be added to the survey. The [engineer listings](../evidence.md#crossings) identify available units only.
 
+[Table 1 row check](../pressat-controls.md#inventory-check-and-limits) gives 20 dams against the printed 19. The breached Voinka dam may account for the difference.
+
 ## U006 evidence still needed
 
 Compare the individual symbols in figs. 62–63 and 78 with the original, marking left and right approaches, mill channel and road continuity. Test the order and spacing against Petrov’s complete text and the Guard Naval Crew’s orders. Seek an IV Corps engineer journal identifying the construction sites west of Borodino before assigning Eugène a specific route.

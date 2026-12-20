@@ -4,7 +4,7 @@
 
 ![Native WebP fitted to a local grid, showing ten comparisons and six caution areas](pressat.svg)
 
-[Russian edition follow-up](pressat-russian.md) · [Full plot](pressat.svg) · [Source and date audit](pressat-sources.md) · [Raw observations](../data/pressat-picks.csv) · [Matrices and residuals](../data/pressat-results.json) · [Modern references](../data/gazetteer.csv)
+[Survey points and 127 km² test](pressat-controls.md) · [Russian edition follow-up](pressat-russian.md) · [Full plot](pressat.svg) · [Source and date audit](pressat-sources.md) · [Raw observations](../data/pressat-picks.csv) · [Matrices and residuals](../data/pressat-results.json) · [Modern references](../data/gazetteer.csv)
 
 ## What the measurements support
 
