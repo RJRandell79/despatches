@@ -54,6 +54,9 @@ for row in field:
     require('| ' + row['uncertaintyId'] + ' |' in uncertainties, row)
 
 
+phase_lines = (root / 'phase-2-battlefield-reconstruction.md').read_text(encoding='utf8').splitlines()
+
+
 def geographic_rows(name, pattern):
     with (root / 'data' / name).open(encoding='utf-8', newline='') as stream:
         rows = list(csv.DictReader(stream))
@@ -63,7 +66,8 @@ def geographic_rows(name, pattern):
         require(None not in row and None not in row.values() and re.fullmatch(pattern, key), row)
         if 'noteLine' in row:
             note = row.get('noteSource', row['sourceId'])
-            lengths = {'SRC-NOTE-002': 306, 'SRC-NOTE-003': 433, 'SRC-NOTE-004': 252}
+            lengths = {'SRC-NOTE-002': 306, 'SRC-NOTE-003': 433, 'SRC-NOTE-004': 252,
+                       'SRC-NOTE-005': len(phase_lines)}
             require(note in sources and 1 <= int(row['noteLine']) <= lengths.get(note, 0), row)
     return register
 
@@ -103,6 +107,8 @@ for row in places.values():
 maps = geographic_rows('map-catalogue.csv', r'M[0-9]{2,}')
 for row in maps.values():
     require(row['title'].strip() and row['dating'].strip() and row['caution'].strip(), row)
+    if row['noteSource'] == 'SRC-NOTE-005':
+        require(row['accessUrl'] and row['accessUrl'] in phase_lines[int(row['noteLine'])-1], row)
     if row['accessUrl']:
         require(row['accessUrl'].startswith(('https://', 'http://')), row)
     else:

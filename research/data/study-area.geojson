@@ -1,0 +1,14 @@
+{
+  "type": "Feature",
+  "id": "BOR-AOI-01",
+  "properties": {
+    "name": "Borodino working extent",
+    "status": "assumption",
+    "purpose": "Approach, field and withdrawal context only",
+    "sources": ["SRC-NOTE-002", "SRC-MAP-FR-001"]
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [[[35.63,55.44],[36.06,55.44],[36.06,55.61],[35.63,55.61],[35.63,55.44]]]
+  }
+}

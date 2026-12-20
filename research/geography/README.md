@@ -4,6 +4,10 @@ Start with [historical map alignment](alignment.md), then follow the [Kolocha cr
 
 ![Reference locations and flèche spacing](references.svg)
 
+## Milestone 2.1
+
+[French survey diagnostic and reproduction](pressat.md) · [Source audit](pressat-sources.md) · [Residual plot](pressat.svg)
+
 ## Latest findings
 
 - [1839 survey and grid test](survey-1839.md) identifies the complete eight-sheet library copy. The [archive register](../sources/archaeology/reports.md) includes the middle flèche excavation and the disputed date for file 28599.

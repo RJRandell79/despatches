@@ -1,6 +1,6 @@
 id,title,dating,accessUrl,sourceId,review,noteSource,noteLine,caution
 M01,Savinkov position plan,"25 August OS, imprint uncertain",https://commons.wikimedia.org/wiki/File:Borodino_Savinkov_181X.jpg,SRC-MAP-RU-003,catalogue,SRC-NOTE-002,19,8736 × 5780. Check the printed scale and date.
-M02,"Pressat, Chevrier and Regnault",1812,https://www.borodino.ru/wp-content/uploads/2017/08/8_Rychkov.pdf,SRC-MAP-FR-001,study,SRC-NOTE-002,20,"Post-battle terrain, possible replacement bridges."
+M02,"Pressat, Chevrier and Regnault",1812,https://www.borodino.ru/wp-content/uploads/2017/08/8_Rychkov.pdf,SRC-MAP-FR-001,measured,SRC-NOTE-002,20,"Post-battle terrain, possible replacement bridges."
 M03,Toll sheet 1,"1814 composition, 1838 imprint",https://commons.wikimedia.org/wiki/File:Borodyno_1812_Toll_map_1.jpg,SRC-MAP-RU-004,measured,SRC-NOTE-002,21,15274 × 14932. Pilot uses 3840 px derivative.
 M04,Khatov,"1824 attribution, 1859 source volume",https://commons.wikimedia.org/wiki/File:1812_Borodino_Khatov.jpeg,SRC-MAP-RU-005,catalogue,SRC-NOTE-002,22,9520 × 8512. Check reproduction lineage.
 M05,Military Topographical Depot field survey,1839,https://www.borodino.ru/wp-content/uploads/2017/08/8_Rychkov.pdf,SRC-MAP-RU-002,study,SRC-NOTE-002,23,"Eight sheets, 200 sazhen per inch. Check landscape changes."
@@ -34,3 +34,7 @@ M32,N-36-24 Uvarovo VAC9619-004163,1939 reported,https://earthworks.stanford.edu
 M33,N-36-24-Г southern quadrant,edition sought,https://iucat.iu.edu/catalog/5020131,,lead,SRC-NOTE-004,42,Series catalogue only. Holding unconfirmed.
 M34,N-36-024 Vlasenko,undated,https://maps.vlasenko.net/?lon=35.818&lat=55.527,,lead,SRC-NOTE-004,40,Check printed year before using calibration.
 M35,GX degree square 55N035E,1941–43 search window,https://www.archives.gov/research/cartographic/aerial-photography/rg-373-gx-foreign-aerial-photography,,lead,SRC-NOTE-004,50,Derived index search only. No frame confirmed.
+M36,"Russian deployment detail, pin 460141286926925831",undated,https://pin.it/7kRMqJdPU,,lead,SRC-NOTE-005,54,No plate edge or legend. Toll affiliation unresolved.
+M37,"West Point, Borodino situations",7 September 1812 portrayed,https://dhc.westpoint.edu/atlases/,SRC-MAP-EN-002,catalogue,SRC-NOTE-005,66,"06:30, 09:30 and 16:00 form one series."
+M38,"Olszewski, Borodino",2012,https://pin.it/6HUHDSAej,,lead,SRC-NOTE-005,67,Copyright credit visible. Modern tactical synthesis.
+M39,"Napoleon, His Army and Enemies",2007,https://i.pinimg.com/1200x/48/77/d2/4877d20b20b38ca24047e385291e543a.jpg,,lead,SRC-NOTE-005,68,Copyright credit visible. No independent bridge evidence.

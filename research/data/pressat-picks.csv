@@ -1,0 +1,13 @@
+id,role,reference,x,y,fig53x,fig53y,identity,location,description
+FR01,fit,G02,565,743,1515,1075,probable,estimated,Dark square beside lane NE of formal garden (church candidate beneath added lettering)
+FR02,fit,G03,538,583,1822,1018,probable,disputed,Middle of roadside strip near turn below Gorki lettering (lower village repair risk)
+FR03,fit,G07,946,1001,1009,1807,probable,estimated,Gap at stream between Doronino banks
+FR04,fit,G05,1091,703,1584,2089,probable,estimated,Middle of red Utitsa strip beside old road (damaged Stara Selnia)
+FR05,check,G08,807,1132,755,1527,probable,estimated,Fomkino buildings by river bend (Schevardina)
+FR06,check,G06,865,938,1151,1658,probable,estimated,Shevardino houses at stream and lower pond (Aleksinky)
+FR07,check,G04,815,659,1669,1562,probable,disputed,Centre of razed Semyonovskoye dots above valley
+FR08,check,G16,358,842,1309,673,probable,estimated,Middle of Bezzubovo row north of Voinka bend
+FR09,check,G14,355,537,1898,678,probable,estimated,Novoye red cluster west of stream
+FR10,check,G11,766,327,2318,1451,probable,estimated,Psarevo central garden junction among three estates (Kakarena)
+FR11,excluded,G09,708,1132,813,1342,probable,unknown,Old Valuevo road kink near houses (relocated)
+FR12,excluded,G12,675,312,2331,1282,probable,unknown,Tatarinovo manor block by road (relocated)

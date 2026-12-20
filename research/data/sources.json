@@ -138,7 +138,7 @@
     "type": "historical-cartography",
     "language": "en",
     "url": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~317694~90086545%3ABattle-of-Borodino%2C-7-September-181",
-    "notes": "David Rumsey Historical Map Collection; later comparative map.",
+    "notes": "David Rumsey Historical Map Collection, 13200.087, plate 75, 1852 atlas, 1:70,000. Later comparison.",
     "reviewStatus": "identified",
     "rightsStatus": "not-assessed"
   },
@@ -1239,6 +1239,50 @@
     "language": "en",
     "url": "https://spatialreference.org/ref/epsg/28406/",
     "notes": "CRS 28406. Check actual datum and zone on the selected sheet.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-NOTE-005",
+    "author": "Despatches",
+    "title": "Phase 2 research brief",
+    "type": "project-note",
+    "language": "en",
+    "url": "phase-2-battlefield-reconstruction.md",
+    "notes": "Discovery links at lines 54 and 66–68. No evidential weight.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-026",
+    "author": "Sobory.ru",
+    "title": "Бородино, Смоленская церковь",
+    "type": "gazetteer",
+    "language": "ru",
+    "url": "https://sobory.ru/article/?object=00458",
+    "notes": "Entry 00458, coordinate field and construction interval. Reference point unspecified.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-027",
+    "author": "Borodino parish",
+    "title": "Храм Иконы Божией Матери Смоленская в Бородино",
+    "type": "local-history",
+    "language": "ru",
+    "url": "https://borodino.cerkov.ru/",
+    "notes": "Parish history, 1941 damage and later restoration.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-MAP-EN-002",
+    "author": "West Point Digital History Center",
+    "title": "Atlases",
+    "type": "historical-cartography",
+    "language": "en",
+    "url": "https://dhc.westpoint.edu/atlases/",
+    "notes": "Napoleonic series, three Borodino situations. Index only.",
     "reviewStatus": "extract-reviewed",
     "rightsStatus": "not-assessed"
   }

@@ -8,7 +8,7 @@ The [alignment study](../../geography/alignment.md) records what can be compared
 | Reduced 1815 copy in the same file | Sheet 2, derived from the survey | PA p. 152, fig. 109, gives 1:28,200. Check the bar rather than assuming exactly half scale. Do not count copied bridge symbols as corroboration. |
 | Toll, SRC-MAP-RU-001 | Prepared in 1814. Russian State Library record 01005375291 gives 1838, two sheets and eight maps. PA pp. 143–144 distinguish engraving in 1838 and printing in 1839. | Catalogue estimate 1:31,000. PA distinguish 1:21,000 and 1:42,000. Check the verst bar on the actual panel before measuring. Comparisons here follow the study, without assuming the catalogue and illustrated copies are identical. |
 | Vincennes, SRC-MAP-FR-002 | Service historique de la Défense, GR 6 M LIII 385 | Identity relative to the RGVIA manuscript, scale and survey history unchecked. |
-| Alison and Johnston, SRC-MAP-EN-001 | 1852 atlas, 7 September battle view, David Rumsey collection | Later synthesis. Catalogue checked, scale and underlying sources still to verify. |
+| Alison and Johnston, SRC-MAP-EN-001 | 1852 atlas, 7 September battle view, David Rumsey collection | Later synthesis. Rumsey 13200.087, plate 75, 1:70,000. Underlying sources unverified. |
 
 **Reading order.** In Paramonova and Alexandrovsky (PA), use figs. 61–63 for the river, 78 and 82 for the villages, 90–98 for the works, 100 for physical damage, 103–108 for the comparison with Toll and 145–150 for registration. Page numbers refer to printed pagination. The catalogue, searchable transcription and publisher’s edition are routes to the same study.
 
@@ -16,7 +16,7 @@ The [alignment study](../../geography/alignment.md) records what can be compared
 
 The [1839 identification](../../geography/survey-1839.md) links M05 with M27–M30 and distinguishes the eight-sheet topographic map from the troop assembly plan. M31–M35 are leads for independent comparison.
 
-The [map catalogue](../../data/map-catalogue.csv) tracks access separately from authorship. Only M03 has a [direct image trial](../../geography/toll.md). The Savinkov catalogue M01 describes a position dated 25 August Old Style (6 September). The imprint and relation to SRC-MAP-RU-006 need checking. Khatov M04 has an 1824 attribution and a later reproduction. Do not count those dates as separate surveys.
+The [map catalogue](../../data/map-catalogue.csv) tracks access separately from authorship. See the [M03 trial](../../geography/toll.md) and [M02 reproduction tests](../../geography/pressat.md). The Savinkov catalogue M01 describes a position dated 25 August Old Style (6 September). The imprint and relation to SRC-MAP-RU-006 need checking. Khatov M04 has an 1824 attribution and a later reproduction. Do not count those dates as separate surveys.
 
 Rychkov and Sergeev (SRC-MAP-RU-002, PDF pp. 3–7) trace the military topographers’ work. Conversions below use 84 inches per sazhen and 500 sazhen per verst.
 

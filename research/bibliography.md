@@ -22,7 +22,7 @@ The following sources were identified during project scoping. Their inclusion is
 - **SRC-MAP-FR-001** — A. A. Paramonova; A. L. Alexandrovsky. [Историко-картографический анализ французского плана Бородинского поля 1812 года (2023)](https://heritage-institute.ru/?books=paramonova-a-a-aleksandrovskij-a-l-istoriko-kartograficheskij-analiz-franczuzskogo-plana-borodinskogo-polya-1812-goda-plan-pressa-shevrie-i-reno-m-institut-naslediya-2023). ISBN 978-5-86443-410-9. Chapters 4–5, especially pp. 94–97, 115–118, 131–150 and 186–190. Printed pages and figure references follow the study. The searchable text is a reading aid, not a second source. [Searchable edition](https://djvu.online/file/Xq9XmM4lnUnqk).
 - **SRC-MAP-RU-001** — Karl Toll. [План сражения при селе Бородине (prepared 1814, published 1838)](https://search.rsl.ru/ru/record/01005375291). Russian State Library catalogue, two sheets with eight maps. Compare the edition and scales in SRC-MAP-FR-001, pp. 143–144.
 - **SRC-MAP-FR-002** — [Carte de la bataille de Borodino, 1812](https://www.servicehistorique.sga.defense.gouv.fr/les-tresors-du-shd/carte-de-la-bataille-de-borodino). Service historique de la Défense, Vincennes, GR 6 M LIII 385.
-- **SRC-MAP-EN-001** — Archibald Alison; Alexander Keith Johnston. [Battle of Borodino, 7 September 1812](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~317694~90086545%3ABattle-of-Borodino%2C-7-September-181). David Rumsey Historical Map Collection; later comparative map.
+- **SRC-MAP-EN-001** — Archibald Alison; Alexander Keith Johnston. [Battle of Borodino, 7 September 1812](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~317694~90086545%3ABattle-of-Borodino%2C-7-September-181). David Rumsey Historical Map Collection, 13200.087, plate 75, 1852 atlas, 1:70,000. Later comparison.
 - **SRC-LAND-001** — UNESCO. [Cultural Landscape Prize: Laureate 2007](https://whc.unesco.org/en/culturallandscapesprize/2007/). Preservation context; distinguish 1812 features from later additions.
 
 ## Books and academic bibliography
@@ -159,3 +159,10 @@ The page numbers in this group refer to the English PDFs compiled and translated
 - **SRC-MAP-TECH-001** — Copernicus Data Space. [Copernicus DEM](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM). Surface model description and available resolutions.
 - **SRC-MAP-TECH-002** — EPSG via EPSG.io. [Pulkovo 1942 to WGS 84 (17)](https://epsg.io/1267). Operation 1267, scope and remarks. This is not a sheet identification.
 - **SRC-MAP-TECH-003** — Spatial Reference. [Pulkovo 1942 / Gauss-Kruger zone 6](https://spatialreference.org/ref/epsg/28406/). CRS 28406. Check actual datum and zone on the selected sheet.
+
+## Alignment references and discovery
+
+- **SRC-NOTE-005** — Despatches. [Phase 2 research brief](phase-2-battlefield-reconstruction.md). Discovery links at lines 54 and 66–68. No evidential weight.
+- **SRC-GEO-026** — Sobory.ru. [Бородино, Смоленская церковь](https://sobory.ru/article/?object=00458). Entry 00458, coordinate field and construction interval. Reference point unspecified.
+- **SRC-GEO-027** — Borodino parish. [Храм Иконы Божией Матери Смоленская в Бородино](https://borodino.cerkov.ru/). Parish history, 1941 damage and later restoration.
+- **SRC-MAP-EN-002** — West Point Digital History Center. [Atlases](https://dhc.westpoint.edu/atlases/). Napoleonic series, three Borodino situations. Index only.
