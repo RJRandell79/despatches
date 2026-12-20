@@ -25,7 +25,9 @@ Initial research questions from the project scoping discussion. These are open q
 | U019 | What treatment did Bagration decline? | In review | [Treatment history](commanders/russian/pyotr-bagration.md) · Compare the Moscow consultation with testimony specifically identifying a proposed amputation |
 | U020 | Which guns count towards each formation? | In review | [Artillery reconciliation](armies/organisation.md) · Resolve IV Corps reserve and actual equipment by date |
 | U021 | Who was killed, wounded or captured and when? | Open | [N4–N9 and P7–P11](notes-index.md) · Link each report to a person, distinguish wound date from death and reconcile the 5–7 September window before aggregating |
-| U022 | How closely can the French survey and Toll be aligned? | In review | [Sector comparison](geography/alignment.md) · [Toll trial](geography/toll.md) gives 362 m RMS on withheld villages. Obtain terrain controls for both sheets and check repaired areas. |
+| U022 | How closely can the French survey and Toll be aligned? | In review | [Sector comparison](geography/alignment.md) · [Toll trial](geography/toll.md) gives 362 m RMS on withheld villages. Use the [1839 common frame](geography/survey-1839.md) to check both sheets and repaired areas. |
+| U023 | Which report ties Raevsky 1a to the field grid? | In review | [Archive comparison](sources/archaeology/reports.md) · Reconcile 28599 with 29278 and the 2007 file group. Obtain survey control. |
+| U024 | Does the restored middle flèche follow the excavated line? | In review | [Morev 5659](sources/archaeology/reports.md) · Compare October 1974 drawings with pre-restoration mapping and R04. |
 
 ## Resolution template
 

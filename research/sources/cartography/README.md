@@ -14,7 +14,9 @@ The [alignment study](../../geography/alignment.md) records what can be compared
 
 ## Which sheets to compare next
 
-The [23-item catalogue](../../data/map-catalogue.csv) tracks access separately from authorship. Only M03 has a [direct image trial](../../geography/toll.md). The Savinkov catalogue M01 describes a position dated 25 August Old Style (6 September). The imprint and relation to SRC-MAP-RU-006 need checking. Khatov M04 has an 1824 attribution and a later reproduction. Do not count those dates as separate surveys.
+The [1839 identification](../../geography/survey-1839.md) links M05 with M27–M30 and distinguishes the eight-sheet topographic map from the troop assembly plan. M31–M35 are leads for independent comparison.
+
+The [map catalogue](../../data/map-catalogue.csv) tracks access separately from authorship. Only M03 has a [direct image trial](../../geography/toll.md). The Savinkov catalogue M01 describes a position dated 25 August Old Style (6 September). The imprint and relation to SRC-MAP-RU-006 need checking. Khatov M04 has an 1824 attribution and a later reproduction. Do not count those dates as separate surveys.
 
 Rychkov and Sergeev (SRC-MAP-RU-002, PDF pp. 3–7) trace the military topographers’ work. Conversions below use 84 inches per sazhen and 500 sazhen per verst.
 

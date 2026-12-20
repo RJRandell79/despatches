@@ -1087,5 +1087,159 @@
     "notes": "F. Tver regional studies 14 (2022). Design and profile pp. 6–15, construction pp. 16–24, extent of archaeological coverage p. 25 and Morev report entry 9. English translation by Jeffrey Wesevich. Solovyov_Fortification.pdf.",
     "reviewStatus": "extract-reviewed",
     "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-NOTE-004",
+    "author": "Project research notes",
+    "title": "Borodino 1839 survey and excavation grids.md",
+    "type": "research-notes",
+    "language": "en",
+    "url": null,
+    "notes": "Lines 7–68 cover map layers, 70–117 archive references and 119–195 retrieval and fitting proposals.",
+    "reviewStatus": "indexed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-MAP-RU-008",
+    "author": "National Library of Russia",
+    "title": "Топографическая съемка окрестностей села Бородина",
+    "type": "catalogue",
+    "language": "ru",
+    "url": "https://kp.rusneb.ru/item/material/topograficheskaya-semka-okrestnostey-sela-borodina",
+    "notes": "1839, Military Topographical Depot. Complete digitised copy К 2-Цтр 4/3. Catalogue reviewed, reader timed out.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-MAP-RU-009",
+    "author": "Russian register of book monuments",
+    "title": "Record 9247",
+    "type": "catalogue",
+    "language": "ru",
+    "url": "https://knpam.rusneb.ru/kp/item9247",
+    "notes": "5 August 2020. Same exemplar as SRC-MAP-RU-008. Eight sheets mounted on cloth. Inventory 11136, catalogue 012057802.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-MAP-RU-010",
+    "author": "Retromap",
+    "title": "Topographic survey of Borodino 16.8K",
+    "type": "catalogue",
+    "language": "ru",
+    "url": "https://retromap.ru/1418394_z16_55.554757,36.030220",
+    "notes": "Map 1418394, indexed description and scale only. Source of raster and registration residuals unknown.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-MAP-RU-011",
+    "author": "Russian State Library",
+    "title": "1839 Borodino troop assembly plan",
+    "type": "catalogue",
+    "language": "ru",
+    "url": "https://rusneb.ru/catalog/000199_000009_005374990/",
+    "notes": "NEB 000199_000009_005374990, MARC fields 245, 255, 300, 773 and 852. Ко 11/V-4.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-ARC-001",
+    "author": "Institute of Archaeology, Russian Academy of Sciences",
+    "title": "Электронный каталог отчетов архива ИА РАН",
+    "type": "catalogue",
+    "language": "ru",
+    "url": "https://archaeolog.ru/archive/",
+    "notes": "21 entries checked in the live results on 20 December 2026. Numbers identify catalogue entries and files separately. Reports unseen.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-ARC-002",
+    "author": "Institute of Archaeology, Russian Academy of Sciences",
+    "title": "Announcement of field report catalogue",
+    "type": "catalogue",
+    "language": "ru",
+    "url": "https://archaeolog.ru/press/news/na-sayte-instituta-arkheologii-ran-otkryt-elektronnyy-katalog-polevykh-otchetov",
+    "notes": "3 September 2026. Description of fields and coverage of the catalogue.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-023",
+    "author": "M. I. Gonyany and D. B. Solovyev",
+    "title": "Bullets of portable firearms from Borodino Field",
+    "type": "archaeology",
+    "language": "ru",
+    "url": "https://www.borodino.ru/wp-content/uploads/2021/12/7-Gonyanyj-Solovev.pdf",
+    "notes": "PDF p. 7 n. 15 cites 28599 for 2007 excavations, report dated 2008. Compare catalogue 15992.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-024",
+    "author": "Culture.ru",
+    "title": "Main monument at Borodino",
+    "type": "secondary",
+    "language": "ru",
+    "url": "https://ar.culture.ru/ru/subject/borodinskoe-pole-s-glavnym-monumentom",
+    "notes": "Demolition in 1932 and recreation of monument and grave marker in 1987.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-025",
+    "author": "Argumenty i Fakty",
+    "title": "Кровавое поле Бородина",
+    "type": "secondary",
+    "language": "ru",
+    "url": "https://aif.ru/society/history/krovavoe_pole_borodina_arheologi_utochnili_hod_velikoy_bitvy",
+    "notes": "Interview identifying Gonyany and the participating museums.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-MAP-US-001",
+    "author": "US National Archives",
+    "title": "German flown photography in RG 373",
+    "type": "catalogue",
+    "language": "en",
+    "url": "https://www.archives.gov/research/cartographic/aerial-photography/rg-373-gx-foreign-aerial-photography",
+    "notes": "GX overlay index instructions. No particular sortie identified.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-MAP-TECH-001",
+    "author": "Copernicus Data Space",
+    "title": "Copernicus DEM",
+    "type": "technical",
+    "language": "en",
+    "url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+    "notes": "Surface model description and available resolutions.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-MAP-TECH-002",
+    "author": "EPSG via EPSG.io",
+    "title": "Pulkovo 1942 to WGS 84 (17)",
+    "type": "technical",
+    "language": "en",
+    "url": "https://epsg.io/1267",
+    "notes": "Operation 1267, scope and remarks. This is not a sheet identification.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-MAP-TECH-003",
+    "author": "Spatial Reference",
+    "title": "Pulkovo 1942 / Gauss-Kruger zone 6",
+    "type": "technical",
+    "language": "en",
+    "url": "https://spatialreference.org/ref/epsg/28406/",
+    "notes": "CRS 28406. Check actual datum and zone on the selected sheet.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
   }
 ]

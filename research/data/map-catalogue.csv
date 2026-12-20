@@ -25,3 +25,12 @@ M23,ArHiCuP battlefield plan,1910s,https://arhicup.net/en/cartographic-module/ma
 M24,Russian copy of the French plan,1815,,SRC-GEO-019,excerpt,SRC-NOTE-003,34,RGVIA 846/16/3803 sheet 2. A1 fig. 2 and C fig. 2 are selected details with annotations.
 M25,Albrecht Adam battlefield views,1828,,SRC-GEO-019,excerpt,SRC-NOTE-003,37,A1 and C fig. 1. Perspective views for skyline comparison.
 M26,Kurgan Heights excavation and find plans,1977 and 2007–12,,SRC-GEO-021,measured,SRC-NOTE-003,57,C Appendix B measured locally. A1 Appendix A covers the trenches. No geodetic tie.
+M27,National Library of Russia survey К 2-Цтр 4/3,1839,https://kp.rusneb.ru/item/material/topograficheskaya-semka-okrestnostey-sela-borodina,SRC-MAP-RU-008,catalogue,SRC-NOTE-004,9,One frame with eight sheets. See also register 9247.
+M28,Retromap 1418394,1839,https://retromap.ru/1418394,SRC-MAP-RU-010,catalogue,SRC-NOTE-004,9,Same title and dimensions as M27. Exact scan lineage unknown.
+M29,Retromap 131839,1839,"https://retromap.ru/131839_z14_55.528654,35.822210",,lead,SRC-NOTE-004,11,Assembly camps. Compare M30 independently.
+M30,Russian State Library troop assembly plan Ко 11/V-4,1839 assembly,https://rusneb.ru/catalog/000199_000009_005374990/,SRC-MAP-RU-011,catalogue,SRC-NOTE-004,13,One map 88 by 88 cm. Parent record 5374849.
+M31,N-36-24-Б Shebarshino VAC9619-002504,1939 reported,https://geodata.lib.berkeley.edu/catalog/VAC9619-002504,,lead,SRC-NOTE-004,40,1:50000 northern sector. Verify sheet collar and CRS.
+M32,N-36-24 Uvarovo VAC9619-004163,1939 reported,https://earthworks.stanford.edu/catalog/VAC9619-004163,,lead,SRC-NOTE-004,40,1:100000. Verify edition and coverage.
+M33,N-36-24-Г southern quadrant,edition sought,https://iucat.iu.edu/catalog/5020131,,lead,SRC-NOTE-004,42,Series catalogue only. Holding unconfirmed.
+M34,N-36-024 Vlasenko,undated,https://maps.vlasenko.net/?lon=35.818&lat=55.527,,lead,SRC-NOTE-004,40,Check printed year before using calibration.
+M35,GX degree square 55N035E,1941–43 search window,https://www.archives.gov/research/cartographic/aerial-photography/rg-373-gx-foreign-aerial-photography,,lead,SRC-NOTE-004,50,Derived index search only. No frame confirmed.

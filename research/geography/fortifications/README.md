@@ -45,6 +45,8 @@ The excavators interpret terraces on the northern slope as positions for ammunit
 
 PA p. 132 and M pp. 80–81 give compatible dimensions. They may share underlying evidence. PA place the works on three rises between the Kamenka and the Semyonovsky stream. [Modern marker spacing](../alignment.md#measured-checks) supports the rearward position. The compass description of the front works in PA and the westerly direction in Khlestkin (SRC-GEO-004, notes 22–30) need checking against the north arrow. No azimuth is fixed here.
 
+**Excavation evidence.** The [IA RAN catalogue](../../sources/archaeology/reports.md) identifies Morev’s October 1974 excavation of the middle work in file 5659. Compare its plan with R04 before fixing the rear position. The catalogue alone does not tell us what he found.
+
 **W4–W5 and W11.** Khlestkin discusses accounts of four works. Retain three identifiable features in this group until a fourth has a distinct location and construction history. M describes Bagration’s tool orders on 4 September, assignments of divisional labour and 400 militia, and work on the rear position by combined grenadiers. A labour order does not prove simultaneous completion. Treat the later convent as a separate site. Its walls do not define any of the three outlines.
 
 ## Shevardino and the French positions

@@ -75,6 +75,8 @@ The two printed arrows indicating the collapse give distances of **28.1 and 31.5
 
 ## Next records to obtain
 
+The [archive comparison](reports.md) identifies 30 file numbers including Morev’s middle flèche excavation and distinguishes the conflicting 2007 and 2008 references. The [local grid check](../../geography/survey-1839.md#testing-the-two-metre-grid) supports a two-metre interval on C Appendix B.
+
 - Match Morev’s 1982 account of the 1977 works, Spetsproyektrestavratsiya 2677, vol. 3, part 3, to A1 Appendix A and the later monument foundations.
 - Seek Gonyany’s 2007 report and field grid, IA RAN R-1. Check 00318 (A1 n. 42), 00180 (C nn. 7–10) and 28599 (SRC-NOTE-003 line 301) against the archive inventory. Preserve individual find numbers 988 and 326/333 separately. Verify the collection’s current repository.
 - Compare a complete A2 Appendix B with C Appendix B and the original square register. Establish a shared grid before attempting a geographical overlay.

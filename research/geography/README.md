@@ -6,6 +6,8 @@ Start with [historical map alignment](alignment.md), then follow the [Kolocha cr
 
 ## Latest findings
 
+- [1839 survey and grid test](survey-1839.md) identifies the complete eight-sheet library copy. The [archive register](../sources/archaeology/reports.md) includes the middle flèche excavation and the disputed date for file 28599.
+
 - [Raevsky excavation and the final assault](../sources/archaeology/README.md) compares five ditch elements, nine measured sections, the gun reconstruction and the evidence for Caulaincourt’s death.
 - [Toll sheet 1](toll.md) tests two ways of aligning the map. The check at Shevardino missed the village by over half a kilometre in both tests.
 - [Geography notes reviewed](supplement.md) traces the new leads to the [map catalogue](../data/map-catalogue.csv), [gazetteer](../data/gazetteer.csv) and individual studies. The [Toll picks](../data/toll-picks.csv) use image pixels. The excavation plan has its own local scale.

@@ -1,6 +1,6 @@
 # Review of the battlefield geography notes
 
-The most useful next map is the **1839 instrumental survey**. It offers an independent way to test the ground between the 1812 French plan and more recent maps. The [Toll test](toll.md) shows why matching names and stretching a battle plan falls short at bridge scale.
+The most useful next map is the [1839 instrumental survey](survey-1839.md). It offers an independent way to test the ground between the 1812 French plan and more recent maps. The [Toll test](toll.md) shows why matching names and stretching a battle plan falls short at bridge scale.
 
 This review follows *Borodino battlefield geography.md* (SRC-NOTE-002, 306 lines). Source IDs resolve in the [bibliography](../bibliography.md). Lines 228–306 describe access limits and references. A reported catalogue or database result remains a lead until the underlying record and its object have been checked. Repeated quotations of a single witness count once.
 

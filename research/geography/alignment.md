@@ -39,6 +39,8 @@ Run `python3 research/geography/compare.py` from the repository root. [Input pos
 
 ## Controls for a full overlay
 
+Use the [1839 copy and control sequence](survey-1839.md) for the next fit. The library record resolves the physical sheet count. Registration residuals for this map are still unknown.
+
 PA, pp. 186–190, figs. 145–150, used a modern base with 2 m contours, satellite imagery and 1942–43 air photographs. They found better correspondence for large landforms than for small gullies. Their example north of Gorki is a roughly 60 m depression with a lip on its south side. The contour interval measures height and gives no horizontal error bound.
 
 1. Identify the exact scan, crop and scale bars. Start the east-up French sheet with a clockwise quarter-turn, then check its north arrow. Treat each Toll panel separately.

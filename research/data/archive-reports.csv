@@ -1,0 +1,22 @@
+id,catalogueNo,author,workYear,reportYear,fileNos,scope,sourceId,noteSource,noteLine
+AR01,3761,Морев Е.И.,1973,1976,5658,Raevsky excavation,SRC-ARC-001,SRC-NOTE-004,78
+AR02,3763,Морев Е.И.,1975,1976,5660,Raevsky architectural excavation in October,SRC-ARC-001,SRC-NOTE-004,79
+AR03,5759,Гоняный М.И.,2006,2007,28609|28610,Borodino field protection work,SRC-ARC-001,SRC-NOTE-004,80
+AR04,27227,Гоняный М.И.,2007,2008,28598|28596|28597,Borodino field protection work. Check for 1a,SRC-ARC-001,SRC-NOTE-004,81
+AR05,15992,Гоняный М.И.,2008,2008,28599,Raevsky excavation 1. Publication gives conflicting year,SRC-ARC-001,SRC-NOTE-004,82
+AR06,23373,Гоняный М.И.,2008,2009,29278,Raevsky excavation 1. Compare 28599,SRC-ARC-001,SRC-NOTE-004,83
+AR07,20264,Гоняный М.И.,2008,2009,29135|29134,Borodino field protection work,SRC-ARC-001,SRC-NOTE-004,84
+AR08,20378,Гоняный М.И.,2009,2010,28615|28618|28616|28617,Borodino field work,SRC-ARC-001,SRC-NOTE-004,85
+AR09,31032,Соловьев Д.Б.,2009,2013,35490,Raevsky 1в and 1г,SRC-ARC-001,SRC-NOTE-004,86
+AR10,28767,Гоняный М.И.,2010,2011,28613,Raevsky 1Д and 1Е,SRC-ARC-001,SRC-NOTE-004,87
+AR11,28841,Гоняный М.И.,2010,2011,28612|28611,Borodino field work,SRC-ARC-001,SRC-NOTE-004,88
+AR12,29906,Гоняный М.И.,2011,2012,29814,Raevsky 1 ж-л,SRC-ARC-001,SRC-NOTE-004,89
+AR13,30963,Гоняный М.И.,,2013,34363,"Raevsky 1м-0,2 and 2011 path or church monitoring. Check season of excavation",SRC-ARC-001,SRC-NOTE-004,90
+AR14,3762,Морев Е.И.,1974,1976,5659,Middle Bagration work excavated in October,SRC-ARC-001,SRC-NOTE-004,98
+AR15,26857,Алексеев А.В.,2005,2006,33413|33412,Field survey,SRC-ARC-001,SRC-NOTE-004,99
+AR16,7496,Гоняный М.И.,2009,2010,28614,Shevardino manor park reconnaissance,SRC-ARC-001,SRC-NOTE-004,100
+AR17,29766,Гоняный М.И.,2011,2012,29528,Shevardino 1 settlement excavation in park,SRC-ARC-001,SRC-NOTE-004,101
+AR18,29662,Гоняный М.И.,2011,2012,29527,Detector survey at Fouché and excavation by the convent church,SRC-ARC-001,SRC-NOTE-004,102
+AR19,30830,Гоняный М.И.,2012,2013,34367,"Electricity infrastructure work at Borodino, Semyonovskoye and convent",SRC-ARC-001,SRC-NOTE-004,103
+AR20,32762,Гоняный М.И.,2013,2014,38940,Search for 1812 burial sites,SRC-ARC-001,SRC-NOTE-004,104
+AR21,58096,Шведчикова Т.Ю.,2019,2021,75430,Reserve and adjoining territory reconnaissance,SRC-ARC-001,SRC-NOTE-004,105

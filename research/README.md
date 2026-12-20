@@ -32,6 +32,7 @@ See the [regiments and artillery](armies/organisation.md), [battlefield geograph
 - [Source archive](sources/README.md)
 - [Army research](armies/README.md)
 - [Commander research](commanders/README.md)
+- [1839 survey and grid measurements](geography/survey-1839.md) · [Archive reports](sources/archaeology/reports.md)
 - [Geography](geography/README.md) · [Toll alignment test](geography/toll.md) · [Geographical findings and open questions](geography/supplement.md)
 - [Structured data](data/README.md)
 

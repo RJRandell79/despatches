@@ -63,10 +63,25 @@ def geographic_rows(name, pattern):
         require(None not in row and None not in row.values() and re.fullmatch(pattern, key), row)
         if 'noteLine' in row:
             note = row.get('noteSource', row['sourceId'])
-            lengths = {'SRC-NOTE-002': 306, 'SRC-NOTE-003': 433}
+            lengths = {'SRC-NOTE-002': 306, 'SRC-NOTE-003': 433, 'SRC-NOTE-004': 252}
             require(note in sources and 1 <= int(row['noteLine']) <= lengths.get(note, 0), row)
     return register
 
+
+archive = geographic_rows('archive-reports.csv', r'AR[0-9]{2,}')
+catalogue_ids = set()
+archive_files = set()
+for row in archive.values():
+    number = row['catalogueNo']
+    require(number.isdigit() and number not in catalogue_ids, row)
+    catalogue_ids.add(number)
+    require(row['sourceId'] in sources and row['author'] and row['scope'], row)
+    require(1945 <= int(row['reportYear']) <= 2025, row)
+    require(not row['workYear'] or int(row['workYear']) <= int(row['reportYear']), row)
+    for item in row['fileNos'].split('|'):
+        require(item.isdigit() and item not in archive_files, row)
+        archive_files.add(item)
+print(f'Checked {len(archive)} report entries and {len(archive_files)} archive file numbers.')
 
 sections = geographic_rows('raevsky-sections.csv', r'S[0-9]{2}')
 require(set(sections) == {f'S{i:02}' for i in range(1, 10)}, 'Raevsky cross sections')
