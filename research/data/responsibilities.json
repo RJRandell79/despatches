@@ -2966,5 +2966,89 @@
         "locator": "Raevsky’s return from Semeyonovskoye"
       }
     ]
+  },
+  {
+    "id": "DUT-0223",
+    "appointmentId": "APT-0232",
+    "scope": "Participated in the final construction phase at the Raevsky Battery.",
+    "basis": "reported",
+    "attestedDate": "1812-09-06",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-019",
+        "locator": "pp. 5–8"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0224",
+    "appointmentId": "APT-0233",
+    "scope": "Sent to expedite construction at the Raevsky Battery.",
+    "basis": "reported",
+    "attestedDate": "1812-09-06",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-019",
+        "locator": "pp. 5–7"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0225",
+    "appointmentId": "APT-0234",
+    "scope": "Led the counterattack and assigned the bridge demolition to Petrov.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Borodino section leading to note 39"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0226",
+    "appointmentId": "APT-0235",
+    "scope": "Directed the bridge demolition under Karpenko. Personally describes cutting the floating bridge fastenings.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Borodino section and note 39"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0227",
+    "appointmentId": "APT-0236",
+    "scope": "Guarded the Borodino crossings with 30 sailors. The detachment assisted in their destruction the following day.",
+    "basis": "reported",
+    "attestedDate": "1812-09-06",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Crew detachment and text after note 39"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0228",
+    "appointmentId": "APT-0237",
+    "scope": "Provided ignition materials for the pile bridge.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Paragraph after note 39"
+      }
+    ]
   }
 ]

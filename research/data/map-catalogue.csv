@@ -1,0 +1,27 @@
+id,title,dating,accessUrl,sourceId,review,noteSource,noteLine,caution
+M01,Savinkov position plan,"25 August OS, imprint uncertain",https://commons.wikimedia.org/wiki/File:Borodino_Savinkov_181X.jpg,SRC-MAP-RU-003,catalogue,SRC-NOTE-002,19,8736 × 5780. Check the printed scale and date.
+M02,"Pressat, Chevrier and Regnault",1812,https://www.borodino.ru/wp-content/uploads/2017/08/8_Rychkov.pdf,SRC-MAP-FR-001,study,SRC-NOTE-002,20,"Post-battle terrain, possible replacement bridges."
+M03,Toll sheet 1,"1814 composition, 1838 imprint",https://commons.wikimedia.org/wiki/File:Borodyno_1812_Toll_map_1.jpg,SRC-MAP-RU-004,measured,SRC-NOTE-002,21,15274 × 14932. Pilot uses 3840 px derivative.
+M04,Khatov,"1824 attribution, 1859 source volume",https://commons.wikimedia.org/wiki/File:1812_Borodino_Khatov.jpeg,SRC-MAP-RU-005,catalogue,SRC-NOTE-002,22,9520 × 8512. Check reproduction lineage.
+M05,Military Topographical Depot field survey,1839,https://www.borodino.ru/wp-content/uploads/2017/08/8_Rychkov.pdf,SRC-MAP-RU-002,study,SRC-NOTE-002,23,"Eight sheets, 200 sazhen per inch. Check landscape changes."
+M06,Mikhailovsky-Danilevsky opening positions,1840,https://commons.wikimedia.org/wiki/File:Borodyno_Danylevsky.jpg,,lead,SRC-NOTE-002,24,Check phase and source.
+M07,Position survey and one-verst map,1851–52,https://www.borodino.ru/wp-content/uploads/2017/08/8_Rychkov.pdf,SRC-MAP-RU-002,study,SRC-NOTE-002,25,Source for later reconnaissance.
+M08,"Military encyclopaedia, Zeddeler",1853,https://commons.wikimedia.org/wiki/File:Borodyno_lexicon_1853.jpg,,lead,SRC-NOTE-002,26,Check the original volume.
+M09,Poltoratsky atlas with overlays,1858 or 1861,https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%91%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D0%BD%D0%BE_%D1%81_%D1%82%D1%80%D0%B5%D0%BC%D1%8F_%D0%BA%D0%BB%D0%B0%D0%BF%D0%B0%D0%BD%D0%B0%D0%BC%D0%B8.jpg,,lead,SRC-NOTE-002,27,Resolve publication and impression dates.
+M10,"Schubert, Mozhaysk district",c. 1860,https://www.kukovenko.ru/obshchie-svedeniya-o-mozhajskom-uezde/karty-mozhajskogo-uezda,,lead,SRC-NOTE-002,28,Check survey date and scale.
+M11,"Shcherbatov, Paskevich atlas",1888,https://commons.wikimedia.org/wiki/File:1812_Borodyno_Paskevich.png,,lead,SRC-NOTE-002,29,Determine source plan.
+M12,F. Bogdanov reconnaissance,1902,https://www.borodino.ru/wp-content/uploads/2017/08/8_Rychkov.pdf,SRC-MAP-RU-002,study,SRC-NOTE-002,30,Enlargement and edge errors.
+M13,Gulevich regimental atlas,1906,https://commons.wikimedia.org/wiki/File:Borodyno_(Gulevich)_1906.jpg,,lead,SRC-NOTE-002,31,Regimental context.
+M14,Kozhevnikov reconnaissance,"1910–11, centenary edition","https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BA%D0%BE%D0%B3%D0%BD%D0%BE%D1%81%D1%86%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D0%91%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%BB%D1%8F_%D0%B2_1812_%D0%B3%D0%BE%D0%B4%D1%83,_%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE_%D0%BF%D0%BE%D1%80%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8E_%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE_%D0%A8%D1%82%D0%B0%D0%B1%D0%B0_%D0%BA%D0%B0%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%BE%D0%BC_%D0%9A%D0%BE%D0%B6%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D1%8B%D0%BC.jpg",SRC-MAP-RU-002,study,SRC-NOTE-002,32,Check levelling and edition.
+M15,GeoPortOst BV042513748,1911,https://geoportost.ios-regensburg.de/map/BV042513748,,lead,SRC-NOTE-002,33,No transformation verified.
+M16,Sytin military encyclopaedia,1911–15,https://commons.wikimedia.org/wiki/Category:Maps_of_the_Battle_of_Borodino,,lead,SRC-NOTE-002,34,Find individual phase plates.
+M17,Bayov volume VII,1913,https://commons.wikimedia.org/wiki/File:Borodyno_Bayov_1913.jpg,,lead,SRC-NOTE-002,35,Check plate.
+M18,"Labaume, English edition",c. 1816,https://curtiswrightmaps.com/?p=21685,,lead,SRC-NOTE-002,36,Dealer record only.
+M19,"Russian positions, McMaster RMC_9467",1812,https://exhibits.mcmaster.ca/document/1226,,lead,SRC-NOTE-002,37,Compare with M20 before counting twice.
+M20,"Russian positions, British Museum 1917,1208.3992",c. 1812,"https://commons.wikimedia.org/wiki/File:The_Russian_positions_at_Borodino_(BM_1917,1208.3992).jpg",,lead,SRC-NOTE-002,38,Compare with M19.
+M21,Herder H IV a 1347,1810s uncertain,https://maps.hungaricana.hu/en/HTITerkeptar/25730,,lead,SRC-NOTE-002,39,Scale unconfirmed.
+M22,Alison and Johnston,1852,https://oldmapsonline.org/maps/56904e20-f453-406d-81a7-0ec5a3dd30cc,SRC-MAP-EN-001,catalogue,SRC-NOTE-002,40,Separate from the Russian one-verst map.
+M23,ArHiCuP battlefield plan,1910s,https://arhicup.net/en/cartographic-module/map-borodino-battle-1812,SRC-MAP-RU-007,catalogue,SRC-NOTE-002,41,Viewer alone gives no control-point accuracy.
+M24,Russian copy of the French plan,1815,,SRC-GEO-019,excerpt,SRC-NOTE-003,34,RGVIA 846/16/3803 sheet 2. A1 fig. 2 and C fig. 2 are selected details with annotations.
+M25,Albrecht Adam battlefield views,1828,,SRC-GEO-019,excerpt,SRC-NOTE-003,37,A1 and C fig. 1. Perspective views for skyline comparison.
+M26,Kurgan Heights excavation and find plans,1977 and 2007–12,,SRC-GEO-021,measured,SRC-NOTE-003,57,C Appendix B measured locally. A1 Appendix A covers the trenches. No geodetic tie.

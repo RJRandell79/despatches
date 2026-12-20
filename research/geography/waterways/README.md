@@ -10,3 +10,9 @@ Read bank names facing downstream. The Kalatsha of SRC-BAT-001 and the Коло�
 | Ognik | Dry ravine associated with work 7 north of the Great Redoubt. A ravine symbol alone does not establish flowing water. |
 
 See SRC-MAP-FR-001, pp. 93–96, 116, 121, 132 and 141, and the [crossing evidence](../crossings/README.md). W10 remains open for the proposed equivalence with Svitensky. Keep that name unassigned until a dated source identifies its course.
+
+## Historical names and changed channels
+
+Glazunova’s appendix (SRC-GEO-007, PDF pp. 14–15) records local usage around Istonets, Stonets and Semyonovsky. Preserve the wording and bank in each account. A shared name cannot join two channel segments without a mapped course. Search also under Voyna for the Voinka.
+
+SRC-NOTE-002 lines 55–63 flag the reservoir, regulating dam and pumping station downstream. Check their dates and the earlier floodplain before using modern mouths or shorelines as controls. G41 is a reference for the modern reservoir alone. No measured channel displacement supports a fixed 100 m tolerance.

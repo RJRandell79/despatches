@@ -6,7 +6,7 @@ The Battle of Borodino, including the preliminary engagement at Shevardino, 5–
 
 ## First results
 
-The [three-day comparison](armies/strength.md) separates 5, 6 and 7 September. The [individual register](commanders/index.md) covers 201 named people across both armies, including staff and militia officeholders. Its [case studies](commanders/README.md) explain how responsibility could differ from an officer’s appointment.
+The [three-day comparison](armies/strength.md) separates 5, 6 and 7 September. The [individual register](commanders/index.md) covers 207 named people across both armies, including staff and militia officeholders. Its [case studies](commanders/README.md) explain how responsibility could differ from an officer’s appointment.
 
 The [French](commanders/french/README.md) and [Russian](commanders/russian/README.md) profiles trace ten officers through the command decisions, including the Guard request and the transfer of the Russian left wing.
 
@@ -32,7 +32,7 @@ See the [regiments and artillery](armies/organisation.md), [battlefield geograph
 - [Source archive](sources/README.md)
 - [Army research](armies/README.md)
 - [Commander research](commanders/README.md)
-- [Geography](geography/README.md)
+- [Geography](geography/README.md) · [Toll alignment test](geography/toll.md) · [Geographical findings and open questions](geography/supplement.md)
 - [Structured data](data/README.md)
 
 ## Definition of a historical baseline

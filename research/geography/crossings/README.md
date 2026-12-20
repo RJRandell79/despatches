@@ -18,6 +18,28 @@
 
 **How far the pontoon evidence goes.** SRC-GEO-002, text preceding and including note 39, transmits Petrov’s participant account. He identifies a floating structure and describes how it was secured. The authors call it a pontoon bridge and attribute its construction to the Guard Naval Crew. This supports a probable pontoon crossing at village level. The flotation units, landing points and correspondence with K04–K05 remain unverified. A modern retelling of Petrov adds no independent witness.
 
+## Destruction of the Russian pair
+
+**K09, K10 and K19.** The [Guard Naval Crew chapter](https://military.wikireading.ru/hoa1BZNKen) places the crew on the field on 4 September. The detachment guarding the two bridges on the 6th gives a latest date for their presence. It leaves the precise laying date uncertain. Khlestkin (SRC-GEO-012, notes 73–74) and Kibovsky and Leonov (SRC-GEO-002, note 39) draw on the same participant, Petrov. Their agreement about the lower bridge roughly forty paces downstream counts as one witness.
+
+Petrov places Yermolov with Seslavin and attributes the order to Yermolov. Karpenko withdrew the regiment and assigned Petrov the demolition. Petrov describes men cutting the floating bridge’s fastenings. **The authors’ account after note 39** then describes the jägers burning the wooden pile bridge, assisted by Lermantov’s sailors. It reports four sailors killed and seven seriously wounded, two of whom subsequently died. Keep the later deaths within the seven. This sequence explains how a concise account could mention only Karpenko and one bridge (Foord, p. 207). Direct comparison with the original memoir and official report remains outstanding.
+
+## Three counts with different meanings
+
+| Observation | What the source counts | What can be inferred |
+| --- | --- | --- |
+| K15, three | Napoleon’s order of 6 September, SRC-GEO-008, paragraph on the left cannonade | The viceroy was to emerge on the height by three bridges. This establishes intended use. An order cannot establish completion or design. |
+| K16, five | Foord, SRC-GEO-009 p. 205 | Five trestle bridges connecting the northern force with the rest of the army. The wider communications network could include the three. No one-to-one match is established. |
+| K18, three | SRC-MAP-RU-002, PDF pp. 9–10 n. 12, quoting *Russkii Invalid*, 26 July 1911, no. 159 | A later commentator interpreted three Borodino–Gorki symbols as post-battle French replacements, assuming a single earlier bridge. Petrov complicates that premise. The count cannot locate the three in the order. |
+
+**K17.** Saint-Hilaire (SRC-GEO-010, PDF p. 14) credits engineer Poitevin with arranging overnight crossings for Morand, Gérard, Broussier and the Italian Royal Guard. This is a narrative attribution. Reprinting Napoleon’s order adds no independent confirmation of completion. Leave the type of the three ordered bridges open. None of these counts establishes French pontoon use here.
+
+## Engineering and the cavalry raid
+
+- **K14 and T06.** Vikkel (SRC-GEO-011, PDF p. 2, n. 9) reports repairs on the Kolotsky approach on the night of 2–3 September. The bridge repaired on the Kolocha cannot yet be equated with K09. Four bridges and fifteen prepared descents on 4–6 September concerned internal communications throughout the position. The journal is cited through Vikkel. Do not assign all four to this river.
+- **K07–K08 and T03–T04.** First trace the Kolocha approaches by Novoye and Maloye. Then trace the Voina near Bezzubovo. Foord pp. 213–214 describes the Italian Guard using the mill dam and the Cossacks finding a ford. Nechaev (SRC-GEO-018) places Platov’s passage north of the village. The dam and the ford are distinct route hypotheses. Keep Maloye separate from Staroye Selo pending identification.
+- **T05.** Saint-Hilaire p. 16 places Dufour across the Semyonovsky ravine. The passage establishes movement without specifying any structure.
+
 ## Reading the survey after the fighting
 
 PA, SRC-MAP-FR-001 pp. 94–97, table 1 and figs. 61–63, report **nine bridge symbols on the Kolocha, eight labelled**. The named groups in their prose account for seven by simple expansion. The difference is an identification problem. Do not invent the other two or assume that the largest bridge is additional.

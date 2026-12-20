@@ -17,7 +17,7 @@ The settlement and fortification tables in SRC-NOTE-001, lines 162–208, mix mo
 
 ## Coordinate comparison
 
-- **Shevardino.** The notes give 55.499236, 35.796789 for the work and 55°30′25″ N, 35°47′48″ E for a Shevardino reference. The second becomes 55.506944, 35.796667, about 0.86 km north. SRC-BAT-001 gives 55.49921, 35.79664 for the redoubt. Agreement of modern references does not prove independence. Verify that the second point describes the same object before treating this as disagreement about the earthwork. Never average them.
+- **Shevardino.** The notes give 55.499236, 35.796789 for the work and 55°30′25″ N, 35°47′48″ E for a Shevardino reference. The second becomes 55.506944, 35.796667, about 0.86 km north. SRC-BAT-001 gives 55.49921, 35.79664 for the redoubt. Agreement of modern references does not prove independence. The new [gazetteer](../data/gazetteer.csv) separates the village G06 from the work G24 by 824 m. This accounts for most of the apparent discrepancy. Treat the northern point as a probable village reference pending a check of the original caption.
 - **Flèches.** The candidate 55.505204, 35.827913 in line 189 cannot fix three separate works. Check each footprint and its reconstruction history.
 - **Great Redoubt.** Line 190 gives 55.519197, 35.826992, possibly the monument. Keep monument and work distinct. Extra decimal places indicate transcription precision only.
 
@@ -29,11 +29,11 @@ The [crossing register](crossings/README.md) develops these initial leads. Petro
 | --- | --- | --- |
 | SRC-BOOK-001, p. 35, Shevardino action | French engineers were building bridges on the Kolocha on 5 September. The passage also describes Compans crossing at Fomkino. | Which structure he used and what remained usable on the 7th. |
 | SRC-BAT-001, 7 September, Delzons and the 106th | A narrative reports that the bridge at Borodino initially survived, then was destroyed following the counterattack. | Independent confirmation, any rebuilding and whether other passages were confused with it. |
-| SRC-NOTE-001, line 204 | A secondary lead attributes three crossings by bridge to Eugène’s remaining troops. | Structure, precise sites, builders and whether the village bridge is counted. |
+| SRC-NOTE-001, line 204 | The battle order of 6 September independently establishes three intended bridges (K15). | Structure, precise sites, builders and whether the village bridge is counted. |
 | SRC-OOB-FR-001, III Corps auxiliaries | 8th Company, 1st Pontoon Battalion. | Its project or location. |
 | SRC-OOB-RU-001, Second Army artillery reserve and engineer headings | 4th Pontoon Company under Shishkin and a separate pioneer company under Zotov. | Which crossings either built or maintained. |
 
-U006 remains in review. An engineer unit on a roster provides no proof that a given bridge floated on pontoons. Avoid identifying the Moscow bridge of a similar name with a battlefield crossing.
+U006 remains in review. [K15–K19](crossings/README.md#three-counts-with-different-meanings) distinguish the order, communication routes, post-battle replacements and destruction sequence. An engineer unit on a roster provides no proof that a given bridge floated on pontoons. Avoid identifying the Moscow bridge of a similar name with a battlefield crossing.
 
 ## Map comparison
 

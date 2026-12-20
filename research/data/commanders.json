@@ -4486,11 +4486,134 @@
       "SRC-BIO-014",
       "SRC-BOOK-001",
       "SRC-BAT-001",
-      "SRC-OOB-FR-001"
+      "SRC-OOB-FR-001",
+      "SRC-GEO-021"
     ],
     "personType": "military or staff record",
     "birthYear": 1777,
     "deathYear": 1812,
     "profile": "french/auguste-de-caulaincourt.md"
+  },
+  {
+    "id": "PER-0202",
+    "name": "Dementiy Ivanovich Bogdanov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Lieutenant",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-019",
+        "locator": "pp. 5–8"
+      }
+    ],
+    "sourceIds": [
+      "SRC-GEO-019"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0203",
+    "name": "Ivan Petrovich Liprandi",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Captain",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-019",
+        "locator": "pp. 5–7"
+      }
+    ],
+    "sourceIds": [
+      "SRC-GEO-019"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0204",
+    "name": "M. I. Karpenko",
+    "aliases": [
+      "Karpenkov"
+    ],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Borodino section leading to note 39"
+      }
+    ],
+    "sourceIds": [
+      "SRC-GEO-002"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0205",
+    "name": "M. M. Petrov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Major",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Borodino section and note 39"
+      }
+    ],
+    "sourceIds": [
+      "SRC-GEO-002"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0206",
+    "name": "M. N. Lermantov",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Midshipman",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Crew detachment and text after note 39"
+      }
+    ],
+    "sourceIds": [
+      "SRC-GEO-002"
+    ],
+    "personType": "military or staff record"
+  },
+  {
+    "id": "PER-0207",
+    "name": "A. P. Nikitin",
+    "aliases": [],
+    "side": "Russian armies",
+    "nationality": null,
+    "identityEvidence": [],
+    "rank": "Colonel",
+    "dignities": [],
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Paragraph after note 39"
+      }
+    ],
+    "sourceIds": [
+      "SRC-GEO-002"
+    ],
+    "personType": "military or staff record"
   }
 ]

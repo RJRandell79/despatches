@@ -6,7 +6,7 @@ Use the French survey for local terrain and Toll for successive deployments. The
 
 ## What has been aligned
 
-The [sheet register](../sources/cartography/README.md) identifies the editions. This comparison aligns named features and tests their relative layout against eight published modern positions. It draws on Paramonova and Alexandrovsky’s published overlay and terrain analysis (SRC-MAP-FR-001, here **PA**). The map images were unavailable at measurable resolution. No new raster transformation, ground-control residuals or surveyed 1812 coordinates are claimed.
+The [sheet register](../sources/cartography/README.md) identifies the editions. This comparison aligns named features and tests their relative layout against eight published modern positions. It draws on Paramonova and Alexandrovsky’s published overlay and terrain analysis (SRC-MAP-FR-001, here **PA**). A separate [test of Toll sheet 1](toll.md) uses provisional points from SRC-NOTE-002. The similarity and affine models miss withheld villages by 362 m and 436 m RMS respectively. Neither establishes surveyed 1812 coordinates. The French manuscript still needs a direct fit.
 
 ### Read the landscape before the lettering
 

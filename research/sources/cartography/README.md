@@ -11,3 +11,24 @@ The [alignment study](../../geography/alignment.md) records what can be compared
 | Alison and Johnston, SRC-MAP-EN-001 | 1852 atlas, 7 September battle view, David Rumsey collection | Later synthesis. Catalogue checked, scale and underlying sources still to verify. |
 
 **Reading order.** In Paramonova and Alexandrovsky (PA), use figs. 61–63 for the river, 78 and 82 for the villages, 90–98 for the works, 100 for physical damage, 103–108 for the comparison with Toll and 145–150 for registration. Page numbers refer to printed pagination. The catalogue, searchable transcription and publisher’s edition are routes to the same study.
+
+## Which sheets to compare next
+
+The [23-item catalogue](../../data/map-catalogue.csv) tracks access separately from authorship. Only M03 has a [direct image trial](../../geography/toll.md). The Savinkov catalogue M01 describes a position dated 25 August Old Style (6 September). The imprint and relation to SRC-MAP-RU-006 need checking. Khatov M04 has an 1824 attribution and a later reproduction. Do not count those dates as separate surveys.
+
+Rychkov and Sergeev (SRC-MAP-RU-002, PDF pp. 3–7) trace the military topographers’ work. Conversions below use 84 inches per sazhen and 500 sazhen per verst.
+
+| Entry | Evidence | Use |
+| --- | --- | --- |
+| M05 | 1839 instrumental survey in eight sheets at 200 sazhen to the inch, or 1:16,800 | First choice for control on roads and relief. Record the state of the commemorative landscape in 1839. |
+| M07 | Survey in 1851 and one-verst map of 1852, about 1:42,000 | Cross-check stable features. The 1852 Johnston plate M22 has a different origin. |
+| M12 | 1902 reconnaissance on an enlarged base | Enlargement adds no survey precision. Test the edges separately. |
+| M14 | 1910–11 reconnaissance and levelling | A single water-tower height mark supplies no independent horizontal control network. |
+
+Record the precise sheet, archive identifier, scale bar, reproduction history and later alterations on acquisition. A large digital image can preserve an inaccurate drawing in considerable detail.
+
+## Evidence from the translated excavation papers
+
+M24 is the 1815 copy seen in SRC-GEO-019 fig. 2 alongside the original and in SRC-GEO-021 fig. 2 beneath four modern attack overlays. The close-up shows a clearer outline on the copy but lacks the full Borodino–Gorki approaches. Neither the modern arrows nor the copied outline can supply independent bridge evidence. Inspect the two full RGVIA sheets before using the copy to repair a gap.
+
+M25 records Albrecht Adam’s views reproduced in the first figures of those studies. Compare the skyline from the Ognik side. M26 covers [local excavation plans](../archaeology/README.md), which provide scales and relative positions but no registration to the battlefield coordinates used here.

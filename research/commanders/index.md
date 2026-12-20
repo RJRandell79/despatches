@@ -107,6 +107,7 @@ See [coverage and interpretation](README.md). Names include partial identificati
 
 | ID | Name | Grade or distinction | Posts and formation IDs |
 | --- | --- | --- | --- |
+| PER-0207 | A. P. Nikitin | Colonel | RU · Commander, 7th Horse Artillery Company (listed) |
 | PER-0109 | Akim Karpov II | Major general | R-IR2 · Commander (listed) |
 | PER-0178 | Aleksei Aigustov | Colonel | R-07B2 · Acting brigade commander (acting) / R-07L · Regimental listing (listed) |
 | PER-0120 | Aleksei Krasavin | Lieutenant colonel | R-04M · Acting commander (acting) |
@@ -127,6 +128,7 @@ See [coverage and interpretation](README.md). Names include partial identificati
 | PER-0153 | Chelishev | Colonel | R-MD6 · Regimental commander (listed) |
 | PER-0133 | Christian Trousson I | Lieutenant general | R1 · Chief of engineers (listed) |
 | PER-0113 | Cyprian Creitz | Colonel | R-C3B2 · Commander (listed) / R-C3 · Corps commander (claimed) |
+| PER-0202 | Dementiy Ivanovich Bogdanov | Lieutenant | RU · Officer, 2nd Engineer Regiment (listed) |
 | PER-0087 | [Dmitri Dokhturov](russian/dmitri-dokhturov.md) | General of infantry | R-VI · Commander (listed) / R2 · Army commander (succeeding) |
 | PER-0168 | Dmitri Glinka | Major | R-S06 · District contingent head (listed) |
 | PER-0142 | Dmitri Golitsyn V | Lieutenant general | R2 · Army cavalry commander (listed) / R2 · Cuirassier oversight (concurrent) |
@@ -151,6 +153,7 @@ See [coverage and interpretation](README.md). Names include partial identificati
 | PER-0114 | Ivan Dorokhov | Major general | R-C3B3 · Commander (listed) / R-C3 · Temporary division commander (concurrent) |
 | PER-0180 | Ivan Kostromitinov | Major | R-07M · Commander (listed) |
 | PER-0099 | Ivan Paskevich | Major general | R-26 · Commander (listed) |
+| PER-0203 | Ivan Petrovich Liprandi | Captain | R-VI · Corps quartermaster (listed) |
 | PER-0083 | Karl Gustav Baggovut | Lieutenant general | R-II · Commander (listed) |
 | PER-0121 | Karl Heideken | Major | R-0404 · Acting commander (acting) |
 | PER-0138 | Karl Löwenstern | Major general | R2 · Chief of artillery (listed) |
@@ -158,6 +161,9 @@ See [coverage and interpretation](README.md). Names include partial identificati
 | PER-0105 | Karl Sievers I | Major general | R-C4 · Commander (listed) |
 | PER-0127 | Karl Wilhelm Toll | Colonel | RU · Assistant quartermaster-general (listed) / R1 · Quartermaster-general (nominal) |
 | PER-0123 | Leontii Bennigsen | General of cavalry | RU · Acting chief of staff (acting) |
+| PER-0204 | M. I. Karpenko | Colonel | RU · Commander, 1st Jäger Regiment (listed) |
+| PER-0205 | M. M. Petrov | Major | RU · Commander, 1st Battalion, 1st Jäger Regiment (listed) |
+| PER-0206 | M. N. Lermantov | Midshipman | RU · Detachment leader, Guard Naval Crew (listed) |
 | PER-0108 | Matvei Platov | General of cavalry | R-IR1 · Commander (listed) |
 | PER-0081 | [Mikhail Barclay de Tolly](russian/mikhail-barclay-de-tolly.md) | General of infantry | R1 · Commander (listed) |
 | PER-0089 | Mikhail Borozdin I | Lieutenant general | R-VIII · Commander (listed) |

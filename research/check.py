@@ -53,6 +53,67 @@ for row in field:
     require(row['sourceId'] in sources, row)
     require('| ' + row['uncertaintyId'] + ' |' in uncertainties, row)
 
+
+def geographic_rows(name, pattern):
+    with (root / 'data' / name).open(encoding='utf-8', newline='') as stream:
+        rows = list(csv.DictReader(stream))
+    register = {row['id']: row for row in rows}
+    require(rows and len(rows) == len(register), 'empty or duplicate IDs in ' + name)
+    for key, row in register.items():
+        require(None not in row and None not in row.values() and re.fullmatch(pattern, key), row)
+        if 'noteLine' in row:
+            note = row.get('noteSource', row['sourceId'])
+            lengths = {'SRC-NOTE-002': 306, 'SRC-NOTE-003': 433}
+            require(note in sources and 1 <= int(row['noteLine']) <= lengths.get(note, 0), row)
+    return register
+
+
+sections = geographic_rows('raevsky-sections.csv', r'S[0-9]{2}')
+require(set(sections) == {f'S{i:02}' for i in range(1, 10)}, 'Raevsky cross sections')
+for row in sections.values():
+    require(row['sourceId'] in sources and row['locator'] and row['element'] and row['location'], row)
+    require(0 < float(row['depthM']) < float(row['widthM']) < 10, row)
+
+places = geographic_rows('gazetteer.csv', r'G[0-9]{2,}[a-z]?')
+for row in places.values():
+    require(row['name'].strip() and row['classification'].strip(), row)
+    require(not row['wikidata'] or re.fullmatch(r'Q[1-9][0-9]*', row['wikidata']), row)
+    lon, lat = row['longitude'], row['latitude']
+    require(bool(lon) == bool(lat), row)
+    if lon:
+        require(row['status'] == 'note only' and 35 < float(lon) < 37 and 55 < float(lat) < 56, row)
+    else:
+        require(row['status'] == 'unlocated', row)
+
+maps = geographic_rows('map-catalogue.csv', r'M[0-9]{2,}')
+for row in maps.values():
+    require(row['title'].strip() and row['dating'].strip() and row['caution'].strip(), row)
+    if row['accessUrl']:
+        require(row['accessUrl'].startswith(('https://', 'http://')), row)
+    else:
+        require(row['noteSource'] == 'SRC-NOTE-003' and row['sourceId'] in sources, row)
+    require(row['review'] in {'measured', 'catalogue', 'study', 'lead', 'excerpt'}, row)
+    require(row['sourceId'] in sources or (not row['sourceId'] and row['review'] == 'lead'), row)
+require(maps['M03']['review'] == 'measured' and maps['M03']['sourceId'] == 'SRC-MAP-RU-004', 'M03')
+
+picks = geographic_rows('toll-picks.csv', r'P[0-9]{2,}')
+for row in picks.values():
+    require(row['role'] in {'fit', 'check', 'moved', 'target', 'symbol'}, row)
+    require(row['description'].strip() and 0 <= int(row['x']) < 3840 and 0 <= int(row['y']) < 3754, row)
+    ref = row['reference']
+    if row['role'] == 'symbol':
+        require(not ref, row)
+    else:
+        require(ref in places and places[ref]['longitude'], row)
+    if row['role'] in {'fit', 'check'}:
+        require(places[ref]['classification'] not in {'moved', 'work site', 'restored site', 'group only'}, row)
+used = [row['reference'] for row in picks.values() if row['role'] in {'fit', 'check'}]
+require(len(used) == len(set(used)), 'repeated fit or check landmark')
+require(sum(row['role'] == 'fit' for row in picks.values()) >= 4, 'too few Toll fit points')
+require(sum(row['role'] == 'check' for row in picks.values()) >= 3, 'too few withheld points')
+print(f'Checked {len(places)} gazetteer entries, {len(maps)} maps and {len(picks)} Toll measurements.')
+
+
 locations = json.loads((root / 'data' / 'locations.geojson').read_text(encoding='utf-8'))
 require(locations['type'] == 'FeatureCollection', 'locations')
 points = locations['features']

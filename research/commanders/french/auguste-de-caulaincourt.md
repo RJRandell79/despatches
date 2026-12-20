@@ -22,6 +22,8 @@ Caulaincourt led cavalry in the assault and was killed on 7 September. The accou
 - The French 18th Bulletin, as reproduced in the biographical notice, credits him with leading the 5th Cuirassiers through the gorge, the opening at the rear. It reports that a cannonball struck him.
 - Mikaberidze compares that tradition with accounts challenging the success of the first charge and crediting Saxon and Polish cavalry. Other testimony emphasises the infantry serving under [Eugène](eugene-de-beauharnais.md).
 
+Solovyov (SRC-GEO-021, pp. 7–15 and Appendix B) identifies material of the 5th Cuirassiers around a probable collapse in the right face and inside the battery. He argues that the regiment entered there, lost its commander under counterattack and withdrew before other troops secured the position. The [find-plan comparison](../../sources/archaeology/README.md#caulaincourt-and-the-final-assault) tests his interpretation. Assigning the miniature insignia to Caulaincourt and placing him where it was lost are separate assumptions. A torn eyelet cannot identify the fatal projectile.
+
 **U015.** Participation and death are well supported. First entry, precise location of death and the interval between the two are unresolved. The bulletin and later works repeating it do not constitute independent eyewitness confirmations.
 
 ## Evidence

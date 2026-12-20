@@ -6,6 +6,8 @@ In the [field register](../../data/field-evidence.csv) R refers to the Russian s
 
 ## The Great Redoubt on Kurgan Heights
 
+**Extent updated from the translated papers.** The [excavation review](../../sources/archaeology/README.md) adds the 54 m left extension and at least 25 m of the right extension to the three central ditch sections. Their combined length is at least **168.5 m** using the published values. The northern end remains undetermined. The diagram below compares central elements only.
+
 ![Two reconstructions of the central work at a common scale](profiles.svg)
 
 | Evidence | What can be reconstructed | What remains unknown |
@@ -17,6 +19,21 @@ In the [field register](../../data/field-evidence.csv) R refers to the Russian s
 **Working choice.** Prefer the asymmetric ditch for the central excavation evidence. Keep the conventional shoulders for comparison. The straight distance between the outer ends of each pair is about 70.5 m for the ditch and 110.3 m for the conventional faces, calculated by the cosine rule in [compare.py](../compare.py). Comparing different elements and construction stages cannot yield a percentage shrinkage or a total area.
 
 **W1–W3.** PA transcribe eight guns in the French legend for no. 6 and discuss eighteen. M gives twelve plus six, while Bogdanov as discussed in SRC-GEO-001 reports nineteen before additions. Count, capacity and phase can differ. Solovyev’s evidence for joins is consistent with a central work followed by extensions. He contrasts accounts of preliminary digging during the night of 5–6 September with work from about 17:00 on the 6th into the morning of the 7th. Accounts also disagree over militia involvement. The joins cannot assign hours or labour parties. Keep rear closure, the number of guns and the start of construction open.
+
+## What the gun positions add
+
+Gonyany and Solovyev’s [excavation paper](https://www.borodino.ru/wp-content/uploads/2020/10/11.-Gonyanyj-Solovev.pdf) (SRC-GEO-017 pp. 185–187, R06E–F) distinguishes four quantities at Raevsky.
+
+| Quantity | Interpretation | Limit |
+| --- | --- | --- |
+| 89.5 m | Sum of the three central ditch sections above | Excludes the extensions. It gives neither perimeter nor straight frontage. |
+| 10 embrasures | Three openings reconstructed on the right face and seven on the left. Gun traces on the right flank lie obliquely to the bank. | Guns could fire over unpierced sections. Counting openings alone misses those positions. |
+| 144 m and 19–20 guns | Authors’ usable parapet estimate, including a 54 m left extension while excluding the awkward right extension. Their spacing model allows about 3.2 m per carriage position plus 4.2 m interval. | Estimated capacity is compatible with an opening complement of 18. The paper cannot establish the number firing at a given hour. |
+| Up to 1 m | Reconstructed ditch depth after the narrow base cut was filled. Most of it was shallower. | The separate 91–107 cm limit for parapet without embrasures is inferred from barrel clearance. It is not a measured surviving bank height. |
+
+The excavators interpret terraces on the northern slope as positions for ammunition boxes. They found no clear traces of raised platforms and question whether the ditch could shelter the reported infantry. Do not extend the firing line to include these terraces.
+
+**Construction and rear access.** Ivanov (SRC-GEO-013) allows preliminary work across the position from the afternoon of 3 September. This gives no start date for Raevsky alone. The [heritage study](../../bibliography.md) (SRC-GEO-014, fig. 3 and surrounding text) describes two stages over the nights of 5–6 and 6–7 September. It shares excavation evidence with SRC-GEO-017. An open earthen rear could still have had a timber screen. A1 p. 10 reports no matching rear feature at the tested southern end. The extent of that screen and its entrances are unresolved. Grünberg (SRC-GEO-015, item 8) calls the battery complete, while the excavation team questions whether it reached full profile. Vikkel’s report of one completed work on the right does not identify it securely.
 
 ## The Semyonovskoye position
 
@@ -49,3 +66,16 @@ PA p. 132 and M pp. 80–81 give compatible dimensions. They may share underlyin
 ## Original and restored ground
 
 Gorbunov (SRC-GEO-005) lists Shevardino, Maslovo and the southern flèche among the centenary restorations of 1912. His statement about subsequent work conflicts with the museum’s indexed southern flèche caption (SRC-GEO-006), which also lists 1962 and 1984. Seek the conservation drawings and work reports. At Raevsky obtain the full excavation plan, including a grid and later disturbance, before closing a polygon. U005 remains in review.
+
+## Comparing the restored and unlocated works
+
+Grünberg, diagram items 5 and 8, reports a shift in the 1912 flèche reconstructions, the later convent occupying part of the position and work on the Raevsky left face in 1977. PA’s archaeological argument for the relative placement of the rear flèche (p. 150) can coexist with an offset restored bank. Distinguish the position of a work, its precise outline and the present earthwork. The area of 877.5 square sazhen reported for Shevardino converts to about 3,995 m² at 2.1336 m per sazhen. The conversion alone cannot define the boundary.
+
+| Sector | Additional evidence | Decision |
+| --- | --- | --- |
+| Maslovo | R16A. Ivanov gives a linked front of about 470 m. R18 covers roughly 1,400 m of abatis on three sides of Shiryaev grove. | Keep the connected works distinct from the forest barrier. Check whether R17’s 2 km follows the same path before comparing lengths. |
+| Kriushino | R19–R20. Ivanov places an oblong work about 80 m long near the church, a pentagonal work 300 m to its north-west, then a jäger line about 350 m west of the pentagon. | Test the ravines and streams on a period sheet before assigning the modern Krivushino point G30 to either redoubt. |
+| Utitsa Wood | R21. Grünberg item 3 reports a line up to 1,500 m long on the 5th, protecting work on the forest approaches and abandoned on the 6th. | Keep the infantry line and felled-tree barriers separate. Do not assume continued occupation on the 7th. |
+| Utitsa mound | R22. Bendersky (SRC-GEO-016 pp. 3–7) distinguishes the village, scrub and elevated gun position. | G31 marks terrain. The proposed Utitsa flèche G32 remains unlocated. Evidence of guns alone cannot establish a constructed flèche. |
+
+See the [supplement](../supplement.md) for competing gun counts and unmatched works. No restored plan has been used to close an 1812 footprint.

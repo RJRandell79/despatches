@@ -12,6 +12,10 @@ The registers describe the evidence available for 5–7 September 1812. Earlier 
 | [historical-claims.json](historical-claims.json) | STR records identify source, date, subject, population, qualifier and value in persons. Range arrays are inclusive. Null dates require a scope note. |
 | [sources.json](sources.json) | Catalogue of works. An extract review covers only relevant passages. Rights to reproduce material remain unassessed. |
 | [locations.geojson](locations.geojson) | Published modern reference points in longitude, latitude order. Unknown accuracy is null. A relatedRecord identifies the relevant sector or work, without asserting exact coincidence. |
+| [gazetteer.csv](gazetteer.csv) | Candidate references from SRC-NOTE-002 and SRC-NOTE-003 with line numbers. A blank coordinate pair means unlocated. Wikidata IDs are leads. Longitude precedes latitude. Keep group points separate from individual works. |
+| [map-catalogue.csv](map-catalogue.csv) | One row per map lead. The review column distinguishes direct measurement, catalogue inspection, a study, an illustrated excerpt and an unchecked lead. Blank access URLs refer to supplied PDFs. The link may lead to a study. A blank sourceId leaves only the note as provenance. |
+| [toll-picks.csv](toll-picks.csv) | Whole-image pixels on the 3,840 × 3,754 derivative of SRC-MAP-RU-004. Only fit rows estimate the transformation. See the [method and results](../geography/toll.md). |
+| [raevsky-sections.csv](raevsky-sections.csv) | Nine ditch profiles in metres from SRC-GEO-019 fig. 14. Depths include cuts below the inferred finished surface. |
 | [field-evidence.csv](field-evidence.csv) | Observations of crossings and works. Each row gives its source, locator and open question. Period describes the observation or event, never guaranteed availability. See the [field guide](../geography/README.md). |
 
 The hierarchy is partial and organisational. A parent may represent the nearest catalogued ancestor. The two Spanish detachments share a regimentalGroup key. Each district roster count is a component of STR-025. No parent or child strength should be blindly added to the other.

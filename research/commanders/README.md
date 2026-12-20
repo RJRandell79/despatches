@@ -1,6 +1,6 @@
 # Who held the post, and who did the work?
 
-Start with the [individual index](index.md). This first pass covers 201 named people, including staff, militia officeholders, and commanders recorded as absent. Each person has one stable ID. The roster is a starting point for checking identities, not a count of officers on the field. Some secondary sources provide only surnames or conflicting grades.
+Start with the [individual index](index.md). This first pass covers 207 named people, including staff, militia officeholders, and commanders recorded as absent. Each person has one stable ID. The roster is a starting point for checking identities, not a count of officers on the field. Some secondary sources provide only surnames or conflicting grades.
 
 ## Rank, appointment and responsibility
 
@@ -36,3 +36,9 @@ Poniatowski’s Polish affiliation and service in the Duchy of Warsaw coexist wi
 - [French command](french/README.md) and [allied contingents](allied/README.md) share one register. Headquarters, major corps and divisions, selected brigades and regiments are represented. Complete the Guard staff, remaining brigade and regimental entries, specialist services and replacements.
 - [Russian command](russian/README.md) includes the Western armies, principal corps and divisions, selected lower formations, Moscow militia pairings and all eleven Smolensk district listings. Continue the remaining brigades, staff, irregulars and replacement notes.
 - Work through named entries and footnotes together. Retain source spellings and numbered names. Check aliases, successive holders and duplicate surname candidates against personnel files. Use SRC-OFF-001 for the limitations of broad samples. Record an individual’s presence separately when supported. A date-free list cannot prove attendance across all three days.
+
+## Field engineering and the Borodino bridges
+
+PER-0202–0203 distinguish Lieutenant Bogdanov’s engineering service from Captain Liprandi’s VI Corps quartermaster post and his task at the battery. Their reported duties span the night of 6–7 September. The date on each post gives the start of that working interval.
+
+PER-0204–0207 separate Colonel Karpenko’s regimental authority, Major Petrov’s battalion and demolition responsibility, Midshipman Lermantov’s guard detachment and Colonel Nikitin’s provision of incendiary supplies. The [bridge narrative](../geography/crossings/README.md) traces the order to Yermolov. RU is a broad service grouping where the specific unit is given in the post title but lacks a formation record. It implies no direct reporting line to Kutuzov. Nationality remains unknown where the evidence establishes only service.

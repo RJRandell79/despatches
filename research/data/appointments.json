@@ -3535,5 +3535,95 @@
       }
     ],
     "uncertaintyId": "U008"
+  },
+  {
+    "id": "APT-0232",
+    "commanderId": "PER-0202",
+    "formationId": "RU",
+    "title": "Officer, 2nd Engineer Regiment",
+    "appointmentType": "listed",
+    "attestedDate": "1812-09-06",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-019",
+        "locator": "pp. 5–8"
+      }
+    ]
+  },
+  {
+    "id": "APT-0233",
+    "commanderId": "PER-0203",
+    "formationId": "R-VI",
+    "title": "Corps quartermaster",
+    "appointmentType": "listed",
+    "attestedDate": "1812-09-06",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-019",
+        "locator": "pp. 5–7"
+      }
+    ]
+  },
+  {
+    "id": "APT-0234",
+    "commanderId": "PER-0204",
+    "formationId": "RU",
+    "title": "Commander, 1st Jäger Regiment",
+    "appointmentType": "listed",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Borodino section leading to note 39"
+      }
+    ]
+  },
+  {
+    "id": "APT-0235",
+    "commanderId": "PER-0205",
+    "formationId": "RU",
+    "title": "Commander, 1st Battalion, 1st Jäger Regiment",
+    "appointmentType": "listed",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Borodino section and note 39"
+      }
+    ]
+  },
+  {
+    "id": "APT-0236",
+    "commanderId": "PER-0206",
+    "formationId": "RU",
+    "title": "Detachment leader, Guard Naval Crew",
+    "appointmentType": "listed",
+    "attestedDate": "1812-09-06",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Crew detachment and text after note 39"
+      }
+    ]
+  },
+  {
+    "id": "APT-0237",
+    "commanderId": "PER-0207",
+    "formationId": "RU",
+    "title": "Commander, 7th Horse Artillery Company",
+    "appointmentType": "listed",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Paragraph after note 39"
+      }
+    ]
   }
 ]
