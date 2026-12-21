@@ -6,6 +6,8 @@ The initial goal is to establish an evidence-led account of the armies, command 
 
 ## Research
 
+- [Interactive Borodino alignment comparison](atlas/README.md)
+
 - [Research overview and roadmap](research/README.md)
 - [Methodology](research/methodology.md)
 - [Bibliography](research/bibliography.md)

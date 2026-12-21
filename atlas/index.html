@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borodino · Despatches research atlas</title>
+<link rel="stylesheet" href="atlas.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="compass" viewBox="-24 -24 48 48">
+<g stroke="currentColor" stroke-width=".9" fill="none"><circle r="17"/><circle r="14"/>
+<path d="M-14 -14L14 14M14 -14L-14 14M0 -23L5 -5L23 0L5 5L0 23L-5 5L-23 0L-5 -5Z"/>
+<path fill="currentColor" d="M0 -23V0L-5 -5ZM23 0H0L5 -5ZM0 23V0L5 5ZM-23 0H0L-5 5Z"/></g></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="M2 7L12 2L22 7L12 12Z M2 12L12 17L22 12 M2 17L12 22L22 17"/></symbol>
+<symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 1V8M12 16V23M1 12H8M16 12H23"/></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="M9 15L15 9M10 7L13 4A5 5 0 0 1 20 11L17 14M14 17L11 20A5 5 0 0 1 4 13L7 10"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M3 6L9 3L15 6L21 3V18L15 21L9 18L3 21ZM9 3V18M15 6V21"/></symbol>
+</svg>
+<header>
+<div class="brand"><svg><use href="#compass"/></svg>Despatches</div>
+<div class="place">Borodino <span>5–7 September 1812</span></div>
+<button id="plan" aria-label="Load local French plan"><svg><use href="#file"/></svg><span>Load plan</span></button>
+<input type="file" accept=".webp,image/webp" hidden id="fileInput">
+<button id="layersButton" aria-label="Layers"><svg><use href="#layers"/></svg><span>Layers</span></button>
+<button id="info" aria-label="Guide and sources">i</button>
+</header>
+<div id="notice" role="status" hidden></div>
+<main>
+<div id="maps"></div>
+<div id="tools" aria-label="Map controls">
+<button id="linked" aria-label="Link map views" title="Link map views" aria-pressed="true"><svg><use href="#link"/></svg></button>
+<button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button>
+<button id="reset" aria-label="Reset extent" title="Reset extent">⛶</button>
+</div>
+</main>
+<div class="legend"><span><i class="fit"></i>Control</span><span><i class="check"></i>Check</span><span><i class="other"></i>Context</span><span><b>⟶</b> Residual</span><span id="scaleNote">True scale</span><span id="position"></span></div>
+<section id="inspector" aria-label="Selected observation">
+<div class="selection">
+<div class="kicker" id="tag"></div>
+<select id="points" aria-label="Select a control or checkpoint"></select>
+<div id="coord"></div>
+</div>
+<div class="stats" id="statsA"></div><div class="stats" id="statsB"></div>
+<div class="actions"><button id="focus"><svg><use href="#target"/></svg>Focus</button><button id="details">Evidence</button></div>
+</section>
+<template id="pane">
+<section class="pane">
+<div class="bar"><strong></strong><select aria-label="Alignment"></select><div class="rms"></div></div>
+<div class="view"><canvas tabindex="0"></canvas>
+<div class="north">N<svg><use href="#compass"/></svg></div>
+<div class="ruler"></div>
+<label class="opacity">Opacity<input type="range" min="0" max="100" value="85"><output>85%</output></label>
+</div></section>
+</template>
+<dialog id="layersDialog">
+<form method="dialog"><button aria-label="Close">×</button></form>
+<h2>Map layers</h2>
+<p>Settings apply to both views.</p>
+<label><input id="vectors" type="checkbox" checked>Residual arrows</label>
+<label>Vector length <select id="factor"><option value="1">True scale</option><option value="2">2 ×</option><option value="5">5 ×</option></select></label>
+<label><input id="labels" type="checkbox" checked>Place names</label>
+<label><input id="context" type="checkbox" checked>Other observations</label>
+<label><input id="grid" type="checkbox" checked>Local grid</label>
+<label><input id="damage" type="checkbox">Approximate repair warnings</label>
+<label><input id="modern" type="checkbox">2023 protected areas</label>
+<p>The amber boxes mark possible distortion. Green polygons show present-day heritage boundaries. Neither defines an 1812 footprint.</p>
+</dialog>
+<dialog id="detailDialog"><form method="dialog"><button aria-label="Close">×</button></form><div id="evidence"></div></dialog>
+<dialog id="guide"><form method="dialog"><button aria-label="Close">×</button></form>
+<h2>Reading the atlas</h2>
+<p>Choose an alignment above each map. Drag to pan, pinch or scroll to zoom. Use the chain to separate the views. When relinking, the last active pane sets the extent. Arrow keys pan a focused map.</p>
+<p>Select a symbol or use the point list. The arrow starts at a modern proxy and ends at the fitted historical pick at true scale. Enlarging arrows changes only their length. Narrow screens start at 2×. Choose true scale in Layers to read endpoints. Opacity fades the plan independently of the arrows. Without the plan it fades the arrows instead. The point list lets you compare picks that share a reference.</p>
+<p>Squares are fitted controls. Circles identify checks. Diamonds mark other comparisons. RMS always covers the same six village checks FR05–10. Gorki hollow is a separate canopy estimate. Use Evidence for the selected point’s role in each fit.</p>
+<h3>Sources and limitations</h3>
+<p>Pressat, Chevrier and Regnault · RGVIA 846/16/3803 f. 1. The survey records post-battle conditions. Paramanova and Alexandrovskii, 2023, figs. 44, 46–47, 54, 145–147. Modern proxies include SRC-NOTE-002 and a visual Gorki estimate from Google Maps imagery. Moscow Region orders 35РВ-462 and 463 supply modern boundaries.</p>
+<p>For a local overlay use the unmodified 1373 × 1536 IMG_5901.webp. The image stays on this device. Keep copies containing the plan private.</p>
+<p>Grid north · WGS84 local equidistant projection centred at 35.82° E, 55.52° N. Distances in metres. Uncertainty U022 remains open.</p>
+<a id="research" target="_blank" rel="noopener">Research and methods ↗</a>
+</dialog>
+<script src="survey.js"></script>
+<script src="atlas.js"></script>
+</body>
+</html>

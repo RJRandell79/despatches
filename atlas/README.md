@@ -1,0 +1,33 @@
+# Borodino alignment comparison · 2.2
+
+Open the checked-out **atlas/index.html** in a modern browser. The observation grid works offline. For the historical background choose **Load plan** and select the original 1373 × 1536 IMG_5901.webp. The browser checks its SHA-256 locally. If local file verification is unavailable, run `python3 -m http.server 8000 --bind 127.0.0.1 --directory atlas` from the repository root and open http://localhost:8000/. Keep the reproduction and any embedded copy outside the checkout. No map tiles or file uploads are required.
+
+## Investigate a discrepancy
+
+1. Begin with Shevardino (FR06). Select **Focus**. The two maps show the same local grid under different registrations of the same post-battle survey. The original fit places the pick 126.5 m west and 474.4 m south of the reference. The network fit puts it 41.9 m west and 367.9 m south.
+2. Fade either image to see the vectors. With no image loaded the sliders fade the vectors. In **Layers**, choose true scale to inspect endpoints. On small screens the initial 2× magnification applies only to arrows. Amber boxes reproduce the approximate warning windows in pressat_plot.py. The modern protected areas become visible at close zoom around Gorki and Utitsa.
+3. Tap a symbol, label or vector, or use the point list to centre both panes. **Evidence** shows the native pick and reference ID. Multiple picks share a reference at Borodino and on Utitsa hill. Selection takes priority, followed by the current model’s controls. There are 15 observations at 13 reference locations. Neither hill midpoint fixes an individual summit.
+4. Drag, pinch, scroll or use the arrow and +/− keys on a focused map. The chain toggles linked navigation. The extent button includes the outer ties. On phones A sits above B.
+5. Compare Terrain landmarks and Terrain + hollow at GH. Its role changes from comparison to control. Header RMS always uses FR05–FR10. GH is a canopy proxy, excluded from that statistic. A smaller residual at a fitted control cannot establish its identity.
+
+[Survey and network](../research/geography/pressat-network.md) · [Modern references](../research/geography/geodetic.md) · [Image provenance](../research/geography/pressat-sources.md)
+
+Each map uses the published complex similarity q = a(x − iy) + b, with native pixels right and down. Residuals are q minus the modern proxy in east and north metres on the local WGS84 azimuthal equidistant grid (35.82° E, 55.52° N). These comparisons include uncertain reference positions and damaged paper. No local corrections or historical geometry have been adopted. Toll remains reserved for deployment research.
+
+## Reproduce
+
+Run from the repository root with Python 3.10+ and pyproj. The checked-in survey.js is a derived browser snapshot. Regenerate with `python3 -B atlas/build.py --write` after reviewing changes to the research tables. The default check recomputes control and check distances and RMS for all eight models and detects a stale snapshot.
+
+```sh
+python3 -B atlas/build.py
+node --check atlas/atlas.js
+python3 atlas/test_atlas.py
+```
+
+The smoke test requires Python Playwright with Chromium installed. Set CHROMIUM for a custom executable. Optionally pass the WebP path as the first argument to exercise local loading. To make a private standalone copy, choose a new output path outside the project.
+
+```sh
+python3 -B atlas/build.py --private ../IMG_5901.webp --output ../Borodino-Atlas.html
+```
+
+Verification on 21 December 2026 passed at 1380 × 860 and 393 × 852 in Chromium with the supplied plan, including touch selection, role changes, opacity, linkage, layer controls, rejection of a mismatched file and no HTTP requests. Also passed research/check.py and the geography scripts toll, compare, raevsky, survey, pressat, pressat-editions, pressat-area, pressat-network and geodetic. Physical iOS Safari remains untested.

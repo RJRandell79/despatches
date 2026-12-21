@@ -1,0 +1,63 @@
+"""Run with Playwright for Python, optionally passing the original WebP path."""
+import os
+import sys
+from pathlib import Path
+
+from playwright.sync_api import sync_playwright
+
+root = Path(__file__).resolve().parent
+errors = []
+with sync_playwright() as p:
+    browser = p.chromium.launch(executable_path=os.getenv("CHROMIUM"))
+    for width, height in [(1380, 860), (393, 852)]:
+        mobile = width < 760
+        page = browser.new_page(viewport=dict(width=width, height=height),
+                                has_touch=mobile, is_mobile=mobile)
+        page.on("pageerror", lambda error: errors.append(str(error)))
+        page.on("request", lambda req: errors.append(req.url) if req.url.startswith("http") else None)
+        page.goto((root / "index.html").as_uri())
+        page.wait_for_function("views.every(v => v.hits?.length)")
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        assert "491.0 m" in page.inner_text("#statsA")
+        assert "370.3 m" in page.inner_text("#statsB")
+        page.set_input_files("#fileInput", root / "index.html")
+        page.wait_for_function("notice.textContent.includes('Wrong reproduction')")
+        if len(sys.argv) > 1:
+            page.set_input_files("#fileInput", Path(sys.argv[1]).resolve())
+            page.wait_for_function("image?.naturalWidth === 1373")
+        page.locator("input[type=range]").first.press("Home")
+        assert page.evaluate("views[0].alpha === 0 && views[1].alpha === .85")
+        page.click("#layersButton")
+        page.select_option("#factor", "5")
+        page.check("#damage")
+        page.check("#modern")
+        page.click("#layersDialog button")
+        assert page.inner_text("#scaleNote") == "5× arrows"
+        page.wait_for_function("views[1].hits[0].dy > 0")
+        x, y = page.evaluate("""() => {
+          const v = views[1], r = v.canvas.getBoundingClientRect();
+          const h = v.hits.find(h => h.k === 'FR07');
+          return [r.left+h.x, r.top+h.y];
+        }""")
+        (page.touchscreen.tap if mobile else page.mouse.click)(x, y)
+        assert page.input_value("#points") == "FR07"
+        page.select_option("#points", "GH")
+        page.select_option('[aria-label="Alignment B"]', "addGH_area")
+        assert "Control" in page.inner_text("#statsB")
+        assert "Canopy check" in page.inner_text("#statsA")
+        page.click("#details")
+        assert "Native WebP" in page.inner_text("#evidence")
+        page.click("#detailDialog button")
+        page.click("#focus")
+        page.locator("canvas").first.press("ArrowUp")
+        together = "views[0].center[1] === views[1].center[1] && views[0].scale === views[1].scale"
+        assert page.evaluate(together)
+        page.click("#linked")
+        page.click("#plus")
+        assert not page.evaluate(together)
+        page.click("#linked")
+        assert page.evaluate(together)
+        page.click("#reset")
+        assert not errors, errors
+        print(width, height, "passed")
+    browser.close()
