@@ -1329,5 +1329,181 @@
     "notes": "1788–1790. Catalogue 35.856322 E, 55.563953 N compared with G45. No survey precision asserted.",
     "reviewStatus": "extract-reviewed",
     "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-030",
+    "author": "Moscow Region cultural heritage authority",
+    "title": "35РВ-463 · Gorki batteries, 7 August 2023",
+    "type": "government-record",
+    "language": "ru",
+    "url": "https://mosreg.ru/download/document/1271312",
+    "notes": "pp. 3–5. Two statutory polygons. Retain edge discrepancies.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-031",
+    "author": "Moscow Region cultural heritage authority",
+    "title": "35РВ-462 · Utitsa left-flank memorial signs, 7 August 2023",
+    "type": "government-record",
+    "language": "ru",
+    "url": "https://mosreg.ru/download/document/1271301",
+    "notes": "pp. 3–5. Protected area of 1971 memorial.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-032",
+    "author": "Moscow Region cultural heritage authority",
+    "title": "35РВ-867 · 17th Infantry Division monument, 29 December 2023",
+    "type": "government-record",
+    "language": "ru",
+    "url": "https://mosreg.ru/download/document/1283800",
+    "notes": "pp. 3–5. Separate Utitsa monument. Recheck scan before transcription.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-033",
+    "author": "Moscow Region cultural heritage authority",
+    "title": "35РВ-788 · Borodino Nativity church, 19 December 2023",
+    "type": "government-record",
+    "language": "ru",
+    "url": "https://mosreg.ru/download/document/1282954",
+    "notes": "pp. 3–5. Church grounds, no adopted building centre.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-034",
+    "author": "Moscow Region cultural heritage authority",
+    "title": "35РВ-786 · Raevsky battery, 19 December 2023",
+    "type": "government-record",
+    "language": "ru",
+    "url": "https://mosreg.ru/download/document/1282951",
+    "notes": "pp. 3–5. Protected area, excluded from fitting.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-035",
+    "author": "Museum of Geodetic Instruments",
+    "title": "MSK-50 zone division and parameters",
+    "type": "reference",
+    "language": "ru",
+    "url": "https://geo-code.ru/?page_id=11775",
+    "notes": "Mozhaysk district 50:18 in zone 1. Compare MapInfo and PROJ meridians.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-036",
+    "author": "TerrainGIS",
+    "title": "MSK-50 Moscow Region",
+    "type": "reference",
+    "language": "ru",
+    "url": "https://terraingis.ru/msk-50.html",
+    "notes": "Zone 1 PROJ string. Approximate datum shift.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-037",
+    "author": "Google Maps · CNES / Airbus, Maxar Technologies",
+    "title": "Gorki satellite comparison",
+    "type": "reference",
+    "language": "en",
+    "url": "https://www.google.com/maps/@55.5331,35.846,17z/data=!3m1!1e3",
+    "notes": "Visual comparison with PA fig. 147. Imagery date and positional accuracy unknown. No images redistributed.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-038",
+    "author": "topographic-map.com · TessaDEM",
+    "title": "Utitsa relief inspection",
+    "type": "reference",
+    "language": "ru",
+    "url": "https://ru-ru.topographic-map.com/map-hdr2mt/Бородино/?center=55.4898%2C35.853&zoom=16",
+    "notes": "Displayed heights only. TessaDEM under ODbL 1.0. Background © OpenStreetMap contributors.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-039",
+    "author": "TessaDEM",
+    "title": "World elevation database",
+    "type": "reference",
+    "language": "en",
+    "url": "https://tessadem.com/",
+    "notes": "30 m, EGM96, canopy correction. https://opendatacommons.org/licenses/odbl/1-0/",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "ODbL-1.0"
+  },
+  {
+    "id": "SRC-GEO-040",
+    "author": "Russian Ministry of Culture",
+    "title": "Order 1484, 7 August 2026 · Borodino field landscape",
+    "type": "government-record",
+    "language": "ru",
+    "url": "https://bazanpa.ru/minkultury-rossii-prikaz-n1484-ot07082026-h7212840/",
+    "notes": "Public text mirror. Relief description gives a single Utitsa height of 230 m. No summit pair or datum established.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-041",
+    "author": "A. A. Paramanova",
+    "title": "Borodino Field during the Great Patriotic War, 1941–45, map production study",
+    "type": "secondary",
+    "language": "ru",
+    "url": "https://www.borodino.ru/wp-content/uploads/2024/10/Paramonova.pdf#page=12",
+    "notes": "PDF p. 12. Wartime imagery, boundaries, estate and pond evidence.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-042",
+    "author": "Moscow Region cultural heritage authority",
+    "title": "34РВ-207 · Old Smolensk road sections, 4 March 2024",
+    "type": "government-record",
+    "language": "ru",
+    "url": "https://base.garant.ru/408655895/",
+    "notes": "GARANT catalogue extract. Forest quarters 30, 31, 32, 44. Project ПГТ-047/2023.",
+    "reviewStatus": "indexed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-043",
+    "author": "Moscow Region cultural heritage authority",
+    "title": "35РВ-716 · First Grenadier Division monument, 21 November 2023",
+    "type": "government-record",
+    "language": "ru",
+    "url": "https://base.garant.ru/408049223/",
+    "notes": "GARANT catalogue extract, Utitsa.",
+    "reviewStatus": "indexed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-044",
+    "author": "Moscow Region cultural heritage authority",
+    "title": "35РВ-717 · Pavlovsky Grenadier Regiment monument, 21 November 2023",
+    "type": "government-record",
+    "language": "ru",
+    "url": "https://base.garant.ru/408049225/",
+    "notes": "GARANT catalogue extract, Utitsa.",
+    "reviewStatus": "indexed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-045",
+    "author": "Moscow Region cultural heritage authority",
+    "title": "34РВ-96 · Smolensk (Dormition) church, 8 February 2024",
+    "type": "government-record",
+    "language": "ru",
+    "url": "https://base.garant.ru/408514215/",
+    "notes": "GARANT catalogue extract, Staroye Selo.",
+    "reviewStatus": "indexed",
+    "rightsStatus": "not-assessed"
   }
 ]

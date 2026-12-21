@@ -6,6 +6,8 @@ Start with [historical map alignment](alignment.md), then follow the [Kolocha cr
 
 ## Milestone 2.1
 
+[2.1B modern geodetic control](geodetic.md) · [Review plate](geodetic.svg) · [Modern protected areas](../data/msk50.geojson)
+
 [Survey network and terrain trial](pressat-network.md) · [Review plate](pressat-network.svg) · Toll is reserved for troop placements.
 
 [French survey diagnostic and reproduction](pressat.md) · [Source audit](pressat-sources.md) · [Full Russian edition](pressat-russian.md) · [Residual plot](pressat.svg)

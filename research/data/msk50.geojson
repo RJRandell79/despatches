@@ -1,0 +1,146 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "MG1",
+      "properties": {
+        "name": "Gorki I",
+        "sourceId": "SRC-GEO-030",
+        "locator": "pp. 3\u20135",
+        "type": "protected area",
+        "epoch": "2023 order",
+        "role": "modern context only",
+        "identity": "probable",
+        "location": "estimated",
+        "positionalUncertaintyM": null,
+        "method": "MSK-50 zone 1 approximate Helmert to WGS84"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.84236278,
+              55.5310668
+            ],
+            [
+              35.84256748,
+              55.53109449
+            ],
+            [
+              35.84252221,
+              55.53121831
+            ],
+            [
+              35.84256909,
+              55.53123658
+            ],
+            [
+              35.84254228,
+              55.53130043
+            ],
+            [
+              35.84251082,
+              55.53134166
+            ],
+            [
+              35.84229042,
+              55.53125949
+            ],
+            [
+              35.84236278,
+              55.5310668
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MG2",
+      "properties": {
+        "name": "Gorki II",
+        "sourceId": "SRC-GEO-030",
+        "locator": "pp. 3\u20135",
+        "type": "protected area",
+        "epoch": "2023 order",
+        "role": "modern context only",
+        "identity": "probable",
+        "location": "estimated",
+        "positionalUncertaintyM": null,
+        "method": "MSK-50 zone 1 approximate Helmert to WGS84"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.83627132,
+              55.52915576
+            ],
+            [
+              35.83637017,
+              55.5291773
+            ],
+            [
+              35.83614204,
+              55.52953778
+            ],
+            [
+              35.83604315,
+              55.52951192
+            ],
+            [
+              35.83627132,
+              55.52915576
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MU1",
+      "properties": {
+        "name": "Utitsa memorial signs",
+        "sourceId": "SRC-GEO-031",
+        "locator": "pp. 3\u20135",
+        "type": "protected area",
+        "epoch": "2023 order",
+        "role": "modern context only",
+        "identity": "probable",
+        "location": "estimated",
+        "positionalUncertaintyM": null,
+        "method": "MSK-50 zone 1 approximate Helmert to WGS84"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.85369827,
+              55.49072651
+            ],
+            [
+              35.85365474,
+              55.4906573
+            ],
+            [
+              35.85375706,
+              55.49063624
+            ],
+            [
+              35.85380091,
+              55.49070626
+            ],
+            [
+              35.85369827,
+              55.49072651
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

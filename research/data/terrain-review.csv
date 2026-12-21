@@ -1,0 +1,7 @@
+id,sector,role,longitude,latitude,identity,location,sourceId,description
+GH,Gorki,check,35.846059,55.533525,probable,estimated,SRC-GEO-037,Approximate canopy centre by school west of lane. Ground rim unknown
+UW,Utitsa,excluded,,,possible,unknown,SRC-GEO-038,Western pale crown has no unique modern high point
+UE,Utitsa,excluded,,,possible,unknown,SRC-GEO-038,Eastern pale crown has no unique modern high point
+BP,Psarevo,excluded,,,possible,unknown,SRC-MAP-FR-001,Tree belts west of settlement and pond southeast. Mosaic seam crosses village
+BS,Shevardino,excluded,,,possible,unknown,SRC-MAP-FR-001,Linear vegetation east of village may follow drainage or roads
+BY,Yelnya,excluded,,,possible,unknown,SRC-MAP-FR-001,Tracks and field lines east of pond lack verified pre-battle corners

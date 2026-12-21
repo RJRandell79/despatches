@@ -173,3 +173,22 @@ The page numbers in this group refer to the English PDFs compiled and translated
 
 - **SRC-GEO-028** Sobory.ru, [Криушино, Церковь Успения Пресвятой Богородицы](https://sobory.ru/article/?object=43138). Lost church site. Approximate date by 1780. Position from catalogue only. Excluded strip test KR. Catalogue extract consulted 21 December 2026. No imagery reused.
 - **SRC-GEO-029** Sobory.ru, [Старое Село (Бородинского с/о), Церковь Казанской иконы Божией Матери](https://sobory.ru/article/?object=07959). 1788–1790. Catalogue 35.856322 E, 55.563953 N compared with G45. No survey precision asserted. Catalogue extract consulted 21 December 2026. No imagery reused.
+
+### Modern geodetic control · 21 December 2026
+
+- **SRC-GEO-030** Moscow Region cultural heritage authority. [35РВ-463 · Gorki batteries, 7 August 2023](https://mosreg.ru/download/document/1271312). pp. 3–5. Two statutory polygons. Retain edge discrepancies.
+- **SRC-GEO-031** Moscow Region cultural heritage authority. [35РВ-462 · Utitsa left-flank memorial signs, 7 August 2023](https://mosreg.ru/download/document/1271301). pp. 3–5. Protected area of 1971 memorial.
+- **SRC-GEO-032** Moscow Region cultural heritage authority. [35РВ-867 · 17th Infantry Division monument, 29 December 2023](https://mosreg.ru/download/document/1283800). pp. 3–5. Separate Utitsa monument. Recheck scan before transcription.
+- **SRC-GEO-033** Moscow Region cultural heritage authority. [35РВ-788 · Borodino Nativity church, 19 December 2023](https://mosreg.ru/download/document/1282954). pp. 3–5. Church grounds, no adopted building centre.
+- **SRC-GEO-034** Moscow Region cultural heritage authority. [35РВ-786 · Raevsky battery, 19 December 2023](https://mosreg.ru/download/document/1282951). pp. 3–5. Protected area, excluded from fitting.
+- **SRC-GEO-035** Museum of Geodetic Instruments. [MSK-50 zone division and parameters](https://geo-code.ru/?page_id=11775). Mozhaysk district 50:18 in zone 1. Compare MapInfo and PROJ meridians.
+- **SRC-GEO-036** TerrainGIS. [MSK-50 Moscow Region](https://terraingis.ru/msk-50.html). Zone 1 PROJ string. Approximate datum shift.
+- **SRC-GEO-037** Google Maps · CNES / Airbus, Maxar Technologies. [Gorki satellite comparison](https://www.google.com/maps/@55.5331,35.846,17z/data=!3m1!1e3). Visual comparison with PA fig. 147. Imagery date and positional accuracy unknown. No images redistributed.
+- **SRC-GEO-038** topographic-map.com · TessaDEM. [Utitsa relief inspection](https://ru-ru.topographic-map.com/map-hdr2mt/Бородино/?center=55.4898%2C35.853&zoom=16). Displayed heights only. TessaDEM under ODbL 1.0. Background © OpenStreetMap contributors.
+- **SRC-GEO-039** TessaDEM. [World elevation database](https://tessadem.com/). 30 m, EGM96, canopy correction. https://opendatacommons.org/licenses/odbl/1-0/
+- **SRC-GEO-040** Russian Ministry of Culture. [Order 1484, 7 August 2026 · Borodino field landscape](https://bazanpa.ru/minkultury-rossii-prikaz-n1484-ot07082026-h7212840/). Public text mirror. Relief description gives a single Utitsa height of 230 m. No summit pair or datum established.
+- **SRC-GEO-041** A. A. Paramanova. [Borodino Field during the Great Patriotic War, 1941–45, map production study](https://www.borodino.ru/wp-content/uploads/2024/10/Paramonova.pdf#page=12). PDF p. 12. Wartime imagery, boundaries, estate and pond evidence.
+- **SRC-GEO-042** Moscow Region cultural heritage authority. [34РВ-207 · Old Smolensk road sections, 4 March 2024](https://base.garant.ru/408655895/). GARANT catalogue extract. Forest quarters 30, 31, 32, 44. Project ПГТ-047/2023.
+- **SRC-GEO-043** Moscow Region cultural heritage authority. [35РВ-716 · First Grenadier Division monument, 21 November 2023](https://base.garant.ru/408049223/). GARANT catalogue extract, Utitsa.
+- **SRC-GEO-044** Moscow Region cultural heritage authority. [35РВ-717 · Pavlovsky Grenadier Regiment monument, 21 November 2023](https://base.garant.ru/408049225/). GARANT catalogue extract, Utitsa.
+- **SRC-GEO-045** Moscow Region cultural heritage authority. [34РВ-96 · Smolensk (Dormition) church, 8 February 2024](https://base.garant.ru/408514215/). GARANT catalogue extract, Staroye Selo.

@@ -1,6 +1,6 @@
 # Aligning the Borodino maps
 
-**Scope update, U022.** Keep Toll for troop placements only. Earlier geometry tests below are retained as research history. Use the [French network trial](pressat-network.md) for the terrain review.
+**Scope update, U022.** Keep Toll for troop placements only. Earlier geometry tests below are retained as research history. See the [French network trial](pressat-network.md) and [modern control audit](geodetic.md).
 
 Use the French survey for local terrain and Toll for successive deployments. Their differences matter most on the Russian left. Matching by the word *Schevardina* would send the researcher to Fomkino. Matching the earthworks themselves would hide the discrepancy we want to measure.
 
