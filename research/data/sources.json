@@ -1307,5 +1307,27 @@
     "notes": "Supplied synthesis, lines 21–65, 184, 308–389. SHA-256 a33ae009308d63de69bb1679a18e781c5e59a1052df7b9d0b3c11ffe25190361. Control leads checked against SRC-MAP-FR-001. No independent coordinate survey.",
     "reviewStatus": "indexed",
     "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-028",
+    "author": "Sobory.ru contributors",
+    "title": "Криушино, Церковь Успения Пресвятой Богородицы",
+    "type": "catalogue",
+    "language": "ru",
+    "url": "https://sobory.ru/article/?object=43138",
+    "notes": "Lost church site. Approximate date by 1780. Position from catalogue only. Excluded strip test KR.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-GEO-029",
+    "author": "Sobory.ru contributors",
+    "title": "Старое Село (Бородинского с/о), Церковь Казанской иконы Божией Матери",
+    "type": "catalogue",
+    "language": "ru",
+    "url": "https://sobory.ru/article/?object=07959",
+    "notes": "1788–1790. Catalogue 35.856322 E, 55.563953 N compared with G45. No survey precision asserted.",
+    "reviewStatus": "extract-reviewed",
+    "rightsStatus": "not-assessed"
   }
 ]

@@ -1,6 +1,6 @@
 # Borodino | First registration of the French survey
 
-**Milestone 2.1 · U022 · diagnostic only.** The WebP places the Shevardino village proxy 126 m west and 474 m south of G06. Both the French and Toll trials put it too far south. Before moving any earthwork or shifting a sheet, recover the historical settlement extent. The two maps share a modern reference and may share the same mismatch.
+**Milestone 2.1 · U022 · diagnostic only.** The WebP places the Shevardino village proxy 126 m west and 474 m south of G06. See the [network refinement](pressat-network.md). Toll is now reserved for troop placements. Its two rows below are archived comparisons from 98ce044, excluded from the current French outputs.
 
 ![Native WebP fitted to a local grid, showing ten comparisons and six caution areas](pressat.svg)
 
@@ -42,7 +42,7 @@ FR01–04 repeat the church and three separated settlement proxies of P01–04 f
 
 1. Use the files and hashes in the [audit](pressat-sources.md). Read original image axes right and down from the top-left edge, integer estimates in pixels with no half-pixel adjustment. Keep margins. A clockwise inspection view of the WebP maps native (x,y) to (1536−y,x). Reverse this for picks. Figure 53 coordinates use the full embedded image including the right key. Visual readings are approximate, especially where lettering obscures the mark.
 2. Match blocks, ravines and roads in figs. 24–41 and 53. Treat the dark Borodino square as a candidate, distinct from the village centroid. The [church catalogue](https://sobory.ru/article/?object=00458) gives 35.818016 E, 55.527303 N, within 3 m of G02. The [parish history](https://borodino.cerkov.ru/) records wartime intervention and restoration. Neither establishes a common surveyed building centre (SRC-GEO-026–027).
-3. Convert references to the local plane. Fit equal-weight least squares using [Toll's functions](toll.py). For z = x − iy, q = E + iN, WebP q ≈ (0.6238694564 − 8.9963655906i)z + 6298.367626 + 6438.837476i. Invert with z = (q−b)/a. The JSON stores rows multiplying **[x,y,1] on downward-positive axes**, including affine. Subtract reference from prediction. Decimal precision supports replication only.
+3. Convert references to the local plane. Fit equal-weight least squares using [shared functions](registration.py). For z = x − iy, q = E + iN, WebP q ≈ (0.6238694564 − 8.9963655906i)z + 6298.367626 + 6438.837476i. Invert with z = (q−b)/a. The JSON stores rows multiplying **[x,y,1] on downward-positive axes**, including affine. Subtract reference from prediction. Decimal precision supports replication only.
 4. Plot local metres at 0.055 SVG units per metre from (455,465), with N up. The outer frame is the transformed raster. Inner frame, key and warnings are approximate visual guides. No pixels are distributed. No derived historical coordinates enter the gazetteer.
 
 ## Repair tests

@@ -168,3 +168,8 @@ The page numbers in this group refer to the English PDFs compiled and translated
 - **SRC-MAP-EN-002** — West Point Digital History Center. [Atlases](https://dhc.westpoint.edu/atlases/). Napoleonic series, three Borodino situations. Index only.
 - **SRC-NOTE-006** — Project research notes. [What the complete Russian edition changes](geography/pressat-russian.md). M40–43 and the M36 comparison, derived from SRC-MAP-FR-001.
 - **SRC-NOTE-007** — Project research notes. *Borodino framework with French plan.md*. Supplied synthesis. [Control decisions](geography/pressat-controls.md#upper-gorki-and-the-new-framework) and [1839 sheet count](geography/survey-1839.md).
+
+### Church sites checked for the French survey trial
+
+- **SRC-GEO-028** Sobory.ru, [Криушино, Церковь Успения Пресвятой Богородицы](https://sobory.ru/article/?object=43138). Lost church site. Approximate date by 1780. Position from catalogue only. Excluded strip test KR. Catalogue extract consulted 21 December 2026. No imagery reused.
+- **SRC-GEO-029** Sobory.ru, [Старое Село (Бородинского с/о), Церковь Казанской иконы Божией Матери](https://sobory.ru/article/?object=07959). 1788–1790. Catalogue 35.856322 E, 55.563953 N compared with G45. No survey precision asserted. Catalogue extract consulted 21 December 2026. No imagery reused.

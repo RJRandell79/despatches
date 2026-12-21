@@ -1,5 +1,7 @@
 # Toll sheet 1 against present-day landmarks
 
+**Scope update, U022.** Keep Toll for troop placements only. Earlier geometry tests below are retained as research history. Use the [French network trial](pressat-network.md) for the terrain review.
+
 **Use this sheet for the relative arrangement of positions.** On a trial alignment, the Shevardino village symbol fell 549 m south of the provisional village point. Even the closest of three villages kept out of the calculation missed by 134 m. This is enough to confuse neighbouring works or put a crossing on the wrong watercourse. U022 remains open.
 
 ![Fomkino and Shevardino fit worse when the map is stretched. The third check is nearly unchanged.](checks.svg)

@@ -10,7 +10,7 @@ import math
 from pathlib import Path
 
 from pyproj import Geod, Proj
-from toll import DATA, affine, fit, read
+from registration import DATA, affine, fit, read
 
 HERE = Path(__file__).resolve().parent
 LOCAL = Proj("+proj=aeqd +lon_0=35.82 +lat_0=55.52 +datum=WGS84 +units=m")
@@ -88,7 +88,7 @@ def analyse(rows, prefix, width, height):
         dx, dy = model(1)-intercept, model(-1j)-intercept
         delta = [model(z)-q for z,q in pairs]
         stats = [metric(delta[:4]), metric(delta[4:7]), metric(delta[4:])]
-        print(prefix or ("Toll" if width == 3840 else "WebP"), label, *stats)
+        print(prefix or "WebP", label, *stats)
         results[label] = {
             "E_N_rows_x_y_constant": [[round(c,10) for c in axis] for axis in
                                       zip(*[(v.real,v.imag) for v in (dx,dy,intercept)])],
@@ -117,12 +117,10 @@ def main():
         assert r["identity"] == "probable" and r["description"] and r["reference"] in PLACES
         assert r["location"] in {"estimated","disputed","unknown"}
         assert (r["role"] == "excluded") == (PLACES[r["reference"]]["classification"] == "moved")
-    toll = list(read("toll-picks.csv").values())[:7]
-    assert [r["reference"] for r in picks] == [r["reference"] for r in toll]+["G16","G14","G11","G09","G12"]
+    assert [r["reference"] for r in picks] == "G02 G03 G07 G05 G08 G06 G04 G16 G14 G11 G09 G12".split()
     results = {}
     results["WebP"], model, pairs = analyse(picks[:10], "", 1373, 1536)
     results["Figure53"], _, _ = analyse(picks[:10], "fig53", 4000, 2658)
-    results["Toll"], _, _ = analyse(toll, "", 3840, 3754)
     # Compare the repaired pair with a transform built only from the two southern points.
     a,b = fit(pairs[2:4])
     (z,q),(v,t) = pairs[:2]
@@ -164,7 +162,7 @@ def main():
         assert count == 1
         with target.open("x", encoding="utf8") as out:
             out.write(private)
-    print("Checked M02 and M03 diagnostics")
+    print("Checked M02 diagnostics")
 
 
 if __name__ == "__main__":

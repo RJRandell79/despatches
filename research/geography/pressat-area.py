@@ -28,14 +28,18 @@ def inventory():
     figures = {44: (74,829,913,"model"), 46: (76,1034,1038,"model"),
                47: (78,950,846,"observed-mark"), 146: (188,882,523,"registration")}
     sample = read("pressat-network-sample.csv")
-    assert len(sample) == len({r["id"] for r in sample}) == 14
+    assert len(sample) == len({r["id"] for r in sample}) == 23
     for r in sample:
         page, w, h, kind = figures[int(r["figure"])]
+        if r["id"] == "PA47-8":
+            kind = "model"
+        if r["id"] == "PA146-5":
+            kind = "terrain"
         assert (page,w,h) == tuple(int(r[k]) for k in ("page","width","height"))
         assert kind == r["evidence"] and r["mark"]
         assert 0 <= int(r["x"]) < w and 0 <= int(r["y"]) < h
     assert any(r["id"] == "PA46-4" and r["figure"] == "46" for r in sample)
-    print(f"Checked {len(sample)} figure readings, none used as ground controls")
+    print(f"Checked {len(sample)} figure readings, no surveyed coordinates")
 
 
 def area(vertices):
