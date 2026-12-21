@@ -104,7 +104,8 @@ const drainagePick = () => survey.drainage.find(p => p.id === $("drainList").val
 for (const p of survey.drainage) {
   $("drainList").add(new Option(p.id+" · "+p.site+" · "+p.figure,p.id));
 }
-const plateNames = {51:"Cirque",59:"Stonets",63:"River mouths",100:"Sheet damage",146:"Registration mesh",52:"Gorki",53:"Doronino",54:"Utitsa",55:"Semyonovsky stream",58:"Kolocha",68:"Field boundaries"};
+const pickSource = d => d.figure === "M02" ? "M02 WebP" : "Fig. "+d.figure;
+const plateNames = {61:"Maloye",81:"Psarevo",83:"Rykachevo",87:"Stonets estates",51:"Cirque",59:"Stonets",63:"River mouths",100:"Sheet damage",146:"Registration mesh",52:"Gorki",53:"Doronino",54:"Utitsa",55:"Semyonovsky stream",58:"Kolocha",68:"Field boundaries"};
 const plates = survey.plates || {};
 for (const [id, plate] of Object.entries(plates)) {
   $("plateList").add(new Option(id + " · " + plateNames[id], id));
@@ -128,7 +129,12 @@ function updateReview() {
   $("drainNote").hidden = !d;
   if (d) {
     const spread = distance(minus(...views.map(v => predict(v.model,d.xy))));
-    $("drainNote").textContent = d.description+". Fig. "+d.figure+" ("+d.x+", "+d.y+"). Violet rings follow the fits. Distances between fits measure model disagreement only.";
+    $("drainNote").textContent = d.description+". "+pickSource(d)+" ("+d.x+", "+d.y+"). Violet rings follow the fits. Distances between fits measure model disagreement only.";
+    if (d.fig145) {
+      const gaps = views.map(v => Math.round(distance(minus(predict(v.model,d.xy),d.fig145))));
+      $("drainNote").textContent += " Blue cross marks the related Fig. 145 estimate.";
+      line.push("Fig. 145 (+) · A "+gaps[0]+" m · B "+gaps[1]+" m");
+    }
     line.push(d.id+" · "+d.site+" · "+spread.toFixed(1)+" m between fits · no ground fix");
   }
   if (t) line.push("Search only · "+t.name+" (+) · "+t.distance+" m from "+t.reference+" ("+t.compare+", ring)");
@@ -136,7 +142,7 @@ function updateReview() {
   if (d) {
     $("points").value = d.id;
     $("tag").textContent = d.id+" / possible";
-    $("coord").textContent = "Fig. "+d.figure+" · "+d.x+", "+d.y+" px";
+    $("coord").textContent = pickSource(d)+" · "+d.x+", "+d.y+" px";
     for (const pane of views) {
       const [east,north] = predict(pane.model,d.xy);
       $("stats"+pane.letter).innerHTML = "<strong>"+pane.letter+"</strong>Projection"+
@@ -151,7 +157,7 @@ $("drainList").onchange = () => {
   const d = drainagePick();
   if (d) {
     $("targetList").value = "";
-    if (plates[d.figure]) $("plateList").value = d.figure;
+    $("plateList").value = plates[d.figure] ? d.figure : "";
   }
   updateReview();
 };
@@ -171,6 +177,7 @@ $("locate").onclick = () => {
     const [a,b] = views.map(pane => predict(pane.model,d.xy));
     centre = a.map((n,i) => (n+b[i])/2);
     extent = Math.max(850, distance(minus(a,b))*2);
+    if (d.fig145) extent = Math.max(extent, distance(minus(centre,d.fig145))*2.6);
   } else if (t) {
     centre = t.ground.map((n,i) => (n+t.proxy[i])/2);
     extent = Math.max(600, t.distance*1.7);
@@ -205,6 +212,17 @@ function markSearch(v,c) {
     c.arc(x,y,12,0,Math.PI*2);
     c.lineWidth = 5; c.strokeStyle = "#fffdf4"; c.stroke();
     c.lineWidth = 2.5; c.strokeStyle = "#652465"; c.stroke();
+    if (d.fig145) {
+      const [u,w] = screen(v,d.fig145);
+      c.beginPath();
+      c.moveTo(x,y); c.lineTo(u,w);
+      c.setLineDash([4,4]); c.strokeStyle = "#134977"; c.stroke();
+      c.setLineDash([]);
+      c.beginPath(); c.moveTo(u-10,w); c.lineTo(u+10,w);
+      c.moveTo(u,w-10); c.lineTo(u,w+10);
+      c.strokeStyle = "#fffdf4"; c.lineWidth = 5; c.stroke();
+      c.strokeStyle = "#134977"; c.lineWidth = 2.5; c.stroke();
+    }
     c.fillStyle = "#652465"; c.fillRect(x-1.5,y-1.5,3,3);
     c.restore();
   }
@@ -606,9 +624,9 @@ $("details").onclick = () => {
   const d = drainagePick();
   if (d) {
     $("evidence").innerHTML = "<h2>"+d.site+"</h2><p>"+d.description+
-      ".</p><p>"+d.id+" · Fig. "+d.figure+" ("+d.x+", "+d.y+") · WebP ("+d.xy.join(", ")+
+      ".</p><p>"+d.id+" · "+pickSource(d)+" ("+d.x+", "+d.y+") · WebP ("+d.xy.join(", ")+
       ")</p><p>Violet rings show where each fit places this drawing detail. Local east and north are predicted metres from the atlas origin. No independent ground fix or residual is available.</p>"+
-      '<a target="_blank" rel="noopener" href="'+research+'drainage.md">Source audit</a>';
+      '<a target="_blank" rel="noopener" href="'+research+(d.fig145 || Number(d.id.slice(1)) >= 17 ? 'stonets' : 'drainage')+'.md">Source audit</a>';
     $("detailDialog").showModal();
     return;
   }
@@ -723,8 +741,19 @@ function showPlace(r) {
   if (r.id === "PS20") add("p","Index only. Condition and location unverified.");
   if (r.id === "PS22") add("p","Descriptive inventory only. Distorted manuscript sector.");
   if (r.id === "PS03") add("p","Also recorded as Ащепкова and Ащенково.");
+  const picks = {PS01:["D28"], PS13:["D18","D17"], PS15:["D25"], PS17:["D21"],
+    PS21:["D22","D23"], PS22:["D26"], PS24:["D24"], PS28:["D20","D19"], PS29:["D27"]};
+  for (const id of picks[r.id] || []) {
+    const pick = survey.drainage.find(d => d.id === id);
+    add("button", "Inspect "+id+" · "+pick.site).onclick = () => {
+      $("gazetteer").close();
+      $("drainList").value = id;
+      $("drainList").onchange();
+      $("locate").click();
+    };
+  }
   if (!r.proxy) {
-    add("p","No mapped reference available.");
+    add("p","No modern reference available.");
     return;
   }
   add("p", r.reference+" · "+r.proxyName+" · "+r.proxyNote);

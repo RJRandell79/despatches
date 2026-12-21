@@ -36,7 +36,7 @@ Verification on 21 December 2026 passed at 1380 × 860 and 393 × 852 in Chromiu
 
 Open **Layers**, choose a search centre and press **Show on both maps**. The blue cross is the proposed location. The blue ring is a comparison proxy. Their separation never enters the residual statistics. The bottom panel continues to describe a historical observation. See the [coordinate audit and match diagnostics](../research/geography/regional-review.md).
 
-The optional private build with PyMuPDF adds six JPEG detail plates from the supplied Russian edition. Choose **Detail plate** in Layers. With both options set the search centre takes navigation priority. Set the search centre to Off to frame the whole plate. The blue border marks a reproduction crop, independent of the repair warning windows. Keep the HTML private.
+The optional private build with PyMuPDF adds fifteen JPEG detail plates from the supplied Russian edition. Choose **Detail plate** in Layers. With both options set the search centre takes navigation priority. Set the search centre to Off to frame the whole plate. The blue border marks a reproduction crop, independent of the repair warning windows. Keep the HTML private.
 
 ```sh
 python3 -B atlas/build.py --private ../IMG_5901.webp --plates ../istor*.pdf --output ../Borodino-Regional-Atlas.html
@@ -44,10 +44,14 @@ python3 -B atlas/build.py --private ../IMG_5901.webp --plates ../istor*.pdf --ou
 
 ## Drainage review
 
-Select D01–D16 in the point menu or choose **Layers → Drainage pick → Show on both maps**. The violet ring follows the same native observation through each fit. The panel shows predicted local metres. The separation between fits is independent of arrow magnification. Choose a control to return to residuals. The optional private plate build now contains eleven figures. Keep a pick active and switch to figure 100 to inspect damage at that location. [Evidence, measurements and replay](../research/geography/drainage.md).
+Select D01–D31 in the point menu or choose **Layers → Manuscript pick → Show on both maps**. The violet ring follows the same native observation through each fit. The panel shows predicted local metres. The separation between fits is independent of arrow magnification. Choose a control to return to residuals. The optional private plate build now contains fifteen figures. Keep a pick active and switch to figure 100 to inspect damage at that location. [Evidence, measurements and replay](../research/geography/drainage.md).
 
 ## Settlement lookup
 
 Use **Places** (magnifier) to search the 33 combined records by English or Russian name, French inscription, alternate spelling or ID. Try Aleksink for the name swap and Chateau for the two generic labels. Only 15 rows currently link to gazetteer coordinates. The blue ring locates an existing reference in both views. It can represent a moved village, manor or disputed locator. Inspect the reference type before using it. Where there is no matching historical observation, the bottom panel continues to report the previously selected observation.
 
 [Source and export notes](../research/geography/drainage.md#settlement-register-update)
+
+## Stonets comparison
+
+Compare D12, D13 and D31 from the point menu. The fixed blue cross is a reading of the published reconstruction in fig. 145. The dashed line shows the unexaggerated separation from each violet prediction. Use Places → Kniaskovo → Inspect D17 for the proposed tributary, D18 for the estate. Show reference uses a separate gazetteer proxy. The [audit](../research/geography/stonets.md) covers all nine settlement links and replay.

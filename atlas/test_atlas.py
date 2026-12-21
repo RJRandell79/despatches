@@ -27,6 +27,11 @@ with sync_playwright() as p:
             assert page.locator("#results button").count() == count
             if term == "Полибино":
                 assert not page.locator("#placeRecord button").count()
+        page.fill("#query","Kniaskovo")
+        page.locator("#placeRecord button").filter(has_text="D17").click()
+        assert page.input_value("#points") == "D17"
+        assert "M02 WebP" in page.inner_text("#coord")
+        page.click("#findPlace")
         page.fill("#query","Rotovo")
         assert "1815 copy only" in page.inner_text("#placeRecord")
         page.fill("#query","Шевардино")
@@ -47,8 +52,11 @@ with sync_playwright() as p:
         page.select_option("#factor", "5")
         page.check("#damage")
         page.check("#modern")
-        assert page.locator("#drainList option").count() == 17
+        assert page.locator("#drainList option").count() == 32
+        page.select_option("#drainList", "D31")
+        assert "Fig. 145" in page.inner_text("#review")
         page.select_option("#drainList", "D01")
+        assert "Fig. 145" not in page.inner_text("#review")
         assert "no ground fix" in page.inner_text("#review")
         assert page.evaluate("survey.drainage.every(d => !points[d.id] && !checks.includes(d.id))")
         assert page.locator("#targetList option").count() == 10

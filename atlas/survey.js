@@ -826,6 +826,10 @@ const survey = {
       "xy": [
         620.808,
         759.481
+      ],
+      "fig145": [
+        -258.28,
+        541.35
       ]
     },
     {
@@ -839,6 +843,10 @@ const survey = {
       "xy": [
         620.556,
         742.488
+      ],
+      "fig145": [
+        43.52,
+        541.35
       ]
     },
     {
@@ -891,6 +899,10 @@ const survey = {
       "xy": [
         562.743,
         612.118
+      ],
+      "fig145": [
+        1165.14,
+        1050.36
       ]
     },
     {
@@ -904,6 +916,10 @@ const survey = {
       "xy": [
         562.503,
         481.246
+      ],
+      "fig145": [
+        2178.66,
+        1059.37
       ]
     },
     {
@@ -943,6 +959,213 @@ const survey = {
       "xy": [
         792.655,
         699.804
+      ]
+    },
+    {
+      "id": "D17",
+      "figure": "M02",
+      "x": "607",
+      "y": "496",
+      "site": "Knyazkovo fork",
+      "confidence": "possible",
+      "description": "Valley junction below the manor. Check against the adjacent northern fork before identifying the dry dam",
+      "xy": [
+        607,
+        496
+      ],
+      "fig145": [
+        2331.81,
+        766.58
+      ]
+    },
+    {
+      "id": "D18",
+      "figure": "M02",
+      "x": "644",
+      "y": "507",
+      "site": "Knyazkovo manor",
+      "confidence": "possible",
+      "description": "Outline beside the garden under Kniaskovo. Dug pond and tributary dam are separate targets",
+      "xy": [
+        644,
+        507
+      ],
+      "fig145": [
+        2300.28,
+        383.69
+      ]
+    },
+    {
+      "id": "D19",
+      "figure": "87",
+      "x": "524",
+      "y": "418",
+      "site": "Tatarinovo dam",
+      "confidence": "possible",
+      "description": "Crossing of the short transverse stroke and stream beside the estate",
+      "xy": [
+        666.605,
+        302.026
+      ]
+    },
+    {
+      "id": "D20",
+      "figure": "87",
+      "x": "424",
+      "y": "432",
+      "site": "Tatarinovo park",
+      "confidence": "possible",
+      "description": "Square at the northwest end of the park. Compare the adjoining enclosure separately",
+      "xy": [
+        669.351,
+        321.847
+      ]
+    },
+    {
+      "id": "D21",
+      "figure": "87",
+      "x": "181",
+      "y": "94",
+      "site": "Mikhailovskoye",
+      "confidence": "possible",
+      "description": "Paired outline by the highway downstream of the park. PCR label Tatarinovo is misleading",
+      "xy": [
+        602.302,
+        369.906
+      ]
+    },
+    {
+      "id": "D22",
+      "figure": "81",
+      "x": "145",
+      "y": "157",
+      "site": "Psarevo pond A",
+      "confidence": "possible",
+      "description": "Northwest pond on the plate. Check both dams and the U-shaped building",
+      "xy": [
+        755.574,
+        319.148
+      ]
+    },
+    {
+      "id": "D23",
+      "figure": "81",
+      "x": "244",
+      "y": "237",
+      "site": "Psarevo pond B",
+      "confidence": "possible",
+      "description": "Second pond beside the road at Kakarena",
+      "xy": [
+        773.565,
+        333.745
+      ]
+    },
+    {
+      "id": "D24",
+      "figure": "83",
+      "x": "372",
+      "y": "333",
+      "site": "Rykachevo pond",
+      "confidence": "possible",
+      "description": "Small round pond by the crossed plots. Caption uses Rogachevo",
+      "xy": [
+        1034.067,
+        1334.069
+      ]
+    },
+    {
+      "id": "D25",
+      "figure": "61",
+      "x": "724",
+      "y": "85",
+      "site": "Maloye",
+      "confidence": "possible",
+      "description": "Small quadrangle on the bluff beside the enclosure. Mill and shoals excluded",
+      "xy": [
+        329.555,
+        458.096
+      ]
+    },
+    {
+      "id": "D26",
+      "figure": "M02",
+      "x": "102",
+      "y": "410",
+      "site": "Putyatino",
+      "confidence": "possible",
+      "description": "Compound cluster above legend within false loop. Excluded peripheral sketch",
+      "xy": [
+        102,
+        410
+      ]
+    },
+    {
+      "id": "D27",
+      "figure": "M02",
+      "x": "502",
+      "y": "55",
+      "site": "Kriushino",
+      "confidence": "possible",
+      "description": "KR church mark on the added strip. Lost site and excluded sketch",
+      "xy": [
+        502,
+        55
+      ]
+    },
+    {
+      "id": "D28",
+      "figure": "55",
+      "x": "403",
+      "y": "971",
+      "site": "Aleksinki",
+      "confidence": "possible",
+      "description": "Wooded patch above Chateau by right bluff. Search vicinity only. Manor outline unresolved",
+      "xy": [
+        750.835,
+        900.979
+      ]
+    },
+    {
+      "id": "D29",
+      "figure": "59",
+      "x": "91",
+      "y": "398",
+      "site": "Borodino road corridor",
+      "confidence": "possible",
+      "description": "Western road near the divided channel. Crossing search only. Individual bridge unresolved",
+      "xy": [
+        620.301,
+        761.51
+      ]
+    },
+    {
+      "id": "D30",
+      "figure": "59",
+      "x": "1168",
+      "y": "144",
+      "site": "Gorki road corridor",
+      "confidence": "possible",
+      "description": "Road approach by the upstream loop and milestone. Bridge and retreat route unverified",
+      "xy": [
+        555.908,
+        488.347
+      ]
+    },
+    {
+      "id": "D31",
+      "figure": "59",
+      "x": "1143",
+      "y": "136",
+      "site": "Stonets apex",
+      "confidence": "possible",
+      "description": "Northern shoulder of the eastern loop. Alternative to D13 on its descending limb",
+      "xy": [
+        553.878,
+        494.688
+      ],
+      "fig145": [
+        2178.66,
+        1059.37
       ]
     }
   ],

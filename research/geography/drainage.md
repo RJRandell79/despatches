@@ -2,7 +2,7 @@
 
 21 December 2026 · U022 · [Regional review](regional-review.md) · [Atlas](../../atlas/README.md)
 
-**Decision.** Retain all eight frozen models. Start modern checking at the confined Stonets bends D12 and D13. They avoid both the damaged central cross and the shifting Kolocha bed. Their exact thalwegs remain unknown. The [16 readings](../data/drainage-picks.csv) are repeated observations, alternatives and diagnostic marks on the drawing. None supplies an independent modern location. Keep G49–51 and individual summit coordinates unset. No terrain lines, troop placements or dated engineering states have been added.
+**Decision.** Retain all eight frozen models. Start modern checking at the confined Stonets bends D12 and D13. They avoid both the damaged central cross and the shifting Kolocha bed. Their exact thalwegs remain unknown. The initial [16 readings](../data/drainage-picks.csv) are repeated observations, alternatives and diagnostic marks on the drawing. None supplies an independent modern location. Keep G49–51 and individual summit coordinates unset. No terrain lines, troop placements or dated engineering states have been added.
 
 ## Reading the plates
 
