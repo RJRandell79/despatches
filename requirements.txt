@@ -1,0 +1,17 @@
+# Python 3.10 or later.
+#
+# Required by atlas/build.py and the geography studies in research/geography.
+# research/check.py uses the standard library only.
+pyproj==3.7.1
+
+# Optional. Uncomment as needed.
+#
+# Atlas smoke test (atlas/test_atlas.py). After installing, run: playwright install chromium
+# playwright
+#
+# Independent patch extraction (research/geography/pressat-patches.py), at the versions
+# listed in research/geography/pressat-network.md. Needs the supplied PDF and WebP.
+# numpy==2.3.5
+# scipy==1.17.0
+# Pillow==13.0.0
+# PyMuPDF==1.26.6
