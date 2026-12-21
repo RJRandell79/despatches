@@ -1,0 +1,189 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "REF-FO",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.76345,
+          55.50641
+        ]
+      },
+      "properties": {
+        "name": "Fomkino vicinity",
+        "status": "modern-reference-only",
+        "accuracyMetres": null,
+        "relatedRecord": "K01",
+        "evidence": [
+          {
+            "sourceId": "SRC-BAT-001",
+            "locator": "Compans, 5 September"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "REF-SH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.79664,
+          55.49921
+        ]
+      },
+      "properties": {
+        "name": "Shevardino Redoubt",
+        "status": "modern-reference-only",
+        "accuracyMetres": null,
+        "relatedRecord": "R01",
+        "evidence": [
+          {
+            "sourceId": "SRC-BAT-001",
+            "locator": "Montbrun and the pentagon"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "REF-BO",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.81975,
+          55.5275
+        ]
+      },
+      "properties": {
+        "name": "Borodino village",
+        "status": "modern-reference-only",
+        "accuracyMetres": null,
+        "relatedRecord": "K04",
+        "evidence": [
+          {
+            "sourceId": "SRC-BAT-001",
+            "locator": "Russian arrival, 3 September"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "REF-RA",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.82687,
+          55.51919
+        ]
+      },
+      "properties": {
+        "name": "Raevsky Battery",
+        "status": "modern-reference-only",
+        "accuracyMetres": null,
+        "relatedRecord": "R06",
+        "evidence": [
+          {
+            "sourceId": "SRC-BAT-001",
+            "locator": "Eighteen guns"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "REF-FN",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.82792,
+          55.50526
+        ]
+      },
+      "properties": {
+        "name": "Northern flèche",
+        "status": "modern-reference-only",
+        "accuracyMetres": null,
+        "relatedRecord": "R05",
+        "evidence": [
+          {
+            "sourceId": "SRC-BAT-001",
+            "locator": "Bagration flèches, north"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "REF-FC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.82992,
+          55.504386
+        ]
+      },
+      "properties": {
+        "name": "Central flèche",
+        "status": "modern-reference-only",
+        "accuracyMetres": null,
+        "relatedRecord": "R04",
+        "evidence": [
+          {
+            "sourceId": "SRC-BAT-001",
+            "locator": "Bagration flèches, centre"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "REF-FS",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.82743,
+          55.50242
+        ]
+      },
+      "properties": {
+        "name": "Southern flèche",
+        "status": "modern-reference-only",
+        "accuracyMetres": null,
+        "relatedRecord": "R03",
+        "evidence": [
+          {
+            "sourceId": "SRC-BAT-001",
+            "locator": "Bagration flèches, south"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "REF-UT",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.84366,
+          55.48694
+        ]
+      },
+      "properties": {
+        "name": "Utitsa",
+        "status": "modern-reference-only",
+        "accuracyMetres": null,
+        "relatedRecord": null,
+        "evidence": [
+          {
+            "sourceId": "SRC-BAT-001",
+            "locator": "Poniatowski, around 8 am"
+          }
+        ]
+      }
+    }
+  ]
+}

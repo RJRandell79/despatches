@@ -1,0 +1,16 @@
+id,role,reference,x,y,description
+P01,fit,G02,1615,754,Borodino church cross in white square
+P02,fit,G03,2131,823,Gorki blocks along road
+P03,fit,G07,784,1430,Doronino between blocks beside stream
+P04,fit,G05,1476,1979,Utitsa block on Old Smolensk Road
+P05,check,G08,632,1107,Fomkino centre of blocks by sheet seam
+P06,check,G06,1049,1342,Shevardino cluster by stream
+P07,check,G04,1703,1404,Semyonovskoye blocks round road
+P08,moved,G09,786,884,Old Valuyevo astride New Smolensk Road
+P09,target,G24,931,1403,Small square near road between Doronino and Shevardino
+P10,target,G22,1713,1097,Raevsky forward line on hill
+P11,symbol,,1511,1435,Northernmost angular work near Semyonovskoye
+P12,symbol,,1442,1477,Middle angular work
+P13,symbol,,1440,1545,Southernmost angular work
+P14,symbol,,1558,828,Western river intersection on main road near Borodino
+P15,symbol,,1730,811,Eastern river intersection on main road near Borodino

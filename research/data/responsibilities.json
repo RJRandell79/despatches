@@ -1,0 +1,3054 @@
+[
+  {
+    "id": "DUT-0001",
+    "appointmentId": "APT-0001",
+    "scope": "Overall army command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Emperor Napoleon I"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0002",
+    "appointmentId": "APT-0002",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Old Guard / Lefebvre"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0003",
+    "appointmentId": "APT-0003",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Young Guard / Mortier"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0004",
+    "appointmentId": "APT-0004",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Guard Cavalry / Bessières"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0005",
+    "appointmentId": "APT-0005",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Young Guard / 2nd Guard Division / Roguet"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0006",
+    "appointmentId": "APT-0006",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Old Guard / 3rd Guard Division / Curial"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0007",
+    "appointmentId": "APT-0007",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Guard Cavalry / Guard Cavalry Division / Walther"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0008",
+    "appointmentId": "APT-0008",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Vistula Legion / Claparède"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0009",
+    "appointmentId": "APT-0009",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / Davout"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0010",
+    "appointmentId": "APT-0010",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / Ney"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0011",
+    "appointmentId": "APT-0011",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Beauharnais"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0012",
+    "appointmentId": "APT-0012",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / Poniatowski"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0013",
+    "appointmentId": "APT-0013",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / VIII Corps / Junot"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0014",
+    "appointmentId": "APT-0014",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / Murat"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0015",
+    "appointmentId": "APT-0015",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / I Reserve Cavalry Corps / Nansouty"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0016",
+    "appointmentId": "APT-0016",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / II Reserve Cavalry Corps / Montbrun"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0017",
+    "appointmentId": "APT-0017",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / III Reserve Cavalry Corps / Grouchy"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0018",
+    "appointmentId": "APT-0018",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / Latour-Maubourg"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0019",
+    "appointmentId": "APT-0019",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 1st Division / Morand"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0020",
+    "appointmentId": "APT-0020",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 2nd Division / Friant"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0021",
+    "appointmentId": "APT-0021",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 3rd Division / Gérard"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0022",
+    "appointmentId": "APT-0022",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 4th Division / Dessaix"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0023",
+    "appointmentId": "APT-0023",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division / Compans"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0024",
+    "appointmentId": "APT-0024",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 10th Division / Ledru"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0025",
+    "appointmentId": "APT-0025",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 11th Division / Razout"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0026",
+    "appointmentId": "APT-0026",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 25th Division / Marchand"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0027",
+    "appointmentId": "APT-0027",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Division / Delzons"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0028",
+    "appointmentId": "APT-0028",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 14th Division / Broussier"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0029",
+    "appointmentId": "APT-0029",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Italian Royal Guard / Lechi"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0030",
+    "appointmentId": "APT-0030",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / Preysing-Moos"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0031",
+    "appointmentId": "APT-0031",
+    "scope": "Division command",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 16th Division heading and note 17"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0032",
+    "appointmentId": "APT-0032",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / Kniaziewicz"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0033",
+    "appointmentId": "APT-0033",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / VIII Corps / 23rd Division / Tharreau"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0034",
+    "appointmentId": "APT-0034",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / VIII Corps / 24th Division / Ochs"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0035",
+    "appointmentId": "APT-0035",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / I Reserve Cavalry Corps / 1st Light Cavalry Division / Bruyère"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0036",
+    "appointmentId": "APT-0036",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / I Reserve Cavalry Corps / 1st Cuirassier Division / Saint-Germain"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0037",
+    "appointmentId": "APT-0037",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / I Reserve Cavalry Corps / 5th Cuirassier Division / Valence"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0038",
+    "appointmentId": "APT-0038",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / II Reserve Cavalry Corps / 2nd Light Cavalry Division / Pajol"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0039",
+    "appointmentId": "APT-0039",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / II Reserve Cavalry Corps / 2nd Cuirassier Division / Watier"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0040",
+    "appointmentId": "APT-0040",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / II Reserve Cavalry Corps / 4th Cuirassier Division / Defrance"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0041",
+    "appointmentId": "APT-0041",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / III Reserve Cavalry Corps / 3rd Light Cavalry Division / Chastel"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0042",
+    "appointmentId": "APT-0042",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / III Reserve Cavalry Corps / 6th Heavy Cavalry Division / Houssaye"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0043",
+    "appointmentId": "APT-0043",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 4th Light Cavalry Division / Rożniecki"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0044",
+    "appointmentId": "APT-0044",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 7th Cuirassier Division / Lorge"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0045",
+    "appointmentId": "APT-0045",
+    "scope": "Brigade command",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 1st Brigade / note 17"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0046",
+    "appointmentId": "APT-0048",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 3rd Division / 3rd Brigade / 21st Line / Teullé"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0047",
+    "appointmentId": "APT-0049",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 10th Division / 1st Portuguese Line / Freire-Pégo"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0048",
+    "appointmentId": "APT-0050",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 11th Division / 2nd Portuguese Line / Xavier"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0049",
+    "appointmentId": "APT-0051",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Division / 1st Provisional Croat Regiment / Šljivarić"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0050",
+    "appointmentId": "APT-0052",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 2nd Division / Joseph Napoleon Regiment, battalions 2 and 3 / Tchudy"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0051",
+    "appointmentId": "APT-0053",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 14th Division / Joseph Napoleon Regiment, battalions 1 and 4 / Dorey"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0052",
+    "appointmentId": "APT-0054",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Guard Cavalry / Guard Cavalry Division / 1st Guard Lancers / Dotancourt"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0053",
+    "appointmentId": "APT-0055",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Guard Cavalry / Guard Cavalry Division / 2nd Guard Lancers / Ferrier"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0054",
+    "appointmentId": "APT-0056",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 7th Cuirassier Division / Garde du Corps / Leyser"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0055",
+    "appointmentId": "APT-0057",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 7th Cuirassier Division / 14th Polish Cuirassiers / Malachowski"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0056",
+    "appointmentId": "APT-0058",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 7th Cuirassier Division / 1st Westphalian Cuirassiers / Gitzeen"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0057",
+    "appointmentId": "APT-0059",
+    "scope": "Regimental leadership, division of duties unclear",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 25th Division / Temporary Württemberg Infantry Regiment / Hügel"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0058",
+    "appointmentId": "APT-0060",
+    "scope": "General staff coordination and personnel reporting",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Berthier"
+      },
+      {
+        "sourceId": "SRC-BIO-001",
+        "locator": "Feb 1812 to Mar 1813"
+      },
+      {
+        "sourceId": "SRC-STR-FR-001",
+        "locator": "p. 41, returns to Berthier"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0059",
+    "appointmentId": "APT-0061",
+    "scope": "Military intelligence",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Sokolnicki"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0060",
+    "appointmentId": "APT-0062",
+    "scope": "Army artillery administration",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Lariboisière"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0061",
+    "appointmentId": "APT-0063",
+    "scope": "Engineer service",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Chasseloup-Laubat"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0062",
+    "appointmentId": "APT-0064",
+    "scope": "Topographic service",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Sanson"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0063",
+    "appointmentId": "APT-0065",
+    "scope": "Surgical service",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Larrey"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0064",
+    "appointmentId": "APT-0066",
+    "scope": "General staff assistance",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Lejeune"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0065",
+    "appointmentId": "APT-0067",
+    "scope": "General staff assistance",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Flahaut"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0066",
+    "appointmentId": "APT-0068",
+    "scope": "Staff duties",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / Romeuf"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0067",
+    "appointmentId": "APT-0069",
+    "scope": "Staff duties",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / Gouré"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0068",
+    "appointmentId": "APT-0070",
+    "scope": "Corps staff coordination",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Guilleminot"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0069",
+    "appointmentId": "APT-0071",
+    "scope": "Corps staff coordination",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / Fiszer"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0070",
+    "appointmentId": "APT-0072",
+    "scope": "Corps staff coordination",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / VIII Corps / Revest"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0071",
+    "appointmentId": "APT-0073",
+    "scope": "Cavalry staff coordination",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / Belliard"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0072",
+    "appointmentId": "APT-0074",
+    "scope": "IV Corps cavalry",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Ornano"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0073",
+    "appointmentId": "APT-0075",
+    "scope": "V Corps cavalry",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / Kaminski"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0074",
+    "appointmentId": "APT-0076",
+    "scope": "VIII Corps cavalry",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / VIII Corps / Hammerstein"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0075",
+    "appointmentId": "APT-0079",
+    "scope": "Regimental leadership, division of duties unclear",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 25th Division / Temporary Württemberg Infantry Regiment / Schtockmeyer"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0076",
+    "appointmentId": "APT-0080",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division / 25th Line / Dunesme"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0077",
+    "appointmentId": "APT-0081",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division / 57th Line / Charrière"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0078",
+    "appointmentId": "APT-0082",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division / 61st Line / Bouge"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0079",
+    "appointmentId": "APT-0083",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division / 111th Line / Juillet"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0080",
+    "appointmentId": "APT-0084",
+    "scope": "Overall army command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Main headquarters, commander-in-chief"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0081",
+    "appointmentId": "APT-0085",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Tolly"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0082",
+    "appointmentId": "APT-0086",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Bagration"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0083",
+    "appointmentId": "APT-0087",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / Baggovut"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0084",
+    "appointmentId": "APT-0088",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Infantry Corps / I"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0085",
+    "appointmentId": "APT-0089",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / IV Infantry Corps / Ostermann-Tolstoy"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0086",
+    "appointmentId": "APT-0090",
+    "scope": "Corps command",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / V Infantry Corps / note 48"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0087",
+    "appointmentId": "APT-0091",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / Dokhturov"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0088",
+    "appointmentId": "APT-0092",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VII Infantry Corps / Raevsky"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0089",
+    "appointmentId": "APT-0093",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VIII Infantry Corps / I"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0090",
+    "appointmentId": "APT-0094",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / Württemberg"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0091",
+    "appointmentId": "APT-0095",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 17th Division / III"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0092",
+    "appointmentId": "APT-0096",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Infantry Corps / 1st Grenadier Division / Stroganov"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0093",
+    "appointmentId": "APT-0097",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Infantry Corps / 3rd Division / Konovnitsyn"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0094",
+    "appointmentId": "APT-0098",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / IV Infantry Corps / 11th Division / I"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0095",
+    "appointmentId": "APT-0099",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / IV Infantry Corps / 23rd Division / III"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0096",
+    "appointmentId": "APT-0100",
+    "scope": "Guard infantry command",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / V Infantry Corps / Guard Infantry Division / Guard division heading and note 49"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0097",
+    "appointmentId": "APT-0101",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / Kaptsevich"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0098",
+    "appointmentId": "APT-0102",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 24th Division / I"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0099",
+    "appointmentId": "APT-0103",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VII Infantry Corps / 12th Division / I"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0100",
+    "appointmentId": "APT-0104",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VII Infantry Corps / 26th Division / Paskevich"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0101",
+    "appointmentId": "APT-0105",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VIII Infantry Corps / 2nd Grenadier Division / Mecklenburg-Schwerin"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0102",
+    "appointmentId": "APT-0106",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VIII Infantry Corps / 27th Division / Neverovsky"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0103",
+    "appointmentId": "APT-0107",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VIII Infantry Corps / 2nd Combined Grenadier Division / Vorontsov"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0104",
+    "appointmentId": "APT-0108",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / I Reserve Cavalry Corps / Uvarov"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0105",
+    "appointmentId": "APT-0109",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Reserve Cavalry Corps / Korf"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0106",
+    "appointmentId": "APT-0110",
+    "scope": "Additional corps oversight, scope disputed",
+    "basis": "reported",
+    "confidence": "disputed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / notes 88, 94–95"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0107",
+    "appointmentId": "APT-0111",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / IV Reserve Cavalry Corps / I"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0108",
+    "appointmentId": "APT-0112",
+    "scope": "Division command",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / V Infantry Corps / 1st Cuirassier Division / note 62 and heading"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0109",
+    "appointmentId": "APT-0113",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / 2nd Cuirassier Division / II"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0110",
+    "appointmentId": "APT-0114",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Irregular forces / Platov"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0111",
+    "appointmentId": "APT-0115",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Irregular troops / II"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0112",
+    "appointmentId": "APT-0116",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / Morkov"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0113",
+    "appointmentId": "APT-0117",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Lebedev"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0114",
+    "appointmentId": "APT-0118",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Infantry Corps / 3rd Division / 1st Brigade / IV"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0115",
+    "appointmentId": "APT-0119",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / 2nd Brigade / Creitz"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0116",
+    "appointmentId": "APT-0120",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / 3rd Brigade / Dorokhov"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0117",
+    "appointmentId": "APT-0121",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / 1st Brigade / Dyatkov"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0118",
+    "appointmentId": "APT-0122",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 1st Brigade / Rossi"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0119",
+    "appointmentId": "APT-0123",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 2nd Brigade / Pyshnitsky"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0120",
+    "appointmentId": "APT-0124",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 3rd Brigade / Pillar"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0121",
+    "appointmentId": "APT-0125",
+    "scope": "Acting regimental leadership",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 1st Brigade / Tobolsk Infantry / Tobolsk entry and notes 3–4"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0122",
+    "appointmentId": "APT-0128",
+    "scope": "Regimental command",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 2nd Brigade / Minsk Infantry / note 6"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0123",
+    "appointmentId": "APT-0130",
+    "scope": "Regimental command",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 3rd Brigade / 4th Jäger / note 7"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0124",
+    "appointmentId": "APT-0131",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / I"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0125",
+    "appointmentId": "APT-0132",
+    "scope": "Combined headquarters staff",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Acting chief of staff"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0126",
+    "appointmentId": "APT-0133",
+    "scope": "Army engineering service",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Chief of engineers"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0127",
+    "appointmentId": "APT-0134",
+    "scope": "Combined army artillery",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Chief of artillery"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0128",
+    "appointmentId": "APT-0135",
+    "scope": "Combined quartermaster staff",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Quartermaster-general"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0129",
+    "appointmentId": "APT-0136",
+    "scope": "Assistant to combined quartermaster staff",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Assistant quartermaster-general"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0130",
+    "appointmentId": "APT-0137",
+    "scope": "Headquarters duty",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Duty officer"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0131",
+    "appointmentId": "APT-0138",
+    "scope": "Military police",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Acting military police chief"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0132",
+    "appointmentId": "APT-0139",
+    "scope": "Army transport",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / General-Wagonmeister"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0133",
+    "appointmentId": "APT-0140",
+    "scope": "Headquarters service",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Headquarters suite"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0134",
+    "appointmentId": "APT-0141",
+    "scope": "First Army staff",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Headquarters / Chief of staff"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0135",
+    "appointmentId": "APT-0142",
+    "scope": "First Army engineering",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Headquarters / Chief of engineers"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0136",
+    "appointmentId": "APT-0143",
+    "scope": "First Army artillery",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Headquarters / Chief of artillery"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0137",
+    "appointmentId": "APT-0144",
+    "scope": "First Army duty office",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Headquarters / Duty general"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0138",
+    "appointmentId": "APT-0145",
+    "scope": "First Army quartermaster staff",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Headquarters / Acting quartermaster-general"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0139",
+    "appointmentId": "APT-0146",
+    "scope": "Second Army staff",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Headquarters / Chief of staff"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0140",
+    "appointmentId": "APT-0147",
+    "scope": "Second Army engineering",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Headquarters / Chief of engineers"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0141",
+    "appointmentId": "APT-0148",
+    "scope": "Second Army artillery",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Headquarters / Chief of artillery"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0142",
+    "appointmentId": "APT-0149",
+    "scope": "Advance guard command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Headquarters / Advance guard commander"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0143",
+    "appointmentId": "APT-0150",
+    "scope": "Second Army quartermaster staff",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Headquarters / Acting quartermaster-general"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0144",
+    "appointmentId": "APT-0151",
+    "scope": "Headquarters administration",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Headquarters / Headquarters commandant"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0145",
+    "appointmentId": "APT-0152",
+    "scope": "Second Army cavalry",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Cavalry of the 2nd Western Army"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0146",
+    "appointmentId": "APT-0155",
+    "scope": "Coordination of II and IV Corps",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / note 2"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0147",
+    "appointmentId": "APT-0156",
+    "scope": "First Army cavalry",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / note 85"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0148",
+    "appointmentId": "APT-0159",
+    "scope": "Claimed corps authority in memoirs",
+    "basis": "reported",
+    "confidence": "disputed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / note 95"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0149",
+    "appointmentId": "APT-0160",
+    "scope": "First and third brigades together",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / notes 93 and 97"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0150",
+    "appointmentId": "APT-0163",
+    "scope": "Combined army artillery",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / note 1"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0151",
+    "appointmentId": "APT-0164",
+    "scope": "Interim Second Army command",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / note 106"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0152",
+    "appointmentId": "APT-0166",
+    "scope": "Second Army command",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / notes 68 and 106"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0153",
+    "appointmentId": "APT-0167",
+    "scope": "VI Corps command",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / note 68 continuation"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0154",
+    "appointmentId": "APT-0169",
+    "scope": "Regimental command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 1st Jäger / I"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0155",
+    "appointmentId": "APT-0171",
+    "scope": "Regimental command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 4th Dismounted Cossacks / Kozlov-Ugrenin"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0156",
+    "appointmentId": "APT-0173",
+    "scope": "Regimental command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 6th Dismounted Cossacks / Chelishev"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0157",
+    "appointmentId": "APT-0175",
+    "scope": "Regimental command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 7th Dismounted Cossacks / Savelov"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0158",
+    "appointmentId": "APT-0177",
+    "scope": "Regimental command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 2nd Jäger / Gryazev"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0159",
+    "appointmentId": "APT-0179",
+    "scope": "Regimental command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 3rd Jäger / Beketov"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0160",
+    "appointmentId": "APT-0181",
+    "scope": "Regimental command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 1st Dismounted Cossacks / II"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0161",
+    "appointmentId": "APT-0183",
+    "scope": "Regimental command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 3rd Dismounted Cossacks / Vashkov"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0162",
+    "appointmentId": "APT-0184",
+    "scope": "District contingent leadership",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Belsk district / Rachinsky"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0163",
+    "appointmentId": "APT-0185",
+    "scope": "District contingent leadership",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Vyazma district / Vyazemsky"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0164",
+    "appointmentId": "APT-0186",
+    "scope": "District contingent leadership",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Gzhatsk district / Mikulin"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0165",
+    "appointmentId": "APT-0187",
+    "scope": "District contingent leadership",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Dorogobouzh district / Sivai"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0166",
+    "appointmentId": "APT-0188",
+    "scope": "District contingent leadership",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Dukhovo district / Lebedev"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0167",
+    "appointmentId": "APT-0189",
+    "scope": "District contingent leadership",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Yelna district / Glinka"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0168",
+    "appointmentId": "APT-0190",
+    "scope": "District contingent leadership",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Krasnyi district / Gramotin"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0169",
+    "appointmentId": "APT-0191",
+    "scope": "District contingent leadership",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Roslavl district / Azanchevsky"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0170",
+    "appointmentId": "APT-0192",
+    "scope": "District contingent leadership",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Smolensk district / Vonlyarlyarsky"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0171",
+    "appointmentId": "APT-0193",
+    "scope": "District contingent leadership",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Sychev district / Melnikov"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0172",
+    "appointmentId": "APT-0194",
+    "scope": "District contingent leadership",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Yukhnov district / I"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0173",
+    "appointmentId": "APT-0195",
+    "scope": "Two militia battalions",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 1st Jäger / note 150"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0174",
+    "appointmentId": "APT-0196",
+    "scope": "Two militia battalions",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 4th Dismounted Cossacks / note 151"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0175",
+    "appointmentId": "APT-0197",
+    "scope": "Two militia battalions",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 3rd Jäger / note 153"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0176",
+    "appointmentId": "APT-0198",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 1st Brigade / IV"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0177",
+    "appointmentId": "APT-0199",
+    "scope": "Effective brigade leadership",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 2nd Brigade / note 70"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0178",
+    "appointmentId": "APT-0200",
+    "scope": "Effective brigade leadership",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 3rd Brigade / note 72"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0179",
+    "appointmentId": "APT-0201",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 1st Brigade / Moscow Infantry / Kostromitinov"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0180",
+    "appointmentId": "APT-0204",
+    "scope": "Regimental command",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 2nd Brigade / Sofia Infantry / note 71"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0181",
+    "appointmentId": "APT-0205",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 3rd Brigade / 11th Jäger / Starov"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0182",
+    "appointmentId": "APT-0207",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 2nd Brigade / Paszkowski"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0183",
+    "appointmentId": "APT-0208",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 1st Brigade / Beganski"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0184",
+    "appointmentId": "APT-0209",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 2nd Brigade / Pototzki"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0185",
+    "appointmentId": "APT-0210",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 1st Brigade / 15th Polish Line / Strishevski"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0186",
+    "appointmentId": "APT-0211",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 2nd Brigade / 16th Polish Line / Czartorisky"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0187",
+    "appointmentId": "APT-0212",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 1st Brigade / 2nd Polish Line / Shimanowski"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0188",
+    "appointmentId": "APT-0213",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 1st Brigade / 8th Polish Line / Stuart"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0189",
+    "appointmentId": "APT-0214",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 2nd Brigade / 12th Polish Line / Wiezbinski"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0190",
+    "appointmentId": "APT-0215",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Light Cavalry Brigade / Villata"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0191",
+    "appointmentId": "APT-0216",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Light Cavalry Brigade / 2nd Italian Chasseurs / Banko"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0192",
+    "appointmentId": "APT-0217",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Light Cavalry Brigade / 3rd Italian Chasseurs / Rambourgt"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0193",
+    "appointmentId": "APT-0218",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 21st Light Cavalry Brigade / Seydewitz"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0194",
+    "appointmentId": "APT-0220",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 21st Light Cavalry Brigade / 3rd Bavarian Chevau-Légers / Elbracht"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0195",
+    "appointmentId": "APT-0221",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 21st Light Cavalry Brigade / 6th Bavarian Chevau-Légers / Dietz"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0196",
+    "appointmentId": "APT-0222",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 22nd Light Cavalry Brigade / 4th Bavarian Chevau-Légers / Seyssel"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0197",
+    "appointmentId": "APT-0223",
+    "scope": "Formation command",
+    "basis": "office remit",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 22nd Light Cavalry Brigade / 5th Bavarian Chevau-Légers / Gaddum"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0198",
+    "appointmentId": "APT-0225",
+    "scope": "Effective regimental leadership",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 3rd Brigade / 36th Jäger / note 73"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0199",
+    "appointmentId": "APT-0227",
+    "scope": "1st and 2nd Cuirassier Divisions",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / note 136"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0200",
+    "appointmentId": "APT-0228",
+    "scope": "III Corps command",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Infantry Corps / notes 17–18"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0201",
+    "appointmentId": "APT-0229",
+    "scope": "III Corps command",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "III Infantry Corps, notes 17 and 23"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0202",
+    "appointmentId": "APT-0117",
+    "attestedDate": "1812-09-06",
+    "scope": "Reported a Smolensk militia detail for escort of prisoners and wounded people.",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-MIL-001",
+        "locator": "Lebedev report of 25 August OS, note 17"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0203",
+    "appointmentId": "APT-0144",
+    "attestedDate": null,
+    "scope": "Requested personnel for the transport of wounded people. The account spans both 6 and 7 September.",
+    "basis": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-MIL-001",
+        "locator": "Kikin requests on 25–26 August OS, note 11"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0204",
+    "appointmentId": "APT-0001",
+    "scope": "Weighed reports on the Russian line and withheld the main Guard infantry reserve.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 161–162, Belliard and Bessières"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0205",
+    "appointmentId": "APT-0009",
+    "scope": "Directed I Corps troops at the flèches and joined requests for the Guard.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BAT-001",
+        "locator": "7 September, Compans and Davout at the flèches"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 161–162, Belliard and Bessières"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0206",
+    "appointmentId": "APT-0010",
+    "scope": "Led III Corps troops in support at the flèches and joined requests for the Guard.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BAT-001",
+        "locator": "7 September, Ney reinforces Davout"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 161–162, Belliard and Bessières"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0207",
+    "appointmentId": "APT-0011",
+    "scope": "Directed operations at Borodino village and the Great Redoubt, including attached troops.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BAT-001",
+        "locator": "7 September, Delzons at Borodino"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "p. 192, infantry serving under the Viceroy"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0208",
+    "appointmentId": "APT-0014",
+    "scope": "Sent his chief of staff Belliard to request the Guard.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 161–162, Belliard and Bessières"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0209",
+    "appointmentId": "APT-0073",
+    "scope": "Conveyed the request to Napoleon and returned with a second assessment.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 161–162, Belliard and Bessières"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0210",
+    "appointmentId": "APT-0004",
+    "scope": "Reported to Napoleon that Russian troops were taking up a second position.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 161–162, Belliard and Bessières"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0211",
+    "appointmentId": "APT-0231",
+    "scope": "Led cavalry in the assault on the Great Redoubt after replacing Montbrun. The order of entry is disputed.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BIO-015",
+        "locator": "Caulincourt, 7 September and 18th Bulletin extract"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 171–172, replacement of Montbrun"
+      },
+      {
+        "sourceId": "SRC-BAT-001",
+        "locator": "7 September, II Reserve Cavalry Corps at the redoubt"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 189–192, rival accounts"
+      }
+    ],
+    "uncertaintyId": "U015"
+  },
+  {
+    "id": "DUT-0212",
+    "appointmentId": "APT-0084",
+    "scope": "Went from Tatarinovo to observe the Shevardino action.",
+    "basis": "reported",
+    "attestedDate": "1812-09-05",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BAT-004",
+        "locator": "PDF p. 4, Tatarinovo, Gorki and the headquarters staff"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0213",
+    "appointmentId": "APT-0084",
+    "scope": "Moved to Gorki for the night before battle. The main headquarters staff remained at Tatarinovo.",
+    "basis": "reported",
+    "attestedDate": "1812-09-06",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BAT-004",
+        "locator": "PDF p. 4, Tatarinovo, Gorki and the headquarters staff"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0214",
+    "appointmentId": "APT-0084",
+    "scope": "Issued instructions to Uvarov during the battle.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-DOC-RU-006",
+        "locator": "First and final paragraphs on instructions"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0215",
+    "appointmentId": "APT-0084",
+    "scope": "Considered renewed action before the withdrawal. Raevsky recalls being sent with a verbal message for Dokhturov.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-DOC-RU-005",
+        "locator": "1962 edition pp. 380–382, Semeyonovskoye, Likhachev and message to Dokhturov"
+      },
+      {
+        "sourceId": "SRC-BAT-003",
+        "locator": "PDF pp. 22–24, withdrawal disposition and reports"
+      }
+    ],
+    "uncertaintyId": "U010"
+  },
+  {
+    "id": "DUT-0216",
+    "appointmentId": "APT-0085",
+    "scope": "Directed First Army operations on the right and in the centre. Uvarov reports receiving instructions from both army and overall command.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-DOC-RU-006",
+        "locator": "First and final paragraphs on instructions"
+      },
+      {
+        "sourceId": "SRC-BIO-018",
+        "locator": "Borodino and Fili paragraphs"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0217",
+    "appointmentId": "APT-0086",
+    "scope": "Directed the left wing at the flèches until wounded during a counterattack.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 114–117, alternative chronologies and evacuation"
+      }
+    ],
+    "uncertaintyId": "U016"
+  },
+  {
+    "id": "DUT-0218",
+    "appointmentId": "APT-0091",
+    "scope": "Directed First Western Army troops in the centre. Raevsky’s VII Corps remained under the Second Army.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BAT-002",
+        "locator": "PDF p. 9, Dokhturov’s remit and letter, notes 51–52"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0219",
+    "appointmentId": "APT-0166",
+    "scope": "Reorganised the left wing and requested reinforcements after assuming Second Army command.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BAT-002",
+        "locator": "PDF p. 9, Dokhturov’s remit and letter, notes 51–52"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 119–120, interim leadership and Dokhturov’s arrival"
+      },
+      {
+        "sourceId": "SRC-DOC-RU-005",
+        "locator": "1962 edition pp. 380–382, Semeyonovskoye, Likhachev and message to Dokhturov"
+      }
+    ],
+    "uncertaintyId": "U008"
+  },
+  {
+    "id": "DUT-0220",
+    "appointmentId": "APT-0092",
+    "scope": "Organised the defence at the mound and directed troops during the Russian recapture of the redoubt.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-DOC-RU-004",
+        "locator": "No. 280, deployment, counterattack and relief by Likhachev"
+      },
+      {
+        "sourceId": "SRC-DOC-RU-005",
+        "locator": "1962 edition pp. 380–382, Semeyonovskoye, Likhachev and message to Dokhturov"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0221",
+    "appointmentId": "APT-0092",
+    "scope": "After his corps dispersed, undertook to carry Kutuzov’s oral message to Dokhturov. Delivery time unknown.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-DOC-RU-005",
+        "locator": "1962 edition pp. 380–382, Semeyonovskoye, Likhachev and message to Dokhturov"
+      }
+    ],
+    "uncertaintyId": "U010"
+  },
+  {
+    "id": "DUT-0222",
+    "appointmentId": "APT-0102",
+    "scope": "Took charge of the Great Redoubt after the earlier defence by Raevsky’s troops. Exact transfer time uncertain.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-DOC-RU-004",
+        "locator": "Report no. 280, paragraph on the subsequent actions of VII Corps"
+      },
+      {
+        "sourceId": "SRC-DOC-RU-005",
+        "locator": "Raevsky’s return from Semeyonovskoye"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0223",
+    "appointmentId": "APT-0232",
+    "scope": "Participated in the final construction phase at the Raevsky Battery.",
+    "basis": "reported",
+    "attestedDate": "1812-09-06",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-019",
+        "locator": "pp. 5–8"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0224",
+    "appointmentId": "APT-0233",
+    "scope": "Sent to expedite construction at the Raevsky Battery.",
+    "basis": "reported",
+    "attestedDate": "1812-09-06",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-019",
+        "locator": "pp. 5–7"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0225",
+    "appointmentId": "APT-0234",
+    "scope": "Led the counterattack and assigned the bridge demolition to Petrov.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Borodino section leading to note 39"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0226",
+    "appointmentId": "APT-0235",
+    "scope": "Directed the bridge demolition under Karpenko. Personally describes cutting the floating bridge fastenings.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Borodino section and note 39"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0227",
+    "appointmentId": "APT-0236",
+    "scope": "Guarded the Borodino crossings with 30 sailors. The detachment assisted in their destruction the following day.",
+    "basis": "reported",
+    "attestedDate": "1812-09-06",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Crew detachment and text after note 39"
+      }
+    ]
+  },
+  {
+    "id": "DUT-0228",
+    "appointmentId": "APT-0237",
+    "scope": "Provided ignition materials for the pile bridge.",
+    "basis": "reported",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Paragraph after note 39"
+      }
+    ]
+  }
+]

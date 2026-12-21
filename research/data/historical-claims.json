@@ -1,0 +1,511 @@
+[
+  {
+    "id": "STR-001",
+    "uncertaintyId": "U001",
+    "subjectId": "GA",
+    "date": "1812-09-02",
+    "property": "Earlier roll-call total as written",
+    "value": 130580,
+    "unit": "people",
+    "qualifier": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-STR-FR-001",
+        "locator": "p. 40, n. 15, SHD/DAT C2 529 via Vovsi"
+      }
+    ]
+  },
+  {
+    "id": "STR-002",
+    "uncertaintyId": "U001",
+    "subjectId": "GA",
+    "date": "1812-09-02",
+    "property": "Vovsi’s re-addition of the same entries",
+    "value": 131026,
+    "unit": "people",
+    "qualifier": "recalculated",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-STR-FR-001",
+        "locator": "p. 40, n. 15"
+      }
+    ]
+  },
+  {
+    "id": "STR-003",
+    "uncertaintyId": "U001",
+    "subjectId": "GA",
+    "date": "1812-09-03",
+    "property": "Partial roll, sum of listed entries",
+    "value": 115142,
+    "unit": "people",
+    "qualifier": "subtotal",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-STR-FR-001",
+        "locator": "pp. 40–41, n. 15"
+      }
+    ]
+  },
+  {
+    "id": "STR-004",
+    "uncertaintyId": "U001",
+    "subjectId": "GA",
+    "date": "1812-09-03",
+    "property": "Hybrid reconstruction using two preceding-day categories",
+    "value": 129806,
+    "unit": "people",
+    "qualifier": "recalculated",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-STR-FR-001",
+        "locator": "p. 41, paragraph continuing p. 40"
+      }
+    ],
+    "components": {
+      "partial roll": 115142,
+      "prior Guard categories": 7300,
+      "expected marching units": 7364
+    }
+  },
+  {
+    "id": "STR-005",
+    "uncertaintyId": "U001",
+    "subjectId": "GA",
+    "date": "1812-09-05",
+    "property": "Zemtsov’s in-ranks estimate, service coverage unclear",
+    "value": 133000,
+    "unit": "people",
+    "qualifier": "approximate",
+    "confidence": "estimated",
+    "evidence": [
+      {
+        "sourceId": "SRC-STR-001",
+        "locator": "Paragraph naming Zemtsov (2001), before final table"
+      }
+    ]
+  },
+  {
+    "id": "STR-006",
+    "uncertaintyId": "U001",
+    "subjectId": "GA",
+    "date": "1812-09-05",
+    "property": "Kazantsev including expected contingents",
+    "value": 136200,
+    "unit": "people",
+    "qualifier": "lower bound",
+    "confidence": "estimated",
+    "evidence": [
+      {
+        "sourceId": "SRC-STR-001",
+        "locator": "Calculation beginning 130219, before final table"
+      }
+    ]
+  },
+  {
+    "id": "STR-007",
+    "uncertaintyId": "U001",
+    "subjectId": "GA",
+    "date": "1812-09-06",
+    "property": "Zemtsov’s estimate of personnel in ranks",
+    "value": [
+      126000,
+      127000
+    ],
+    "unit": "people",
+    "qualifier": "range",
+    "confidence": "estimated",
+    "evidence": [
+      {
+        "sourceId": "SRC-STR-001",
+        "locator": "Paragraph naming Zemtsov (2001)"
+      }
+    ]
+  },
+  {
+    "id": "STR-008",
+    "uncertaintyId": "U001",
+    "subjectId": "GA",
+    "date": "1812-09-07",
+    "property": "Battle synopsis, aggregate including allies",
+    "value": 130000,
+    "unit": "people",
+    "qualifier": "approximate",
+    "confidence": "estimated",
+    "evidence": [
+      {
+        "sourceId": "SRC-STR-002",
+        "locator": "Opening numerical comparison"
+      }
+    ]
+  },
+  {
+    "id": "STR-009",
+    "uncertaintyId": "U001",
+    "subjectId": "GA",
+    "date": "1812-09-07",
+    "property": "Vasiliev and Popov reconstruction",
+    "value": 132000,
+    "unit": "people",
+    "qualifier": "approximate",
+    "confidence": "estimated",
+    "evidence": [
+      {
+        "sourceId": "SRC-STR-FR-001",
+        "locator": "p. 39 and n. 10, citing 2002 study p. 37"
+      }
+    ]
+  },
+  {
+    "id": "STR-010",
+    "uncertaintyId": "U002",
+    "subjectId": "RU",
+    "date": "1812-09-05",
+    "property": "Combined armies, inclusion rules unverified",
+    "value": 123500,
+    "unit": "people",
+    "qualifier": "approximate",
+    "confidence": "estimated",
+    "evidence": [
+      {
+        "sourceId": "SRC-STR-RU-001",
+        "locator": "p. 12 citing 1997 compilation pp. 34–35"
+      }
+    ],
+    "series": "1997 compilation"
+  },
+  {
+    "id": "STR-011",
+    "uncertaintyId": "U002",
+    "subjectId": "RU",
+    "date": "1812-09-06",
+    "property": "Under arms, journal as quoted",
+    "value": 112000,
+    "unit": "people",
+    "qualifier": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-STR-RU-001",
+        "locator": "p. 12, journal entry 25 August OS"
+      }
+    ],
+    "components": {
+      "line including artillery": 95000,
+      "Cossacks": 7000,
+      "Moscow militia": 7000,
+      "Smolensk militia": 3000
+    }
+  },
+  {
+    "id": "STR-012",
+    "uncertaintyId": "U002",
+    "subjectId": "RU",
+    "date": "1812-09-07",
+    "property": "Combined armies, inclusion rules unverified",
+    "value": 117500,
+    "unit": "people",
+    "qualifier": "approximate",
+    "confidence": "estimated",
+    "evidence": [
+      {
+        "sourceId": "SRC-STR-RU-001",
+        "locator": "p. 12 citing 1997 compilation pp. 34–35"
+      }
+    ],
+    "series": "1997 compilation"
+  },
+  {
+    "id": "STR-013",
+    "uncertaintyId": "U002",
+    "subjectId": "RU",
+    "date": "1812-09-07",
+    "property": "Battle synopsis, militia split unspecified",
+    "value": 135000,
+    "unit": "people",
+    "qualifier": "approximate",
+    "confidence": "estimated",
+    "evidence": [
+      {
+        "sourceId": "SRC-STR-002",
+        "locator": "Opening numerical comparison"
+      }
+    ]
+  },
+  {
+    "id": "STR-014",
+    "uncertaintyId": "U002",
+    "subjectId": "RU",
+    "date": "1812-09-07",
+    "property": "All forces at Kutuzov’s disposal including detachments and militia",
+    "value": 157000,
+    "unit": "people",
+    "qualifier": "approximate",
+    "confidence": "estimated",
+    "evidence": [
+      {
+        "sourceId": "SRC-MIL-001",
+        "locator": "Concluding explanation of 157,000"
+      }
+    ]
+  },
+  {
+    "id": "STR-015",
+    "uncertaintyId": "U002",
+    "subjectId": "RU",
+    "date": null,
+    "property": "Sum of two army headings excluding militia",
+    "value": 123400,
+    "unit": "people",
+    "qualifier": "recalculated",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "1st and 2nd Western Army headings"
+      }
+    ],
+    "dateNote": "Borodino order of battle, heading totals not separately dated",
+    "components": {
+      "R1": 82400,
+      "R2": 41000
+    }
+  },
+  {
+    "id": "STR-016",
+    "uncertaintyId": "U002",
+    "subjectId": "RU",
+    "date": null,
+    "property": "Abalikhin’s estimate for the eve of battle",
+    "value": 132000,
+    "unit": "people",
+    "qualifier": "upper bound",
+    "confidence": "estimated",
+    "evidence": [
+      {
+        "sourceId": "SRC-MIL-002",
+        "locator": "p. 2, conclusion on total army strength"
+      }
+    ],
+    "dateNote": "Eve of battle, precise reference day uncertain"
+  },
+  {
+    "id": "STR-017",
+    "uncertaintyId": "U003",
+    "subjectId": "R-MOS",
+    "date": "1812-09-05",
+    "property": "Nine Moscow battalions, 600 rankers each",
+    "value": 5400,
+    "unit": "people",
+    "qualifier": "recalculated",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-MIL-002",
+        "locator": "p. 1, n. 3, January 1813 report"
+      }
+    ],
+    "basis": "9 × 600, excludes officers and other categories"
+  },
+  {
+    "id": "STR-018",
+    "uncertaintyId": "U003",
+    "subjectId": "R-MOS",
+    "date": "1812-09-05",
+    "property": "Alternative reconstruction of fourteen Moscow battalions across ranks",
+    "value": 9400,
+    "unit": "people",
+    "qualifier": "approximate",
+    "confidence": "estimated",
+    "evidence": [
+      {
+        "sourceId": "SRC-MIL-001",
+        "locator": "Discussion after comparative tables, concluding paragraph before n. 28"
+      }
+    ],
+    "basis": "Author rounds to about 9,400. Listed establishment of 668 × 14 gives 9,352. Actual attendance unverified."
+  },
+  {
+    "id": "STR-019",
+    "uncertaintyId": "U003",
+    "subjectId": "RU",
+    "date": "1812-09-06",
+    "property": "Militia under arms in army journal",
+    "value": 10000,
+    "unit": "people",
+    "qualifier": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-STR-RU-001",
+        "locator": "p. 12, 25 August OS"
+      }
+    ],
+    "subsetOf": "STR-011",
+    "components": {
+      "R-MOS": 7000,
+      "R-SMO": 3000
+    }
+  },
+  {
+    "id": "STR-020",
+    "uncertaintyId": "U003",
+    "subjectId": "RU",
+    "date": "1812-09-07",
+    "property": "Militia participation ceiling in Abalikhin’s reading",
+    "value": 9000,
+    "unit": "people",
+    "qualifier": "upper bound",
+    "confidence": "estimated",
+    "evidence": [
+      {
+        "sourceId": "SRC-MIL-002",
+        "locator": "p. 2, first paragraph"
+      }
+    ]
+  },
+  {
+    "id": "STR-021",
+    "uncertaintyId": "U003",
+    "subjectId": "RU",
+    "date": "1812-09-07",
+    "property": "Wider militia pool in Shvedov’s assessment",
+    "value": 33000,
+    "unit": "people",
+    "qualifier": "approximate",
+    "confidence": "estimated",
+    "evidence": [
+      {
+        "sourceId": "SRC-MIL-001",
+        "locator": "Closing paragraphs following n. 33"
+      }
+    ],
+    "subsetOf": "STR-014"
+  },
+  {
+    "id": "STR-022",
+    "uncertaintyId": "U003",
+    "subjectId": "R-MOS",
+    "date": "1812-09-07",
+    "property": "Moscow contingent including wider district duties",
+    "value": 23000,
+    "unit": "people",
+    "qualifier": "approximate",
+    "confidence": "estimated",
+    "evidence": [
+      {
+        "sourceId": "SRC-MIL-001",
+        "locator": "Closing paragraphs and reconstruction before n. 28"
+      }
+    ],
+    "subsetOf": "STR-021"
+  },
+  {
+    "id": "STR-023",
+    "uncertaintyId": "U003",
+    "subjectId": "R-SMO",
+    "date": "1812-09-07",
+    "property": "Smolensk contingent in wider area",
+    "value": [
+      10000,
+      11000
+    ],
+    "unit": "people",
+    "qualifier": "range",
+    "confidence": "estimated",
+    "evidence": [
+      {
+        "sourceId": "SRC-MIL-001",
+        "locator": "Closing paragraphs following n. 33"
+      }
+    ],
+    "subsetOf": "STR-021"
+  },
+  {
+    "id": "STR-024",
+    "uncertaintyId": "U003",
+    "subjectId": "R-MOS",
+    "date": null,
+    "property": "Moscow roster excluding officers",
+    "value": 21694,
+    "unit": "people",
+    "qualifier": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Opolchenye Forces, Moscow heading"
+      }
+    ],
+    "dateNote": "Roster heading, exact day unstated"
+  },
+  {
+    "id": "STR-025",
+    "uncertaintyId": "U003",
+    "subjectId": "R-SMO",
+    "date": null,
+    "property": "Smolensk district roster",
+    "value": 12530,
+    "unit": "people",
+    "qualifier": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Smolensk Opolchenye, district entries"
+      }
+    ],
+    "dateNote": "Roster heading, exact day unstated",
+    "components": {
+      "R-S01": 1341,
+      "R-S02": 1143,
+      "R-S03": 993,
+      "R-S04": 1084,
+      "R-S05": 1190,
+      "R-S06": 1282,
+      "R-S07": 212,
+      "R-S08": 1293,
+      "R-S09": 1203,
+      "R-S10": 1336,
+      "R-S11": 1453
+    }
+  },
+  {
+    "id": "STR-026",
+    "uncertaintyId": "U003",
+    "subjectId": "R-SMO",
+    "date": "1812-09-06",
+    "property": "Detail reported for escort duties, actual attendance unverified",
+    "value": 500,
+    "unit": "people",
+    "qualifier": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-MIL-001",
+        "locator": "Lebedev to Kikin, 25 August OS, n. 17"
+      }
+    ]
+  },
+  {
+    "id": "STR-027",
+    "uncertaintyId": "U002",
+    "subjectId": "R-C1",
+    "date": "1812-09-05",
+    "property": "I Reserve Cavalry Corps return excluding its artillery company",
+    "value": 2440,
+    "unit": "people",
+    "qualifier": "reported",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Note 86"
+      }
+    ]
+  }
+]

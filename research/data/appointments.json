@@ -1,0 +1,3629 @@
+[
+  {
+    "id": "APT-0001",
+    "commanderId": "PER-0001",
+    "formationId": "GA",
+    "title": "Commander-in-chief",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Emperor Napoleon I"
+      }
+    ]
+  },
+  {
+    "id": "APT-0002",
+    "commanderId": "PER-0002",
+    "formationId": "GA-G-O",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Old Guard / Lefebvre"
+      }
+    ]
+  },
+  {
+    "id": "APT-0003",
+    "commanderId": "PER-0003",
+    "formationId": "GA-G-Y",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Young Guard / Mortier"
+      }
+    ]
+  },
+  {
+    "id": "APT-0004",
+    "commanderId": "PER-0004",
+    "formationId": "GA-G-C",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Guard Cavalry / Bessières"
+      }
+    ]
+  },
+  {
+    "id": "APT-0005",
+    "commanderId": "PER-0005",
+    "formationId": "GA-G-2",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Young Guard / 2nd Guard Division / Roguet"
+      }
+    ]
+  },
+  {
+    "id": "APT-0006",
+    "commanderId": "PER-0006",
+    "formationId": "GA-G-3",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Old Guard / 3rd Guard Division / Curial"
+      }
+    ]
+  },
+  {
+    "id": "APT-0007",
+    "commanderId": "PER-0007",
+    "formationId": "GA-G-CD",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Guard Cavalry / Guard Cavalry Division / Walther"
+      }
+    ]
+  },
+  {
+    "id": "APT-0008",
+    "commanderId": "PER-0008",
+    "formationId": "GA-G-V",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Vistula Legion / Claparède"
+      }
+    ]
+  },
+  {
+    "id": "APT-0009",
+    "commanderId": "PER-0009",
+    "formationId": "GA-I",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / Davout"
+      }
+    ]
+  },
+  {
+    "id": "APT-0010",
+    "commanderId": "PER-0010",
+    "formationId": "GA-III",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / Ney"
+      }
+    ]
+  },
+  {
+    "id": "APT-0011",
+    "commanderId": "PER-0011",
+    "formationId": "GA-IV",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Beauharnais"
+      }
+    ]
+  },
+  {
+    "id": "APT-0012",
+    "commanderId": "PER-0012",
+    "formationId": "GA-V",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / Poniatowski"
+      }
+    ]
+  },
+  {
+    "id": "APT-0013",
+    "commanderId": "PER-0013",
+    "formationId": "GA-VIII",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / VIII Corps / Junot"
+      }
+    ]
+  },
+  {
+    "id": "APT-0014",
+    "commanderId": "PER-0014",
+    "formationId": "GA-C",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / Murat"
+      }
+    ]
+  },
+  {
+    "id": "APT-0015",
+    "commanderId": "PER-0015",
+    "formationId": "GA-C1",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / I Reserve Cavalry Corps / Nansouty"
+      }
+    ]
+  },
+  {
+    "id": "APT-0016",
+    "commanderId": "PER-0016",
+    "formationId": "GA-C2",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / II Reserve Cavalry Corps / Montbrun"
+      },
+      {
+        "sourceId": "SRC-BIO-015",
+        "locator": "Caulincourt, 7 September and 18th Bulletin extract"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 171–172, replacement of Montbrun"
+      },
+      {
+        "sourceId": "SRC-BAT-001",
+        "locator": "7 September, II Reserve Cavalry Corps at the redoubt"
+      }
+    ]
+  },
+  {
+    "id": "APT-0017",
+    "commanderId": "PER-0017",
+    "formationId": "GA-C3",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / III Reserve Cavalry Corps / Grouchy"
+      }
+    ]
+  },
+  {
+    "id": "APT-0018",
+    "commanderId": "PER-0018",
+    "formationId": "GA-C4",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / Latour-Maubourg"
+      }
+    ]
+  },
+  {
+    "id": "APT-0019",
+    "commanderId": "PER-0019",
+    "formationId": "GA-01",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 1st Division / Morand"
+      }
+    ]
+  },
+  {
+    "id": "APT-0020",
+    "commanderId": "PER-0020",
+    "formationId": "GA-02",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 2nd Division / Friant"
+      }
+    ]
+  },
+  {
+    "id": "APT-0021",
+    "commanderId": "PER-0021",
+    "formationId": "GA-03",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 3rd Division / Gérard"
+      }
+    ]
+  },
+  {
+    "id": "APT-0022",
+    "commanderId": "PER-0022",
+    "formationId": "GA-04",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 4th Division / Dessaix"
+      }
+    ]
+  },
+  {
+    "id": "APT-0023",
+    "commanderId": "PER-0023",
+    "formationId": "GA-05",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division / Compans"
+      }
+    ]
+  },
+  {
+    "id": "APT-0024",
+    "commanderId": "PER-0024",
+    "formationId": "GA-10",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 10th Division / Ledru"
+      }
+    ]
+  },
+  {
+    "id": "APT-0025",
+    "commanderId": "PER-0025",
+    "formationId": "GA-11",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 11th Division / Razout"
+      }
+    ]
+  },
+  {
+    "id": "APT-0026",
+    "commanderId": "PER-0026",
+    "formationId": "GA-25",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 25th Division / Marchand"
+      }
+    ]
+  },
+  {
+    "id": "APT-0027",
+    "commanderId": "PER-0027",
+    "formationId": "GA-13",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Division / Delzons"
+      }
+    ]
+  },
+  {
+    "id": "APT-0028",
+    "commanderId": "PER-0028",
+    "formationId": "GA-14",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 14th Division / Broussier"
+      }
+    ]
+  },
+  {
+    "id": "APT-0029",
+    "commanderId": "PER-0029",
+    "formationId": "GA-IG",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Italian Royal Guard / Lechi"
+      }
+    ]
+  },
+  {
+    "id": "APT-0030",
+    "commanderId": "PER-0030",
+    "formationId": "GA-BC",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / Preysing-Moos"
+      }
+    ]
+  },
+  {
+    "id": "APT-0031",
+    "commanderId": "PER-0031",
+    "formationId": "GA-16",
+    "title": "Commander",
+    "appointmentType": "acting",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 16th Division heading and note 17"
+      }
+    ]
+  },
+  {
+    "id": "APT-0032",
+    "commanderId": "PER-0032",
+    "formationId": "GA-18",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / Kniaziewicz"
+      }
+    ]
+  },
+  {
+    "id": "APT-0033",
+    "commanderId": "PER-0033",
+    "formationId": "GA-23",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / VIII Corps / 23rd Division / Tharreau"
+      }
+    ]
+  },
+  {
+    "id": "APT-0034",
+    "commanderId": "PER-0034",
+    "formationId": "GA-24",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / VIII Corps / 24th Division / Ochs"
+      }
+    ]
+  },
+  {
+    "id": "APT-0035",
+    "commanderId": "PER-0035",
+    "formationId": "GA-L1",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / I Reserve Cavalry Corps / 1st Light Cavalry Division / Bruyère"
+      }
+    ]
+  },
+  {
+    "id": "APT-0036",
+    "commanderId": "PER-0036",
+    "formationId": "GA-H1",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / I Reserve Cavalry Corps / 1st Cuirassier Division / Saint-Germain"
+      }
+    ]
+  },
+  {
+    "id": "APT-0037",
+    "commanderId": "PER-0037",
+    "formationId": "GA-H5",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / I Reserve Cavalry Corps / 5th Cuirassier Division / Valence"
+      }
+    ]
+  },
+  {
+    "id": "APT-0038",
+    "commanderId": "PER-0038",
+    "formationId": "GA-L2",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / II Reserve Cavalry Corps / 2nd Light Cavalry Division / Pajol"
+      }
+    ]
+  },
+  {
+    "id": "APT-0039",
+    "commanderId": "PER-0039",
+    "formationId": "GA-H2",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / II Reserve Cavalry Corps / 2nd Cuirassier Division / Watier"
+      }
+    ]
+  },
+  {
+    "id": "APT-0040",
+    "commanderId": "PER-0040",
+    "formationId": "GA-H4",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / II Reserve Cavalry Corps / 4th Cuirassier Division / Defrance"
+      }
+    ]
+  },
+  {
+    "id": "APT-0041",
+    "commanderId": "PER-0041",
+    "formationId": "GA-L3",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / III Reserve Cavalry Corps / 3rd Light Cavalry Division / Chastel"
+      }
+    ]
+  },
+  {
+    "id": "APT-0042",
+    "commanderId": "PER-0042",
+    "formationId": "GA-H6",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / III Reserve Cavalry Corps / 6th Heavy Cavalry Division / Houssaye"
+      }
+    ]
+  },
+  {
+    "id": "APT-0043",
+    "commanderId": "PER-0043",
+    "formationId": "GA-L4",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 4th Light Cavalry Division / Rożniecki"
+      }
+    ]
+  },
+  {
+    "id": "APT-0044",
+    "commanderId": "PER-0044",
+    "formationId": "GA-H7",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 7th Cuirassier Division / Lorge"
+      }
+    ]
+  },
+  {
+    "id": "APT-0045",
+    "commanderId": "PER-0045",
+    "formationId": "GA-16B1",
+    "title": "Commander",
+    "appointmentType": "acting",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 1st Brigade / note 17"
+      }
+    ]
+  },
+  {
+    "id": "APT-0046",
+    "commanderId": "PER-0045",
+    "formationId": "GA-16R3",
+    "title": "Regimental commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 1st Brigade / 3rd Polish Line / Blumer"
+      }
+    ]
+  },
+  {
+    "id": "APT-0047",
+    "commanderId": "PER-0046",
+    "formationId": "GA-03B3",
+    "title": "Brigade commander",
+    "appointmentType": "nominal",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 3rd Division / 3rd Brigade / note 6"
+      }
+    ]
+  },
+  {
+    "id": "APT-0048",
+    "commanderId": "PER-0046",
+    "formationId": "GA-03R21",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 3rd Division / 3rd Brigade / 21st Line / Teullé"
+      }
+    ]
+  },
+  {
+    "id": "APT-0049",
+    "commanderId": "PER-0047",
+    "formationId": "GA-10P",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 10th Division / 1st Portuguese Line / Freire-Pégo"
+      }
+    ]
+  },
+  {
+    "id": "APT-0050",
+    "commanderId": "PER-0048",
+    "formationId": "GA-11P",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 11th Division / 2nd Portuguese Line / Xavier"
+      }
+    ]
+  },
+  {
+    "id": "APT-0051",
+    "commanderId": "PER-0049",
+    "formationId": "GA-13CR",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Division / 1st Provisional Croat Regiment / Šljivarić"
+      }
+    ]
+  },
+  {
+    "id": "APT-0052",
+    "commanderId": "PER-0050",
+    "formationId": "GA-02ES",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 2nd Division / Joseph Napoleon Regiment, battalions 2 and 3 / Tchudy"
+      }
+    ]
+  },
+  {
+    "id": "APT-0053",
+    "commanderId": "PER-0051",
+    "formationId": "GA-14ES",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 14th Division / Joseph Napoleon Regiment, battalions 1 and 4 / Dorey"
+      }
+    ]
+  },
+  {
+    "id": "APT-0054",
+    "commanderId": "PER-0052",
+    "formationId": "GA-G-PL",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Guard Cavalry / Guard Cavalry Division / 1st Guard Lancers / Dotancourt"
+      }
+    ]
+  },
+  {
+    "id": "APT-0055",
+    "commanderId": "PER-0053",
+    "formationId": "GA-G-NL",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Imperial Guard / Guard Cavalry / Guard Cavalry Division / 2nd Guard Lancers / Ferrier"
+      }
+    ]
+  },
+  {
+    "id": "APT-0056",
+    "commanderId": "PER-0054",
+    "formationId": "GA-H7S",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 7th Cuirassier Division / Garde du Corps / Leyser"
+      }
+    ]
+  },
+  {
+    "id": "APT-0057",
+    "commanderId": "PER-0055",
+    "formationId": "GA-H7P",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 7th Cuirassier Division / 14th Polish Cuirassiers / Malachowski"
+      }
+    ]
+  },
+  {
+    "id": "APT-0058",
+    "commanderId": "PER-0056",
+    "formationId": "GA-H7W",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / IV Reserve Cavalry Corps / 7th Cuirassier Division / 1st Westphalian Cuirassiers / Gitzeen"
+      }
+    ]
+  },
+  {
+    "id": "APT-0059",
+    "commanderId": "PER-0057",
+    "formationId": "GA-25W",
+    "title": "Joint listing",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 25th Division / Temporary Württemberg Infantry Regiment / Hügel"
+      }
+    ]
+  },
+  {
+    "id": "APT-0060",
+    "commanderId": "PER-0058",
+    "formationId": "GA",
+    "title": "Major-général",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Berthier"
+      },
+      {
+        "sourceId": "SRC-BIO-001",
+        "locator": "Feb 1812 to Mar 1813"
+      },
+      {
+        "sourceId": "SRC-STR-FR-001",
+        "locator": "p. 41, returns to Berthier"
+      }
+    ]
+  },
+  {
+    "id": "APT-0061",
+    "commanderId": "PER-0059",
+    "formationId": "GA",
+    "title": "Head of military intelligence",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Sokolnicki"
+      }
+    ]
+  },
+  {
+    "id": "APT-0062",
+    "commanderId": "PER-0060",
+    "formationId": "GA",
+    "title": "Artillery chief",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Lariboisière"
+      }
+    ]
+  },
+  {
+    "id": "APT-0063",
+    "commanderId": "PER-0061",
+    "formationId": "GA",
+    "title": "Engineer chief",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Chasseloup-Laubat"
+      }
+    ]
+  },
+  {
+    "id": "APT-0064",
+    "commanderId": "PER-0062",
+    "formationId": "GA",
+    "title": "Topographic service chief",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Sanson"
+      }
+    ]
+  },
+  {
+    "id": "APT-0065",
+    "commanderId": "PER-0063",
+    "formationId": "GA",
+    "title": "Chief surgeon",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Larrey"
+      }
+    ]
+  },
+  {
+    "id": "APT-0066",
+    "commanderId": "PER-0064",
+    "formationId": "GA",
+    "title": "Aide-de-camp",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Lejeune"
+      }
+    ]
+  },
+  {
+    "id": "APT-0067",
+    "commanderId": "PER-0065",
+    "formationId": "GA",
+    "title": "Aide-de-camp",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Flahaut"
+      }
+    ]
+  },
+  {
+    "id": "APT-0068",
+    "commanderId": "PER-0066",
+    "formationId": "GA-I",
+    "title": "Corps staff",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / Romeuf"
+      }
+    ]
+  },
+  {
+    "id": "APT-0069",
+    "commanderId": "PER-0067",
+    "formationId": "GA-III",
+    "title": "Corps staff",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / Gouré"
+      }
+    ]
+  },
+  {
+    "id": "APT-0070",
+    "commanderId": "PER-0068",
+    "formationId": "GA-IV",
+    "title": "Chief of staff",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Guilleminot"
+      }
+    ]
+  },
+  {
+    "id": "APT-0071",
+    "commanderId": "PER-0069",
+    "formationId": "GA-V",
+    "title": "Chief of staff",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / Fiszer"
+      }
+    ]
+  },
+  {
+    "id": "APT-0072",
+    "commanderId": "PER-0070",
+    "formationId": "GA-VIII",
+    "title": "Chief of staff",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / VIII Corps / Revest"
+      }
+    ]
+  },
+  {
+    "id": "APT-0073",
+    "commanderId": "PER-0071",
+    "formationId": "GA-C",
+    "title": "Chief of staff",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / Cavalry Reserve / Belliard"
+      }
+    ]
+  },
+  {
+    "id": "APT-0074",
+    "commanderId": "PER-0072",
+    "formationId": "GA-IV",
+    "title": "Corps cavalry commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Ornano"
+      }
+    ]
+  },
+  {
+    "id": "APT-0075",
+    "commanderId": "PER-0073",
+    "formationId": "GA-V",
+    "title": "Corps cavalry commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / Kaminski"
+      }
+    ]
+  },
+  {
+    "id": "APT-0076",
+    "commanderId": "PER-0074",
+    "formationId": "GA-VIII",
+    "title": "Corps cavalry commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / VIII Corps / Hammerstein"
+      }
+    ]
+  },
+  {
+    "id": "APT-0077",
+    "commanderId": "PER-0031",
+    "formationId": "GA-16B1",
+    "title": "Listed brigade head",
+    "appointmentType": "nominal",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 1st Brigade / note 17"
+      }
+    ],
+    "sourceRank": "Général de brigade"
+  },
+  {
+    "id": "APT-0078",
+    "commanderId": "PER-0021",
+    "formationId": "GA-03B3",
+    "title": "Listed brigade head",
+    "appointmentType": "nominal",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 3rd Division / 3rd Brigade / note 6"
+      }
+    ]
+  },
+  {
+    "id": "APT-0079",
+    "commanderId": "PER-0075",
+    "formationId": "GA-25W",
+    "title": "Joint listing",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / III Corps / 25th Division / Temporary Württemberg Infantry Regiment / Schtockmeyer"
+      }
+    ]
+  },
+  {
+    "id": "APT-0080",
+    "commanderId": "PER-0076",
+    "formationId": "GA-05R25",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division / 25th Line / Dunesme"
+      }
+    ]
+  },
+  {
+    "id": "APT-0081",
+    "commanderId": "PER-0077",
+    "formationId": "GA-05R57",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division / 57th Line / Charrière"
+      }
+    ]
+  },
+  {
+    "id": "APT-0082",
+    "commanderId": "PER-0078",
+    "formationId": "GA-05R61",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division / 61st Line / Bouge"
+      }
+    ]
+  },
+  {
+    "id": "APT-0083",
+    "commanderId": "PER-0079",
+    "formationId": "GA-05R111",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / I Corps / 5th Division / 111th Line / Juillet"
+      }
+    ]
+  },
+  {
+    "id": "APT-0084",
+    "commanderId": "PER-0080",
+    "formationId": "RU",
+    "title": "Commander-in-chief",
+    "appointmentType": "listed",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Main headquarters, commander-in-chief"
+      },
+      {
+        "sourceId": "SRC-BAT-004",
+        "locator": "PDF p. 4, Tatarinovo, Gorki and the headquarters staff"
+      }
+    ]
+  },
+  {
+    "id": "APT-0085",
+    "commanderId": "PER-0081",
+    "formationId": "R1",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Tolly"
+      },
+      {
+        "sourceId": "SRC-BIO-018",
+        "locator": "Borodino, centre and right"
+      }
+    ]
+  },
+  {
+    "id": "APT-0086",
+    "commanderId": "PER-0082",
+    "formationId": "R2",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Bagration"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 114–116, counterattack and wound"
+      }
+    ]
+  },
+  {
+    "id": "APT-0087",
+    "commanderId": "PER-0083",
+    "formationId": "R-II",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / Baggovut"
+      }
+    ]
+  },
+  {
+    "id": "APT-0088",
+    "commanderId": "PER-0084",
+    "formationId": "R-III",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Infantry Corps / I"
+      }
+    ]
+  },
+  {
+    "id": "APT-0089",
+    "commanderId": "PER-0085",
+    "formationId": "R-IV",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / IV Infantry Corps / Ostermann-Tolstoy"
+      }
+    ]
+  },
+  {
+    "id": "APT-0090",
+    "commanderId": "PER-0086",
+    "formationId": "R-V",
+    "title": "Corps commander",
+    "appointmentType": "acting",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / V Infantry Corps / note 48"
+      }
+    ]
+  },
+  {
+    "id": "APT-0091",
+    "commanderId": "PER-0087",
+    "formationId": "R-VI",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / Dokhturov"
+      },
+      {
+        "sourceId": "SRC-BAT-002",
+        "locator": "PDF p. 9, Dokhturov’s remit and letter, notes 51–52"
+      }
+    ]
+  },
+  {
+    "id": "APT-0092",
+    "commanderId": "PER-0088",
+    "formationId": "R-VII",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VII Infantry Corps / Raevsky"
+      },
+      {
+        "sourceId": "SRC-DOC-RU-004",
+        "locator": "No. 280, deployment, counterattack and relief by Likhachev"
+      }
+    ]
+  },
+  {
+    "id": "APT-0093",
+    "commanderId": "PER-0089",
+    "formationId": "R-VIII",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VIII Infantry Corps / I"
+      }
+    ]
+  },
+  {
+    "id": "APT-0094",
+    "commanderId": "PER-0090",
+    "formationId": "R-04",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / Württemberg"
+      }
+    ]
+  },
+  {
+    "id": "APT-0095",
+    "commanderId": "PER-0091",
+    "formationId": "R-17",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 17th Division / III"
+      }
+    ]
+  },
+  {
+    "id": "APT-0096",
+    "commanderId": "PER-0092",
+    "formationId": "R-G1",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Infantry Corps / 1st Grenadier Division / Stroganov"
+      }
+    ]
+  },
+  {
+    "id": "APT-0097",
+    "commanderId": "PER-0093",
+    "formationId": "R-03",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Infantry Corps / 3rd Division / Konovnitsyn"
+      }
+    ]
+  },
+  {
+    "id": "APT-0098",
+    "commanderId": "PER-0094",
+    "formationId": "R-11",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / IV Infantry Corps / 11th Division / I"
+      }
+    ]
+  },
+  {
+    "id": "APT-0099",
+    "commanderId": "PER-0095",
+    "formationId": "R-23",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / IV Infantry Corps / 23rd Division / III"
+      }
+    ]
+  },
+  {
+    "id": "APT-0100",
+    "commanderId": "PER-0086",
+    "formationId": "R-GD",
+    "title": "Division commander",
+    "appointmentType": "concurrent",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / V Infantry Corps / Guard Infantry Division / Guard division heading and note 49"
+      }
+    ]
+  },
+  {
+    "id": "APT-0101",
+    "commanderId": "PER-0096",
+    "formationId": "R-07",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / Kaptsevich"
+      }
+    ]
+  },
+  {
+    "id": "APT-0102",
+    "commanderId": "PER-0097",
+    "formationId": "R-24",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 24th Division / I"
+      }
+    ]
+  },
+  {
+    "id": "APT-0103",
+    "commanderId": "PER-0098",
+    "formationId": "R-12",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VII Infantry Corps / 12th Division / I"
+      }
+    ]
+  },
+  {
+    "id": "APT-0104",
+    "commanderId": "PER-0099",
+    "formationId": "R-26",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VII Infantry Corps / 26th Division / Paskevich"
+      }
+    ]
+  },
+  {
+    "id": "APT-0105",
+    "commanderId": "PER-0100",
+    "formationId": "R-G2",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VIII Infantry Corps / 2nd Grenadier Division / Mecklenburg-Schwerin"
+      }
+    ]
+  },
+  {
+    "id": "APT-0106",
+    "commanderId": "PER-0101",
+    "formationId": "R-27",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VIII Infantry Corps / 27th Division / Neverovsky"
+      }
+    ]
+  },
+  {
+    "id": "APT-0107",
+    "commanderId": "PER-0102",
+    "formationId": "R-CG2",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / VIII Infantry Corps / 2nd Combined Grenadier Division / Vorontsov"
+      }
+    ]
+  },
+  {
+    "id": "APT-0108",
+    "commanderId": "PER-0103",
+    "formationId": "R-C1",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / I Reserve Cavalry Corps / Uvarov"
+      }
+    ]
+  },
+  {
+    "id": "APT-0109",
+    "commanderId": "PER-0104",
+    "formationId": "R-C2",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Reserve Cavalry Corps / Korf"
+      }
+    ]
+  },
+  {
+    "id": "APT-0110",
+    "commanderId": "PER-0104",
+    "formationId": "R-C3",
+    "title": "Acting corps commander",
+    "appointmentType": "contested",
+    "attestedDate": null,
+    "confidence": "disputed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / notes 88, 94–95"
+      }
+    ],
+    "uncertaintyId": "U008"
+  },
+  {
+    "id": "APT-0111",
+    "commanderId": "PER-0105",
+    "formationId": "R-C4",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / IV Reserve Cavalry Corps / I"
+      }
+    ]
+  },
+  {
+    "id": "APT-0112",
+    "commanderId": "PER-0106",
+    "formationId": "R-H1",
+    "title": "Division commander",
+    "appointmentType": "acting",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / V Infantry Corps / 1st Cuirassier Division / note 62 and heading"
+      }
+    ]
+  },
+  {
+    "id": "APT-0113",
+    "commanderId": "PER-0107",
+    "formationId": "R-H2",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / 2nd Cuirassier Division / II"
+      }
+    ]
+  },
+  {
+    "id": "APT-0114",
+    "commanderId": "PER-0108",
+    "formationId": "R-IR1",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Irregular forces / Platov"
+      }
+    ]
+  },
+  {
+    "id": "APT-0115",
+    "commanderId": "PER-0109",
+    "formationId": "R-IR2",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Irregular troops / II"
+      }
+    ]
+  },
+  {
+    "id": "APT-0116",
+    "commanderId": "PER-0110",
+    "formationId": "R-MOS",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / Morkov"
+      }
+    ]
+  },
+  {
+    "id": "APT-0117",
+    "commanderId": "PER-0111",
+    "formationId": "R-SMO",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Lebedev"
+      }
+    ]
+  },
+  {
+    "id": "APT-0118",
+    "commanderId": "PER-0112",
+    "formationId": "R-03B1",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Infantry Corps / 3rd Division / 1st Brigade / IV"
+      }
+    ]
+  },
+  {
+    "id": "APT-0119",
+    "commanderId": "PER-0113",
+    "formationId": "R-C3B2",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / 2nd Brigade / Creitz"
+      }
+    ]
+  },
+  {
+    "id": "APT-0120",
+    "commanderId": "PER-0114",
+    "formationId": "R-C3B3",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / 3rd Brigade / Dorokhov"
+      }
+    ]
+  },
+  {
+    "id": "APT-0121",
+    "commanderId": "PER-0115",
+    "formationId": "R-C3B1",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / 1st Brigade / Dyatkov"
+      }
+    ]
+  },
+  {
+    "id": "APT-0122",
+    "commanderId": "PER-0116",
+    "formationId": "R-04B1",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 1st Brigade / Rossi"
+      }
+    ]
+  },
+  {
+    "id": "APT-0123",
+    "commanderId": "PER-0117",
+    "formationId": "R-04B2",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 2nd Brigade / Pyshnitsky"
+      }
+    ]
+  },
+  {
+    "id": "APT-0124",
+    "commanderId": "PER-0118",
+    "formationId": "R-04B3",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 3rd Brigade / Pillar"
+      }
+    ]
+  },
+  {
+    "id": "APT-0125",
+    "commanderId": "PER-0119",
+    "formationId": "R-04T",
+    "title": "Regimental chef",
+    "appointmentType": "acting",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 1st Brigade / Tobolsk Infantry / Tobolsk entry and notes 3–4"
+      }
+    ]
+  },
+  {
+    "id": "APT-0126",
+    "commanderId": "PER-0116",
+    "formationId": "R-04V",
+    "title": "Regimental listing",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 1st Brigade / Volhynia Infantry / note 5"
+      }
+    ]
+  },
+  {
+    "id": "APT-0127",
+    "commanderId": "PER-0117",
+    "formationId": "R-04K",
+    "title": "Regimental listing",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 2nd Brigade / Kremenchug Infantry / Pyshnitsky"
+      }
+    ]
+  },
+  {
+    "id": "APT-0128",
+    "commanderId": "PER-0120",
+    "formationId": "R-04M",
+    "title": "Acting commander",
+    "appointmentType": "acting",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 2nd Brigade / Minsk Infantry / note 6"
+      }
+    ]
+  },
+  {
+    "id": "APT-0129",
+    "commanderId": "PER-0118",
+    "formationId": "R-0434",
+    "title": "Regimental listing",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 3rd Brigade / 34th Jäger / Pillar"
+      }
+    ]
+  },
+  {
+    "id": "APT-0130",
+    "commanderId": "PER-0121",
+    "formationId": "R-0404",
+    "title": "Acting commander",
+    "appointmentType": "acting",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 3rd Brigade / 4th Jäger / note 7"
+      }
+    ]
+  },
+  {
+    "id": "APT-0131",
+    "commanderId": "PER-0122",
+    "formationId": "R-M3",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / I"
+      }
+    ]
+  },
+  {
+    "id": "APT-0132",
+    "commanderId": "PER-0123",
+    "formationId": "RU",
+    "title": "Acting chief of staff",
+    "appointmentType": "acting",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Acting chief of staff"
+      }
+    ]
+  },
+  {
+    "id": "APT-0133",
+    "commanderId": "PER-0124",
+    "formationId": "RU",
+    "title": "Chief of engineers",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Chief of engineers"
+      }
+    ]
+  },
+  {
+    "id": "APT-0134",
+    "commanderId": "PER-0125",
+    "formationId": "RU",
+    "title": "Chief of artillery",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Chief of artillery"
+      }
+    ]
+  },
+  {
+    "id": "APT-0135",
+    "commanderId": "PER-0126",
+    "formationId": "RU",
+    "title": "Quartermaster-general",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Quartermaster-general"
+      }
+    ]
+  },
+  {
+    "id": "APT-0136",
+    "commanderId": "PER-0127",
+    "formationId": "RU",
+    "title": "Assistant quartermaster-general",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Assistant quartermaster-general"
+      }
+    ]
+  },
+  {
+    "id": "APT-0137",
+    "commanderId": "PER-0128",
+    "formationId": "RU",
+    "title": "Duty officer",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Duty officer"
+      }
+    ]
+  },
+  {
+    "id": "APT-0138",
+    "commanderId": "PER-0129",
+    "formationId": "RU",
+    "title": "Acting military police chief",
+    "appointmentType": "acting",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Acting military police chief"
+      }
+    ]
+  },
+  {
+    "id": "APT-0139",
+    "commanderId": "PER-0130",
+    "formationId": "RU",
+    "title": "General-Wagonmeister",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / General-Wagonmeister"
+      }
+    ]
+  },
+  {
+    "id": "APT-0140",
+    "commanderId": "PER-0131",
+    "formationId": "RU",
+    "title": "Headquarters suite",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Headquarters / Headquarters suite"
+      }
+    ]
+  },
+  {
+    "id": "APT-0141",
+    "commanderId": "PER-0132",
+    "formationId": "R1",
+    "title": "Chief of staff",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Headquarters / Chief of staff"
+      }
+    ]
+  },
+  {
+    "id": "APT-0142",
+    "commanderId": "PER-0133",
+    "formationId": "R1",
+    "title": "Chief of engineers",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Headquarters / Chief of engineers"
+      }
+    ]
+  },
+  {
+    "id": "APT-0143",
+    "commanderId": "PER-0125",
+    "formationId": "R1",
+    "title": "Chief of artillery",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Headquarters / Chief of artillery"
+      }
+    ]
+  },
+  {
+    "id": "APT-0144",
+    "commanderId": "PER-0134",
+    "formationId": "R1",
+    "title": "Duty general",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Headquarters / Duty general"
+      }
+    ]
+  },
+  {
+    "id": "APT-0145",
+    "commanderId": "PER-0135",
+    "formationId": "R1",
+    "title": "Acting quartermaster-general",
+    "appointmentType": "acting",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Headquarters / Acting quartermaster-general"
+      }
+    ]
+  },
+  {
+    "id": "APT-0146",
+    "commanderId": "PER-0136",
+    "formationId": "R2",
+    "title": "Chief of staff",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Headquarters / Chief of staff"
+      }
+    ]
+  },
+  {
+    "id": "APT-0147",
+    "commanderId": "PER-0137",
+    "formationId": "R2",
+    "title": "Chief of engineers",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Headquarters / Chief of engineers"
+      }
+    ]
+  },
+  {
+    "id": "APT-0148",
+    "commanderId": "PER-0138",
+    "formationId": "R2",
+    "title": "Chief of artillery",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Headquarters / Chief of artillery"
+      }
+    ]
+  },
+  {
+    "id": "APT-0149",
+    "commanderId": "PER-0139",
+    "formationId": "R2",
+    "title": "Advance guard commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Headquarters / Advance guard commander"
+      }
+    ]
+  },
+  {
+    "id": "APT-0150",
+    "commanderId": "PER-0140",
+    "formationId": "R2",
+    "title": "Acting quartermaster-general",
+    "appointmentType": "acting",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Headquarters / Acting quartermaster-general"
+      }
+    ]
+  },
+  {
+    "id": "APT-0151",
+    "commanderId": "PER-0141",
+    "formationId": "R2",
+    "title": "Headquarters commandant",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Headquarters / Headquarters commandant"
+      }
+    ]
+  },
+  {
+    "id": "APT-0152",
+    "commanderId": "PER-0142",
+    "formationId": "R2",
+    "title": "Army cavalry commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Cavalry of the 2nd Western Army"
+      }
+    ]
+  },
+  {
+    "id": "APT-0153",
+    "commanderId": "PER-0127",
+    "formationId": "R1",
+    "title": "Quartermaster-general",
+    "appointmentType": "nominal",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / Main HQ, assistant quartermaster-general entry"
+      }
+    ]
+  },
+  {
+    "id": "APT-0154",
+    "commanderId": "PER-0126",
+    "formationId": "R2",
+    "title": "Quartermaster-general",
+    "appointmentType": "nominal",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / Main HQ, quartermaster-general entry"
+      }
+    ]
+  },
+  {
+    "id": "APT-0155",
+    "commanderId": "PER-0143",
+    "formationId": "R1",
+    "title": "Wing command",
+    "appointmentType": "concurrent",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / note 2"
+      }
+    ]
+  },
+  {
+    "id": "APT-0156",
+    "commanderId": "PER-0103",
+    "formationId": "R1",
+    "title": "Army cavalry commander",
+    "appointmentType": "concurrent",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / note 85"
+      }
+    ]
+  },
+  {
+    "id": "APT-0157",
+    "commanderId": "PER-0132",
+    "formationId": "R-GD",
+    "title": "Official division commander",
+    "appointmentType": "nominal",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / V Infantry Corps / Guard Infantry Division / note 49"
+      }
+    ]
+  },
+  {
+    "id": "APT-0158",
+    "commanderId": "PER-0144",
+    "formationId": "R-C3",
+    "title": "Original commander",
+    "appointmentType": "absent",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / note 94"
+      }
+    ]
+  },
+  {
+    "id": "APT-0159",
+    "commanderId": "PER-0113",
+    "formationId": "R-C3",
+    "title": "Corps commander",
+    "appointmentType": "claimed",
+    "attestedDate": null,
+    "confidence": "disputed",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / note 95"
+      }
+    ],
+    "uncertaintyId": "U008"
+  },
+  {
+    "id": "APT-0160",
+    "commanderId": "PER-0114",
+    "formationId": "R-C3",
+    "title": "Temporary division commander",
+    "appointmentType": "concurrent",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Reserve Cavalry Corps / notes 93 and 97"
+      }
+    ]
+  },
+  {
+    "id": "APT-0161",
+    "commanderId": "PER-0145",
+    "formationId": "R-H1",
+    "title": "Original commander",
+    "appointmentType": "absent",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / V Infantry Corps / 1st Cuirassier Division / note 62"
+      }
+    ]
+  },
+  {
+    "id": "APT-0162",
+    "commanderId": "PER-0146",
+    "formationId": "R-04T",
+    "title": "Regimental commander",
+    "appointmentType": "absent",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / II Infantry Corps / 4th Division / 1st Brigade / Tobolsk Infantry / note 4"
+      }
+    ]
+  },
+  {
+    "id": "APT-0163",
+    "commanderId": "PER-0147",
+    "formationId": "RU",
+    "title": "Replacement artillery chief",
+    "appointmentType": "succeeding",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / note 1"
+      }
+    ]
+  },
+  {
+    "id": "APT-0164",
+    "commanderId": "PER-0093",
+    "formationId": "R2",
+    "title": "Interim army leadership",
+    "appointmentType": "interim",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / note 106"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 119–120, interim leadership and Dokhturov’s arrival"
+      }
+    ],
+    "predecessorAppointmentId": "APT-0086"
+  },
+  {
+    "id": "APT-0165",
+    "commanderId": "PER-0131",
+    "formationId": "R2",
+    "title": "Appointed army commander",
+    "appointmentType": "appointment-only",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / note 106"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 119–120, interim leadership and Dokhturov’s arrival"
+      }
+    ]
+  },
+  {
+    "id": "APT-0166",
+    "commanderId": "PER-0087",
+    "formationId": "R2",
+    "title": "Army commander",
+    "appointmentType": "succeeding",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / notes 68 and 106"
+      },
+      {
+        "sourceId": "SRC-BAT-002",
+        "locator": "PDF p. 9, Dokhturov’s remit and letter, notes 51–52"
+      }
+    ],
+    "predecessorAppointmentId": "APT-0164"
+  },
+  {
+    "id": "APT-0167",
+    "commanderId": "PER-0096",
+    "formationId": "R-VI",
+    "title": "Corps commander",
+    "appointmentType": "succeeding",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / note 68 continuation"
+      }
+    ],
+    "predecessorAppointmentId": "APT-0091"
+  },
+  {
+    "id": "APT-0168",
+    "commanderId": "PER-0148",
+    "formationId": "R-MJ1",
+    "title": "Regimental chef",
+    "appointmentType": "chef",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 1st Jäger / Demidov"
+      }
+    ]
+  },
+  {
+    "id": "APT-0169",
+    "commanderId": "PER-0149",
+    "formationId": "R-MJ1",
+    "title": "Regimental commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 1st Jäger / I"
+      }
+    ]
+  },
+  {
+    "id": "APT-0170",
+    "commanderId": "PER-0150",
+    "formationId": "R-MD4",
+    "title": "Regimental chef",
+    "appointmentType": "chef",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 4th Dismounted Cossacks / Obreskov"
+      }
+    ]
+  },
+  {
+    "id": "APT-0171",
+    "commanderId": "PER-0151",
+    "formationId": "R-MD4",
+    "title": "Regimental commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 4th Dismounted Cossacks / Kozlov-Ugrenin"
+      }
+    ]
+  },
+  {
+    "id": "APT-0172",
+    "commanderId": "PER-0152",
+    "formationId": "R-MD6",
+    "title": "Regimental chef",
+    "appointmentType": "chef",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 6th Dismounted Cossacks / Lopukhin"
+      }
+    ]
+  },
+  {
+    "id": "APT-0173",
+    "commanderId": "PER-0153",
+    "formationId": "R-MD6",
+    "title": "Regimental commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 6th Dismounted Cossacks / Chelishev"
+      }
+    ]
+  },
+  {
+    "id": "APT-0174",
+    "commanderId": "PER-0154",
+    "formationId": "R-MD7",
+    "title": "Regimental chef",
+    "appointmentType": "chef",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 7th Dismounted Cossacks / Arsenyev"
+      }
+    ]
+  },
+  {
+    "id": "APT-0175",
+    "commanderId": "PER-0155",
+    "formationId": "R-MD7",
+    "title": "Regimental commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 7th Dismounted Cossacks / Savelov"
+      }
+    ]
+  },
+  {
+    "id": "APT-0176",
+    "commanderId": "PER-0156",
+    "formationId": "R-MJ2",
+    "title": "Regimental chef",
+    "appointmentType": "chef",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 2nd Jäger / II"
+      }
+    ]
+  },
+  {
+    "id": "APT-0177",
+    "commanderId": "PER-0157",
+    "formationId": "R-MJ2",
+    "title": "Regimental commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 2nd Jäger / Gryazev"
+      }
+    ]
+  },
+  {
+    "id": "APT-0178",
+    "commanderId": "PER-0122",
+    "formationId": "R-MJ3",
+    "title": "Regimental chef",
+    "appointmentType": "chef",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 3rd Jäger / I"
+      }
+    ]
+  },
+  {
+    "id": "APT-0179",
+    "commanderId": "PER-0158",
+    "formationId": "R-MJ3",
+    "title": "Regimental commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 3rd Jäger / Beketov"
+      }
+    ]
+  },
+  {
+    "id": "APT-0180",
+    "commanderId": "PER-0159",
+    "formationId": "R-MD1",
+    "title": "Regimental chef",
+    "appointmentType": "chef",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 1st Dismounted Cossacks / Gagarin"
+      }
+    ]
+  },
+  {
+    "id": "APT-0181",
+    "commanderId": "PER-0160",
+    "formationId": "R-MD1",
+    "title": "Regimental commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 1st Dismounted Cossacks / II"
+      }
+    ]
+  },
+  {
+    "id": "APT-0182",
+    "commanderId": "PER-0161",
+    "formationId": "R-MD3",
+    "title": "Regimental chef",
+    "appointmentType": "chef",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 3rd Dismounted Cossacks / I"
+      }
+    ]
+  },
+  {
+    "id": "APT-0183",
+    "commanderId": "PER-0162",
+    "formationId": "R-MD3",
+    "title": "Regimental commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 3rd Dismounted Cossacks / Vashkov"
+      }
+    ]
+  },
+  {
+    "id": "APT-0184",
+    "commanderId": "PER-0163",
+    "formationId": "R-S01",
+    "title": "District contingent head",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Belsk district / Rachinsky"
+      }
+    ]
+  },
+  {
+    "id": "APT-0185",
+    "commanderId": "PER-0164",
+    "formationId": "R-S02",
+    "title": "District contingent head",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Vyazma district / Vyazemsky"
+      }
+    ]
+  },
+  {
+    "id": "APT-0186",
+    "commanderId": "PER-0165",
+    "formationId": "R-S03",
+    "title": "District contingent head",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Gzhatsk district / Mikulin"
+      }
+    ]
+  },
+  {
+    "id": "APT-0187",
+    "commanderId": "PER-0166",
+    "formationId": "R-S04",
+    "title": "District contingent head",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Dorogobouzh district / Sivai"
+      }
+    ]
+  },
+  {
+    "id": "APT-0188",
+    "commanderId": "PER-0167",
+    "formationId": "R-S05",
+    "title": "District contingent head",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Dukhovo district / Lebedev"
+      }
+    ]
+  },
+  {
+    "id": "APT-0189",
+    "commanderId": "PER-0168",
+    "formationId": "R-S06",
+    "title": "District contingent head",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Yelna district / Glinka"
+      }
+    ]
+  },
+  {
+    "id": "APT-0190",
+    "commanderId": "PER-0169",
+    "formationId": "R-S07",
+    "title": "District contingent head",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Krasnyi district / Gramotin"
+      }
+    ]
+  },
+  {
+    "id": "APT-0191",
+    "commanderId": "PER-0170",
+    "formationId": "R-S08",
+    "title": "District contingent head",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Roslavl district / Azanchevsky"
+      }
+    ]
+  },
+  {
+    "id": "APT-0192",
+    "commanderId": "PER-0171",
+    "formationId": "R-S09",
+    "title": "District contingent head",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Smolensk district / Vonlyarlyarsky"
+      }
+    ]
+  },
+  {
+    "id": "APT-0193",
+    "commanderId": "PER-0172",
+    "formationId": "R-S10",
+    "title": "District contingent head",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Sychev district / Melnikov"
+      }
+    ]
+  },
+  {
+    "id": "APT-0194",
+    "commanderId": "PER-0173",
+    "formationId": "R-S11",
+    "title": "District contingent head",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Smolensk militia / Yukhnov district / I"
+      }
+    ]
+  },
+  {
+    "id": "APT-0195",
+    "commanderId": "PER-0174",
+    "formationId": "R-MJ1",
+    "title": "Detached battalion leader",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 1st Jäger / note 150"
+      }
+    ]
+  },
+  {
+    "id": "APT-0196",
+    "commanderId": "PER-0175",
+    "formationId": "R-MD4",
+    "title": "Detached battalion leader",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 4th Dismounted Cossacks / note 151"
+      }
+    ]
+  },
+  {
+    "id": "APT-0197",
+    "commanderId": "PER-0176",
+    "formationId": "R-MJ3",
+    "title": "Detached battalion leader",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / Moscow militia / 3rd Militia Division / 3rd Jäger / note 153"
+      }
+    ]
+  },
+  {
+    "id": "APT-0198",
+    "commanderId": "PER-0177",
+    "formationId": "R-07B1",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 1st Brigade / IV"
+      }
+    ]
+  },
+  {
+    "id": "APT-0199",
+    "commanderId": "PER-0178",
+    "formationId": "R-07B2",
+    "title": "Acting brigade commander",
+    "appointmentType": "acting",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 2nd Brigade / note 70"
+      }
+    ]
+  },
+  {
+    "id": "APT-0200",
+    "commanderId": "PER-0179",
+    "formationId": "R-07B3",
+    "title": "Acting brigade commander",
+    "appointmentType": "acting",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 3rd Brigade / note 72"
+      }
+    ]
+  },
+  {
+    "id": "APT-0201",
+    "commanderId": "PER-0180",
+    "formationId": "R-07M",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 1st Brigade / Moscow Infantry / Kostromitinov"
+      }
+    ]
+  },
+  {
+    "id": "APT-0202",
+    "commanderId": "PER-0177",
+    "formationId": "R-07P",
+    "title": "Regimental listing",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 1st Brigade / Pskov Infantry / IV"
+      }
+    ]
+  },
+  {
+    "id": "APT-0203",
+    "commanderId": "PER-0178",
+    "formationId": "R-07L",
+    "title": "Regimental listing",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 2nd Brigade / Libau Infantry / Aigustov"
+      }
+    ]
+  },
+  {
+    "id": "APT-0204",
+    "commanderId": "PER-0181",
+    "formationId": "R-07S",
+    "title": "Acting commander",
+    "appointmentType": "acting",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 2nd Brigade / Sofia Infantry / note 71"
+      }
+    ]
+  },
+  {
+    "id": "APT-0205",
+    "commanderId": "PER-0182",
+    "formationId": "R-0711",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 3rd Brigade / 11th Jäger / Starov"
+      }
+    ]
+  },
+  {
+    "id": "APT-0206",
+    "commanderId": "PER-0183",
+    "formationId": "R-0736",
+    "title": "Regimental commander",
+    "appointmentType": "absent",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 3rd Brigade / 36th Jäger / note 73"
+      }
+    ]
+  },
+  {
+    "id": "APT-0207",
+    "commanderId": "PER-0184",
+    "formationId": "GA-16B2",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 2nd Brigade / Paszkowski"
+      }
+    ]
+  },
+  {
+    "id": "APT-0208",
+    "commanderId": "PER-0185",
+    "formationId": "GA-18B1",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 1st Brigade / Beganski"
+      }
+    ]
+  },
+  {
+    "id": "APT-0209",
+    "commanderId": "PER-0186",
+    "formationId": "GA-18B2",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 2nd Brigade / Pototzki"
+      }
+    ]
+  },
+  {
+    "id": "APT-0210",
+    "commanderId": "PER-0187",
+    "formationId": "GA-16R15",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 1st Brigade / 15th Polish Line / Strishevski"
+      }
+    ]
+  },
+  {
+    "id": "APT-0211",
+    "commanderId": "PER-0188",
+    "formationId": "GA-16R16",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 16th Division / 2nd Brigade / 16th Polish Line / Czartorisky"
+      }
+    ]
+  },
+  {
+    "id": "APT-0212",
+    "commanderId": "PER-0189",
+    "formationId": "GA-18R2",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 1st Brigade / 2nd Polish Line / Shimanowski"
+      }
+    ]
+  },
+  {
+    "id": "APT-0213",
+    "commanderId": "PER-0190",
+    "formationId": "GA-18R8",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 1st Brigade / 8th Polish Line / Stuart"
+      }
+    ]
+  },
+  {
+    "id": "APT-0214",
+    "commanderId": "PER-0191",
+    "formationId": "GA-18R12",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / V Corps / 18th Division / 2nd Brigade / 12th Polish Line / Wiezbinski"
+      }
+    ]
+  },
+  {
+    "id": "APT-0215",
+    "commanderId": "PER-0192",
+    "formationId": "GA-IVB13",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Light Cavalry Brigade / Villata"
+      }
+    ]
+  },
+  {
+    "id": "APT-0216",
+    "commanderId": "PER-0193",
+    "formationId": "GA-IT2",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Light Cavalry Brigade / 2nd Italian Chasseurs / Banko"
+      }
+    ]
+  },
+  {
+    "id": "APT-0217",
+    "commanderId": "PER-0194",
+    "formationId": "GA-IT3",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / 13th Light Cavalry Brigade / 3rd Italian Chasseurs / Rambourgt"
+      }
+    ]
+  },
+  {
+    "id": "APT-0218",
+    "commanderId": "PER-0195",
+    "formationId": "GA-B21",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 21st Light Cavalry Brigade / Seydewitz"
+      }
+    ]
+  },
+  {
+    "id": "APT-0219",
+    "commanderId": "PER-0030",
+    "formationId": "GA-B22",
+    "title": "Brigade listing",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 22nd Light Cavalry Brigade / Preysing-Moos"
+      }
+    ]
+  },
+  {
+    "id": "APT-0220",
+    "commanderId": "PER-0196",
+    "formationId": "GA-BC3",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 21st Light Cavalry Brigade / 3rd Bavarian Chevau-Légers / Elbracht"
+      }
+    ]
+  },
+  {
+    "id": "APT-0221",
+    "commanderId": "PER-0197",
+    "formationId": "GA-BC6",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 21st Light Cavalry Brigade / 6th Bavarian Chevau-Légers / Dietz"
+      }
+    ]
+  },
+  {
+    "id": "APT-0222",
+    "commanderId": "PER-0198",
+    "formationId": "GA-BC4",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 22nd Light Cavalry Brigade / 4th Bavarian Chevau-Légers / Seyssel"
+      }
+    ]
+  },
+  {
+    "id": "APT-0223",
+    "commanderId": "PER-0199",
+    "formationId": "GA-BC5",
+    "title": "Commander",
+    "appointmentType": "listed",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-FR-001",
+        "locator": "Grande Armée / IV Corps / Bavarian Cavalry Division / 22nd Light Cavalry Brigade / 5th Bavarian Chevau-Légers / Gaddum"
+      }
+    ]
+  },
+  {
+    "id": "APT-0224",
+    "commanderId": "PER-0147",
+    "formationId": "R-07B2",
+    "title": "Appointed brigade commander",
+    "appointmentType": "appointment-only",
+    "attestedDate": "1812-09-05",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 2nd Brigade / note 70"
+      }
+    ]
+  },
+  {
+    "id": "APT-0225",
+    "commanderId": "PER-0179",
+    "formationId": "R-0736",
+    "title": "Acting commander",
+    "appointmentType": "acting",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 3rd Brigade / 36th Jäger / note 73"
+      }
+    ]
+  },
+  {
+    "id": "APT-0226",
+    "commanderId": "PER-0200",
+    "formationId": "R-07S",
+    "title": "Regimental chef",
+    "appointmentType": "chef",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / VI Infantry Corps / 7th Division / 2nd Brigade / Sofia Infantry / note 71"
+      }
+    ]
+  },
+  {
+    "id": "APT-0227",
+    "commanderId": "PER-0142",
+    "formationId": "R2",
+    "title": "Cuirassier oversight",
+    "appointmentType": "concurrent",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 2nd Western Army / note 136"
+      }
+    ]
+  },
+  {
+    "id": "APT-0228",
+    "commanderId": "PER-0092",
+    "formationId": "R-III",
+    "title": "Replacement corps commander",
+    "appointmentType": "succeeding",
+    "attestedDate": null,
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "Combined Russian armies / 1st Western Army / III Infantry Corps / notes 17–18"
+      }
+    ]
+  },
+  {
+    "id": "APT-0229",
+    "commanderId": "PER-0093",
+    "formationId": "R-III",
+    "title": "Replacement corps commander",
+    "appointmentType": "succeeding",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-OOB-RU-001",
+        "locator": "III Infantry Corps, notes 17 and 23"
+      }
+    ]
+  },
+  {
+    "id": "APT-0230",
+    "commanderId": "PER-0201",
+    "formationId": "GA",
+    "title": "Commandant du grand quartier général impérial",
+    "appointmentType": "listed",
+    "attestedDate": "1812-07-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BIO-015",
+        "locator": "Caulincourt, appointment of 7 July 1812"
+      },
+      {
+        "sourceId": "SRC-BIO-014",
+        "locator": "Russian campaign, headquarters command"
+      }
+    ]
+  },
+  {
+    "id": "APT-0231",
+    "commanderId": "PER-0201",
+    "formationId": "GA-C2",
+    "title": "Commander",
+    "appointmentType": "succeeding",
+    "attestedDate": "1812-09-07",
+    "predecessorAppointmentId": "APT-0016",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-BIO-015",
+        "locator": "Caulincourt, 7 September and 18th Bulletin extract"
+      },
+      {
+        "sourceId": "SRC-BOOK-001",
+        "locator": "pp. 171–172, replacement of Montbrun"
+      },
+      {
+        "sourceId": "SRC-BAT-001",
+        "locator": "7 September, II Reserve Cavalry Corps at the redoubt"
+      }
+    ],
+    "uncertaintyId": "U008"
+  },
+  {
+    "id": "APT-0232",
+    "commanderId": "PER-0202",
+    "formationId": "RU",
+    "title": "Officer, 2nd Engineer Regiment",
+    "appointmentType": "listed",
+    "attestedDate": "1812-09-06",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-019",
+        "locator": "pp. 5–8"
+      }
+    ]
+  },
+  {
+    "id": "APT-0233",
+    "commanderId": "PER-0203",
+    "formationId": "R-VI",
+    "title": "Corps quartermaster",
+    "appointmentType": "listed",
+    "attestedDate": "1812-09-06",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-019",
+        "locator": "pp. 5–7"
+      }
+    ]
+  },
+  {
+    "id": "APT-0234",
+    "commanderId": "PER-0204",
+    "formationId": "RU",
+    "title": "Commander, 1st Jäger Regiment",
+    "appointmentType": "listed",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Borodino section leading to note 39"
+      }
+    ]
+  },
+  {
+    "id": "APT-0235",
+    "commanderId": "PER-0205",
+    "formationId": "RU",
+    "title": "Commander, 1st Battalion, 1st Jäger Regiment",
+    "appointmentType": "listed",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Borodino section and note 39"
+      }
+    ]
+  },
+  {
+    "id": "APT-0236",
+    "commanderId": "PER-0206",
+    "formationId": "RU",
+    "title": "Detachment leader, Guard Naval Crew",
+    "appointmentType": "listed",
+    "attestedDate": "1812-09-06",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Crew detachment and text after note 39"
+      }
+    ]
+  },
+  {
+    "id": "APT-0237",
+    "commanderId": "PER-0207",
+    "formationId": "RU",
+    "title": "Commander, 7th Horse Artillery Company",
+    "appointmentType": "listed",
+    "attestedDate": "1812-09-07",
+    "confidence": "probable",
+    "evidence": [
+      {
+        "sourceId": "SRC-GEO-002",
+        "locator": "Paragraph after note 39"
+      }
+    ]
+  }
+]

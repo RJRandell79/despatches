@@ -1,0 +1,53 @@
+id,name,longitude,latitude,classification,wikidata,sourceId,noteLine,status
+G01,Borodino,35.82111,55.52694,modern settlement,,SRC-NOTE-002,83,note only
+G02,Borodino church,35.81805,55.52729,building candidate,Q4505204,SRC-NOTE-002,84,note only
+G03,Gorki,35.843611,55.531389,conflicting coordinates,Q4144381,SRC-NOTE-002,85,note only
+G04,Semyonovskoye,35.83278,55.50861,multiple coordinates,Q4415998,SRC-NOTE-002,86,note only
+G05,Utitsa,35.83056,55.48611,modern settlement,Q15617489,SRC-NOTE-002,87,note only
+G06,Shevardino,35.79667,55.50694,modern settlement,,SRC-NOTE-002,88,note only
+G07,Doronino,35.78611,55.49583,modern settlement,,SRC-NOTE-002,89,note only
+G08,Fomkino,35.76806,55.50694,modern settlement,,SRC-NOTE-002,90,note only
+G09,Valuyevo,35.77083,55.52222,moved,,SRC-NOTE-002,91,note only
+G10,Knyazkovo manor,35.85928,55.52283,manor proxy,Q123036603,SRC-NOTE-002,92,note only
+G10b,Knyazkovo pond,35.8578,55.52304,pond proxy,Q123036604,SRC-NOTE-002,92,note only
+G11,Psarevo,35.88056,55.5125,modern settlement,,SRC-NOTE-002,93,note only
+G12,Tatarinovo,35.89028,55.51944,moved,,SRC-NOTE-002,94,note only
+G13,Maslovo,,,vanished,,SRC-NOTE-002,95,unlocated
+G14,Novoye Selo,35.84444,55.54444,modern settlement,,SRC-NOTE-002,96,note only
+G15,Staroye Selo,35.85278,55.5625,modern settlement,,SRC-NOTE-002,97,note only
+G16,Bezzubovo,35.8079611,55.545775,modern settlement,,SRC-NOTE-002,98,note only
+G17,Aleksinki,,,vanished,,SRC-NOTE-002,99,unlocated
+G18,Ratovo,,,vanished,,SRC-NOTE-002,100,unlocated
+G19,Kolotsky monastery,35.66222,55.50056,building candidate,,SRC-NOTE-002,101,note only
+G20,Mozhaysk,36.03333,55.5,coarse point,,SRC-NOTE-002,102,note only
+G21,Yelnya,35.77083,55.47083,modern settlement,,SRC-NOTE-002,103,note only
+G22,Raevsky battery,35.82747,55.51869,work site,Q123036583,SRC-NOTE-002,104,note only
+G23,"Bagration flèches (N, middle, S)",35.82745,55.50532,group only,Q123036629,SRC-NOTE-002,105,note only
+G24,Shevardino redoubt,35.79654,55.49953,restored site,Q123036667,SRC-NOTE-002,106,note only
+G25,Russian and French infantry retrenchments near Shevardino,35.80351,55.5033,group only,Q123036665,SRC-NOTE-002,107,note only
+G26,Gorki batteries (lower and upper),35.83189,55.53043,group only,Q123036601,SRC-NOTE-002,108,note only
+G27,Veselitsky battery (three-gun work),35.83013,55.52064,unmatched battery,Q123036577,SRC-NOTE-002,109,note only
+G28,Beauharnais's batteries by Borodino,35.80576,55.52999,group only,Q123036592,SRC-NOTE-002,110,note only
+G29,Maslovo flèches,35.89122,55.54522,group only,Q123036597,SRC-NOTE-002,111,note only
+G30,"Krivushino (Криушинский) redoubt, site",35.91381,55.53861,unmatched work,Q123036612,SRC-NOTE-002,112,note only
+G31,Utitsa kurgan,35.85271,55.48958,terrain,Q123036659,SRC-NOTE-002,113,note only
+G32,Utitsa flèche,,,unlocated,,SRC-NOTE-002,114,unlocated
+G33,Crossing place of Caulaincourt's and Grouchy's cavalry,35.82011,55.51303,stream unassigned,Q123036611,SRC-NOTE-002,115,note only
+G34,Fomkino mill-dam remains,35.76226,55.50503,dam date unknown,Q123036662,SRC-NOTE-002,116,note only
+G35,"Olenin and Tatishchev, ""hill between the Ognik and Putyatinsky streams""",35.8365,55.51775,graves,Q123036676,SRC-NOTE-002,117,note only
+G36,"Kutuzov obelisk, Gorki",35.842751,55.531239,monument,Q123036600,SRC-NOTE-002,118,note only
+G37,"""Place of Kutuzov's command post"", Gorki",35.84151,55.52389,attributed site,Q123036608,SRC-NOTE-002,119,note only
+G38,"""Aux morts de la Grande Armée""",35.79988,55.50017,monument,Q123036664,SRC-NOTE-002,120,note only
+G39,Spaso-Borodinsky monastery,35.82927,55.50431,later building,Q4430814,SRC-NOTE-002,121,note only
+G40,Borodino museum,35.82139,55.51917,later building,,SRC-NOTE-002,122,note only
+G41,Mozhaysk reservoir (article point),35.8372,55.5861,modern water,,SRC-NOTE-002,123,note only
+G42,Borodino railway settlement,35.85583,55.495,later settlement,,SRC-NOTE-002,83,note only
+G43,Borodino station,35.86333,55.49583,railway,,SRC-NOTE-002,83,note only
+G44,Gorki alternate,35.92778,55.53194,conflicting coordinates,,SRC-NOTE-002,85,note only
+G45,Staroye Selo church,35.856263,55.563994,building candidate,,SRC-NOTE-002,69,note only
+G46,Semyonovskoye alternate,35.831111,55.508056,multiple coordinates,Q4415998,SRC-NOTE-002,86,note only
+G47,Raevsky right face breach,,,inferred collapse area,,SRC-NOTE-003,119,unlocated
+G48,Order of the Reunion find,,,local find plan only,,SRC-NOTE-003,120,unlocated
+G49,Ognik,,,course unresolved,,SRC-NOTE-003,121,unlocated
+G50,Kamenka ravine,,,relative position,,SRC-NOTE-003,122,unlocated
+G51,Semyonovsky stream and Kolocha confluence,,,historical channel unresolved,,SRC-NOTE-003,123,unlocated
