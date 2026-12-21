@@ -9,6 +9,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / "research/geography"))
+from targets import targets
 from pressat import PLACES, forward, metric
 from registration import DATA, read
 
@@ -68,13 +69,14 @@ def snapshot():
         for p in ring:
             z = forward(*p)
             outlines[-1].append([z.real,z.imag])
-    return dict(points=points, checks=checks, models=models, outlines=outlines, sha=SHA)
+    return dict(targets=targets(), points=points, checks=checks, models=models, outlines=outlines, sha=SHA)
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--write", action="store_true")
     parser.add_argument("--private", type=Path, metavar="WEBP")
+    parser.add_argument("--plates", type=Path, metavar="RUSSIAN_PDF")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     bundle = "const survey = "+json.dumps(snapshot(),ensure_ascii=False,indent=2)+";\n"
@@ -83,12 +85,23 @@ def main():
         dest.write_text(bundle,encoding="utf8")
     elif dest.read_text(encoding="utf8") != bundle:
         raise SystemExit("Stale survey.js, regenerate with --write")
-    if args.private or args.output:
+    if args.private or args.output or args.plates:
         if not args.private or not args.output or args.output.resolve().is_relative_to(ROOT):
             parser.error("Supply --private WEBP and a new --output outside the repository")
         raw = args.private.read_bytes()
         if hashlib.sha256(raw).hexdigest() != SHA:
             parser.error("Expected unmodified IMG_5901.webp")
+        if args.plates:
+            import pymupdf
+            if hashlib.sha256(args.plates.read_bytes()).hexdigest() != "0ff3c7602541462ea1e003d28ad16e19a9d4b283a073a9f370c20685c1a5411e":
+                parser.error("Unexpected Russian edition")
+            regions = json.loads((DATA/"pressat-regions.json").read_text())
+            with pymupdf.open(args.plates) as doc:
+                for item in regions.values():
+                    crop = doc.extract_image(item["xref"])
+                    assert (crop["width"], crop["height"]) == (item["width"], item["height"])
+                    item["url"] = "data:image/jpeg;base64," + base64.b64encode(crop["image"]).decode()
+            bundle += "survey.plates=" + json.dumps(regions) + ";"
         html = (HERE/"index.html").read_text(encoding="utf8")
         html = html.replace('<link rel="stylesheet" href="atlas.css">',"<style>"+(HERE/"atlas.css").read_text()+"</style>")
         html = html.replace('<script src="survey.js"></script>',"<script>"+bundle+"survey.image='data:image/webp;base64,"+base64.b64encode(raw).decode()+"';</script>")

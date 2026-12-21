@@ -1,0 +1,10 @@
+id,name,longitude,latitude,compare,note
+T01,Borodino church,35.8234,55.5293,G02,Check the bell tower base against the church footprint. The village core cannot identify a ray.
+T02,Shevardino redoubt,35.7963,55.4993,G24,Distinguish the restored enclosure from the monument and the observation station.
+T03,Gorki village,35.8440,55.5310,G03,Distinguish the village from the upper battery and the later obelisk.
+T04,Gorki hollow,35.845,55.535,GH,Look for a 60 m depression with a southern brow. GH marks canopy only.
+T05,Utitsa east,35.853,55.489,G31,Check both high points and the intervening saddle. G31 marks the whole hill.
+T06,Utitsa west,35.848,55.488,G31,Test the western crest independently of any tree line. G31 marks the whole hill.
+T07,Yelnya bank,35.788,55.479,G21,Look for a corner with surviving relief. G21 is a village locator.
+T08,Shevardino bank,35.795,55.497,G06,Separate park banks from ditches and tracks. G06 is a village locator.
+T09,Psarevo bank,35.855,55.512,G11,Check field divisions against pre-battle parcels. G11 is a village locator.

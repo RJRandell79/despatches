@@ -26,6 +26,7 @@
 <button id="info" aria-label="Guide and sources">i</button>
 </header>
 <div id="notice" role="status" hidden></div>
+<div id="review" hidden></div>
 <main>
 <div id="maps"></div>
 <div id="tools" aria-label="Map controls">
@@ -56,7 +57,11 @@
 <dialog id="layersDialog">
 <form method="dialog"><button aria-label="Close">×</button></form>
 <h2>Map layers</h2>
-<p>Settings apply to both views.</p>
+<label>Search centre <select id="targetList"><option value="">Off</option></select></label>
+<p id="targetNote">Blue crosses mark proposed search centres only. Choose one to centre both views.</p>
+<label id="plateRow" hidden>Detail plate <select id="plateList"><option value="">Off</option></select></label>
+<p id="plateNote" hidden>Russian edition · image match only. Blue frames show the extent of each crop.</p>
+<button id="locate">Show on both maps</button>
 <label><input id="vectors" type="checkbox" checked>Residual arrows</label>
 <label>Vector length <select id="factor"><option value="1">True scale</option><option value="2">2 ×</option><option value="5">5 ×</option></select></label>
 <label><input id="labels" type="checkbox" checked>Place names</label>

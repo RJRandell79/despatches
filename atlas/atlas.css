@@ -574,3 +574,12 @@ dialog a {
     font-size: 10px;
   }
 }
+#layersDialog [hidden] { display: none; }
+#layersDialog select { max-width: 60%; }
+#review {
+  text-align: center;
+  font-size: 12px;
+  padding: 6px;
+  color: #183b58;
+  background: #e4edf2;
+}

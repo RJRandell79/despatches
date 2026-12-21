@@ -31,3 +31,13 @@ python3 -B atlas/build.py --private ../IMG_5901.webp --output ../Borodino-Atlas.
 ```
 
 Verification on 21 December 2026 passed at 1380 × 860 and 393 × 852 in Chromium with the supplied plan, including touch selection, role changes, opacity, linkage, layer controls, rejection of a mismatched file and no HTTP requests. Also passed research/check.py and the geography scripts toll, compare, raevsky, survey, pressat, pressat-editions, pressat-area, pressat-network and geodetic. Physical iOS Safari remains untested.
+
+## Regional review
+
+Open **Layers**, choose a search centre and press **Show on both maps**. The blue cross is the proposed location. The blue ring is a comparison proxy. Their separation never enters the residual statistics. The bottom panel continues to describe a historical observation. See the [coordinate audit and match diagnostics](../research/geography/regional-review.md).
+
+The optional private build with PyMuPDF adds six JPEG detail plates from the supplied Russian edition. Choose **Detail plate** in Layers. With both options set the search centre takes navigation priority. Set the search centre to Off to frame the whole plate. The blue border marks a reproduction crop, independent of the repair warning windows. Keep the HTML private.
+
+```sh
+python3 -B atlas/build.py --private ../IMG_5901.webp --plates ../istor*.pdf --output ../Borodino-Regional-Atlas.html
+```

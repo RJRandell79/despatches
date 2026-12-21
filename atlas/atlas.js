@@ -90,11 +90,77 @@ function requestDraw() {
   queued = true;
   requestAnimationFrame(() => {
     queued = false;
-    for (const v of views) draw(v);
+    for (const v of views) { draw(v); markSearch(v,v.canvas.getContext("2d")); }
     const [x, y] = active.center;
     $("position").textContent = "Centre  ·  E " + signed(x) + "   N " + signed(y) + " m";
   });
 }
+const plateNames = {52:"Gorki",53:"Doronino",54:"Utitsa",55:"Semyonovsky stream",58:"Kolocha",68:"Field boundaries"};
+const plates = survey.plates || {};
+for (const [id, plate] of Object.entries(plates)) {
+  $("plateList").add(new Option(id + " · " + plateNames[id], id));
+  plate.image = new Image();
+  plate.image.onload = requestDraw;
+  plate.image.src = plate.url;
+  $("plateRow").hidden = $("plateNote").hidden = false;
+}
+for (const t of survey.targets) $("targetList").add(new Option(t.name, t.id));
+const target = () => survey.targets.find(t => t.id === $("targetList").value);
+const detail = () => plates[$("plateList").value];
+
+function updateReview() {
+  const t = target(), id = $("plateList").value;
+  $("targetNote").textContent = t
+    ? t.latitude+"° N, "+t.longitude+"° E. "+t.note
+    : "Blue crosses mark proposed search centres only. Choose one to centre both views.";
+  const line = [];
+  if (t) line.push("Search only · "+t.name+" (+) · "+t.distance+" m from "+t.reference+" ("+t.compare+", ring)");
+  if (id) line.push("Fig. "+id+" · "+plateNames[id]+" · image match");
+  $("review").textContent = line.join(" / ");
+  $("review").hidden = !line.length;
+  requestDraw();
+}
+$("targetList").onchange = $("plateList").onchange = updateReview;
+$("locate").onclick = () => {
+  $("layersDialog").close();
+  const t = target(), p = detail();
+  if (!t && !p) return;
+  const v = views[0];
+  let centre, extent;
+  if (t) {
+    centre = t.ground.map((n,i) => (n+t.proxy[i])/2);
+    extent = Math.max(600, t.distance*1.7);
+  } else {
+    const [[a,b,x],[c,d,y]] = p.similarity.matrix;
+    centre = predict(v.model,[x+(a*p.width+b*p.height)/2,y+(c*p.width+d*p.height)/2]);
+    extent = Math.hypot(a,c)*Math.max(p.width,p.height)*distance(v.model.a)*1.35;
+  }
+  // Keep the inspector on a historical observation, never on a search coordinate.
+  const reference = t?.compare ?? ({52:"G03",53:points.FR03.ref,54:"G31",55:points.FR07.ref,68:"G31"})[$("plateList").value];
+  const related = names.find(k => points[k].ref === reference);
+  if (related) inspect(related);
+  for (const pane of views) {
+    pane.center = centre.slice();
+    pane.scale = Math.min(pane.w,pane.h)/extent;
+  }
+  requestDraw();
+};
+
+function markSearch(v,c) {
+  const t = target();
+  if (!t) return;
+  const [x,y] = screen(v,t.ground);
+  const [u,w] = screen(v,t.proxy);
+  c.save();
+  c.beginPath();
+  c.arc(u,w,17,0,Math.PI*2);
+  c.moveTo(x-13,y); c.lineTo(x+13,y);
+  c.moveTo(x,y-13); c.lineTo(x,y+13);
+  c.strokeStyle = "#fffcf0"; c.lineWidth = 5; c.stroke();
+  c.strokeStyle = "#134977"; c.lineWidth = 2.5; c.stroke();
+  c.restore();
+}
+
 const masks = [
   [697, 637, 173, 137],
   [510, 550, 185, 225],
@@ -112,6 +178,18 @@ function base(v, c) {
   c.transform(a, -b, b, a, x, y);
   c.globalAlpha = v.alpha;
   if (image) c.drawImage(image, 0, 0);
+  const plate = detail();
+  if (plate?.image.naturalWidth) {
+    const [[r,s,u],[t,w,z]] = plate.similarity.matrix;
+    c.save();
+    c.transform(r,t,s,w,u,z);
+    c.clearRect(0,0,plate.width,plate.height);
+    c.drawImage(plate.image,0,0);
+    c.strokeStyle = "#134977";
+    c.lineWidth = 1.5 / (Math.hypot(a,b)*Math.hypot(r,t));
+    c.strokeRect(0,0,plate.width,plate.height);
+    c.restore();
+  }
   c.strokeStyle = "#77603c";
   c.lineWidth = 1 / Math.hypot(a, b);
   c.strokeRect(0, 0, 1373, 1536);

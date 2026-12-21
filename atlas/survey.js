@@ -1,4 +1,168 @@
 const survey = {
+  "targets": [
+    {
+      "id": "T01",
+      "name": "Borodino church",
+      "longitude": "35.8234",
+      "latitude": "55.5293",
+      "compare": "G02",
+      "note": "Check the bell tower base against the church footprint. The village core cannot identify a ray.",
+      "ground": [
+        214.70645015716997,
+        1035.4036427087758
+      ],
+      "proxy": [
+        -123.14674264550082,
+        811.6203323616232
+      ],
+      "distance": 405,
+      "reference": "Borodino church"
+    },
+    {
+      "id": "T02",
+      "name": "Shevardino redoubt",
+      "longitude": "35.7963",
+      "latitude": "55.4993",
+      "compare": "G24",
+      "note": "Distinguish the restored enclosure from the monument and the observation station.",
+      "ground": [
+        -1497.769030740131,
+        -2304.335407996263
+      ],
+      "proxy": [
+        -1482.5931086295107,
+        -2278.734033602223
+      ],
+      "distance": 30,
+      "reference": "Shevardino redoubt"
+    },
+    {
+      "id": "T03",
+      "name": "Gorki village",
+      "longitude": "35.8440",
+      "latitude": "55.5310",
+      "compare": "G03",
+      "note": "Distinguish the village from the upper battery and the later obelisk.",
+      "ground": [
+        1515.509555252859,
+        1224.9265929457222
+      ],
+      "proxy": [
+        1490.930959102087,
+        1268.226823438202
+      ],
+      "distance": 50,
+      "reference": "Gorki"
+    },
+    {
+      "id": "T04",
+      "name": "Gorki hollow",
+      "longitude": "35.845",
+      "latitude": "55.535",
+      "compare": "GH",
+      "note": "Look for a 60 m depression with a southern brow. GH marks canopy only.",
+      "ground": [
+        1578.4955903367027,
+        1670.2820801191904
+      ],
+      "proxy": [
+        1645.4222348064502,
+        1506.0899798068895
+      ],
+      "distance": 177,
+      "reference": "Gorki canopy"
+    },
+    {
+      "id": "T05",
+      "name": "Utitsa east",
+      "longitude": "35.853",
+      "latitude": "55.489",
+      "compare": "G31",
+      "note": "Check both high points and the intervening saddle. G31 marks the whole hill.",
+      "ground": [
+        2086.0454700540477,
+        -3450.8214006086805
+      ],
+      "proxy": [
+        2067.6831758775625,
+        -3386.2572131363045
+      ],
+      "distance": 67,
+      "reference": "Utitsa kurgan"
+    },
+    {
+      "id": "T06",
+      "name": "Utitsa west",
+      "longitude": "35.848",
+      "latitude": "55.488",
+      "compare": "G31",
+      "note": "Test the western crest independently of any tree line. G31 marks the whole hill.",
+      "ground": [
+        1770.0228311721476,
+        -3562.292567827944
+      ],
+      "proxy": [
+        2067.6831758775625,
+        -3386.2572131363045
+      ],
+      "distance": 346,
+      "reference": "Utitsa kurgan"
+    },
+    {
+      "id": "T07",
+      "name": "Yelnya bank",
+      "longitude": "35.788",
+      "latitude": "55.479",
+      "compare": "G21",
+      "note": "Look for a corner with surviving relief. G21 is a village locator.",
+      "ground": [
+        -2023.3443905578895,
+        -4564.175020379267
+      ],
+      "proxy": [
+        -3109.6381893172347,
+        -5473.125502185784
+      ],
+      "distance": 1416,
+      "reference": "Yelnya"
+    },
+    {
+      "id": "T08",
+      "name": "Shevardino bank",
+      "longitude": "35.795",
+      "latitude": "55.497",
+      "compare": "G06",
+      "note": "Separate park banks from ditches and tracks. G06 is a village locator.",
+      "ground": [
+        -1580.0172196716019,
+        -2560.371768504553
+      ],
+      "proxy": [
+        -1474.1006779527504,
+        -1453.7610229138056
+      ],
+      "distance": 1112,
+      "reference": "Shevardino"
+    },
+    {
+      "id": "T09",
+      "name": "Psarevo bank",
+      "longitude": "35.855",
+      "latitude": "55.512",
+      "compare": "G11",
+      "note": "Check field divisions against pre-battle parcels. G11 is a village locator.",
+      "ground": [
+        2211.1832402200107,
+        -890.1073130212175
+      ],
+      "proxy": [
+        3825.9299514172335,
+        -833.3308588186113
+      ],
+      "distance": 1616,
+      "reference": "Psarevo"
+    }
+  ],
   "points": {
     "FR01": {
       "name": "Borodino church",

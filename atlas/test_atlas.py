@@ -31,6 +31,11 @@ with sync_playwright() as p:
         page.select_option("#factor", "5")
         page.check("#damage")
         page.check("#modern")
+        assert page.locator("#targetList option").count() == 10
+        page.select_option("#targetList", "T04")
+        assert "177 m" in page.inner_text("#review")
+        assert page.evaluate("survey.targets.every(t => !points[t.id] && !checks.includes(t.id))")
+        page.select_option("#targetList", "")
         page.click("#layersDialog button")
         assert page.inner_text("#scaleNote") == "5× arrows"
         page.wait_for_function("views[1].hits[0].dy > 0")

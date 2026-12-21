@@ -2,6 +2,8 @@
 
 Start with [historical map alignment](alignment.md), then follow the [Kolocha crossings](crossings/README.md) and the [extent of the fieldworks](fortifications/README.md). These studies cover U004–U006 and U022. All dates use the Gregorian calendar unless stated otherwise.
 
+[Regional plates and nine proposed search centres](regional-review.md)
+
 [Compare Pressat alignments in the atlas](../../atlas/README.md) · Milestone 2.2
 
 ![Reference locations and flèche spacing](references.svg)
