@@ -10,6 +10,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / "research/geography"))
 from targets import targets
+from drainage import observations, plates
 from pressat import PLACES, forward, metric
 from registration import DATA, read
 
@@ -69,7 +70,7 @@ def snapshot():
         for p in ring:
             z = forward(*p)
             outlines[-1].append([z.real,z.imag])
-    return dict(targets=targets(), points=points, checks=checks, models=models, outlines=outlines, sha=SHA)
+    return dict(drainage=observations(), targets=targets(), points=points, checks=checks, models=models, outlines=outlines, sha=SHA)
 
 
 def main():
@@ -96,6 +97,7 @@ def main():
             if hashlib.sha256(args.plates.read_bytes()).hexdigest() != "0ff3c7602541462ea1e003d28ad16e19a9d4b283a073a9f370c20685c1a5411e":
                 parser.error("Unexpected Russian edition")
             regions = json.loads((DATA/"pressat-regions.json").read_text())
+            regions.update(plates())
             with pymupdf.open(args.plates) as doc:
                 for item in regions.values():
                     crop = doc.extract_image(item["xref"])

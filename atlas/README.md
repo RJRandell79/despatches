@@ -41,3 +41,7 @@ The optional private build with PyMuPDF adds six JPEG detail plates from the sup
 ```sh
 python3 -B atlas/build.py --private ../IMG_5901.webp --plates ../istor*.pdf --output ../Borodino-Regional-Atlas.html
 ```
+
+## Drainage review
+
+Select D01–D16 in the point menu or choose **Layers → Drainage pick → Show on both maps**. The violet ring follows the same native observation through each fit. The panel shows predicted local metres. The separation between fits is independent of arrow magnification. Choose a control to return to residuals. The optional private plate build now contains eleven figures. Keep a pick active and switch to figure 100 to inspect damage at that location. [Evidence, measurements and replay](../research/geography/drainage.md).

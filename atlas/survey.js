@@ -1,4 +1,214 @@
 const survey = {
+  "drainage": [
+    {
+      "id": "D01",
+      "figure": "55",
+      "x": "420",
+      "y": "506",
+      "site": "Kamenka",
+      "confidence": "possible",
+      "description": "Southern valley meets lower gorge across damaged fold. Centre obscured",
+      "xy": [
+        755.845,
+        766.365
+      ]
+    },
+    {
+      "id": "D02",
+      "figure": "55",
+      "x": "429",
+      "y": "430",
+      "site": "Side gully",
+      "confidence": "possible",
+      "description": "Alternate fork east of the damaged junction",
+      "xy": [
+        758.465,
+        744.365
+      ]
+    },
+    {
+      "id": "D03",
+      "figure": "55",
+      "x": "94",
+      "y": "641",
+      "site": "Semyonovsky",
+      "confidence": "possible",
+      "description": "Wooded outlet at eastward channel bend near cross",
+      "xy": [
+        661.442,
+        805.385
+      ]
+    },
+    {
+      "id": "D04",
+      "figure": "63",
+      "x": "792",
+      "y": "169",
+      "site": "Semyonovsky",
+      "confidence": "possible",
+      "description": "Valley exit under crossing annotation",
+      "xy": [
+        661.651,
+        805.918
+      ]
+    },
+    {
+      "id": "D05",
+      "figure": "63",
+      "x": "873",
+      "y": "120",
+      "site": "Voinka",
+      "confidence": "possible",
+      "description": "Opposite valley at crossing ring. Dam and channel ambiguous",
+      "xy": [
+        618.377,
+        770.547
+      ]
+    },
+    {
+      "id": "D06",
+      "figure": "63",
+      "x": "887",
+      "y": "134",
+      "site": "Stonets",
+      "confidence": "possible",
+      "description": "Western end of channel by mill split",
+      "xy": [
+        623.397,
+        759.991
+      ]
+    },
+    {
+      "id": "D07",
+      "figure": "59",
+      "x": "99",
+      "y": "400",
+      "site": "Stonets",
+      "confidence": "possible",
+      "description": "Western tip of low triangular ground by split channel",
+      "xy": [
+        620.808,
+        759.481
+      ]
+    },
+    {
+      "id": "D08",
+      "figure": "59",
+      "x": "166",
+      "y": "399",
+      "site": "Mill channel",
+      "confidence": "possible",
+      "description": "Alternative eastern channel junction",
+      "xy": [
+        620.556,
+        742.488
+      ]
+    },
+    {
+      "id": "D09",
+      "figure": "63",
+      "x": "921",
+      "y": "154",
+      "site": "Ognik",
+      "confidence": "possible",
+      "description": "Dry incision entering Stonets corridor",
+      "xy": [
+        627.801,
+        737.122
+      ]
+    },
+    {
+      "id": "D10",
+      "figure": "59",
+      "x": "191",
+      "y": "409",
+      "site": "Ognik",
+      "confidence": "possible",
+      "description": "Incision entering from southeast by divided channel",
+      "xy": [
+        623.093,
+        736.148
+      ]
+    },
+    {
+      "id": "D11",
+      "figure": "55",
+      "x": "121",
+      "y": "256",
+      "site": "Ognik work",
+      "confidence": "possible",
+      "description": "Cross-valley dark stroke by 7. Feature context only",
+      "xy": [
+        669.332,
+        693.933
+      ]
+    },
+    {
+      "id": "D12",
+      "figure": "59",
+      "x": "680",
+      "y": "171",
+      "site": "Stonets bend",
+      "confidence": "possible",
+      "description": "Confined dogleg south of road east of work 10",
+      "xy": [
+        562.743,
+        612.118
+      ]
+    },
+    {
+      "id": "D13",
+      "figure": "59",
+      "x": "1196",
+      "y": "170",
+      "site": "Stonets return",
+      "confidence": "possible",
+      "description": "Tight eastern return from main bend",
+      "xy": [
+        562.503,
+        481.246
+      ]
+    },
+    {
+      "id": "D14",
+      "figure": "51",
+      "x": "422",
+      "y": "747",
+      "site": "Cirque",
+      "confidence": "possible",
+      "description": "Steep bank beside village in main panel. Inset excluded",
+      "xy": [
+        828.955,
+        675.492
+      ]
+    },
+    {
+      "id": "D15",
+      "figure": "55",
+      "x": "669",
+      "y": "180",
+      "site": "Cirque",
+      "confidence": "possible",
+      "description": "Steep notch beside village track",
+      "xy": [
+        827.992,
+        672.036
+      ]
+    },
+    {
+      "id": "D16",
+      "figure": "55",
+      "x": "547",
+      "y": "276",
+      "site": "Ray break",
+      "confidence": "possible",
+      "description": "Gap between upper red line segments near diagonal disruption",
+      "xy": [
+        792.655,
+        699.804
+      ]
+    }
+  ],
   "targets": [
     {
       "id": "T01",

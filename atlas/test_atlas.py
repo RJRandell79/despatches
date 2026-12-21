@@ -31,8 +31,13 @@ with sync_playwright() as p:
         page.select_option("#factor", "5")
         page.check("#damage")
         page.check("#modern")
+        assert page.locator("#drainList option").count() == 17
+        page.select_option("#drainList", "D01")
+        assert "no ground fix" in page.inner_text("#review")
+        assert page.evaluate("survey.drainage.every(d => !points[d.id] && !checks.includes(d.id))")
         assert page.locator("#targetList option").count() == 10
         page.select_option("#targetList", "T04")
+        assert page.input_value("#drainList") == ""
         assert "177 m" in page.inner_text("#review")
         assert page.evaluate("survey.targets.every(t => !points[t.id] && !checks.includes(t.id))")
         page.select_option("#targetList", "")

@@ -47,13 +47,16 @@ def compare(src, dst):
     return result
 
 
-pdf, webp = map(Path, sys.argv[1:])
+pdf, webp = map(Path, sys.argv[1:3])
 assert hashlib.sha256(pdf.read_bytes()).hexdigest() == "0ff3c7602541462ea1e003d28ad16e19a9d4b283a073a9f370c20685c1a5411e"
 assert hashlib.sha256(webp.read_bytes()).hexdigest() == "d0951381417502232331d95d1cf04495809d99f0b9304ce349cc2a0338ae4915"
 target = features(webp.read_bytes())
 results = {}
+objects = [(52,241), (53,244), (54,247), (55,250), (58,259), (68,292)]
+if sys.argv[3:] == ["--drainage"]:
+    objects = [(51,240), (59,262), (63,273), (100,409), (145,555), (146,558)]
 with pymupdf.open(pdf) as doc:
-    for fig, obj in [(52,241), (53,244), (54,247), (55,250), (58,259), (68,292)]:
+    for fig, obj in objects:
         item = doc.extract_image(obj)
         assert item['ext'] == 'jpeg'
         results[fig] = dict(xref=obj, width=item['width'], height=item['height'],

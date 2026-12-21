@@ -56,6 +56,10 @@ function overview(full = false) {
   requestDraw();
 }
 function inspect(k, focus = false) {
+  if (drainagePick()) {
+    $("drainList").value = "";
+    updateReview();
+  }
   selected = k;
   $("points").value = k;
   const p = points[k];
@@ -95,7 +99,11 @@ function requestDraw() {
     $("position").textContent = "Centre  ·  E " + signed(x) + "   N " + signed(y) + " m";
   });
 }
-const plateNames = {52:"Gorki",53:"Doronino",54:"Utitsa",55:"Semyonovsky stream",58:"Kolocha",68:"Field boundaries"};
+const drainagePick = () => survey.drainage.find(p => p.id === $("drainList").value);
+for (const p of survey.drainage) {
+  $("drainList").add(new Option(p.id+" · "+p.site+" · "+p.figure,p.id));
+}
+const plateNames = {51:"Cirque",59:"Stonets",63:"River mouths",100:"Sheet damage",146:"Registration mesh",52:"Gorki",53:"Doronino",54:"Utitsa",55:"Semyonovsky stream",58:"Kolocha",68:"Field boundaries"};
 const plates = survey.plates || {};
 for (const [id, plate] of Object.entries(plates)) {
   $("plateList").add(new Option(id + " · " + plateNames[id], id));
@@ -114,20 +122,54 @@ function updateReview() {
     ? t.latitude+"° N, "+t.longitude+"° E. "+t.note
     : "Blue crosses mark proposed search centres only. Choose one to centre both views.";
   const line = [];
+  const d = drainagePick();
+  $("drainNote").hidden = !d;
+  if (d) {
+    const spread = distance(minus(...views.map(v => predict(v.model,d.xy))));
+    $("drainNote").textContent = d.description+". Fig. "+d.figure+" ("+d.x+", "+d.y+"). Violet rings follow the fits. Distances between fits measure model disagreement only.";
+    line.push(d.id+" · "+d.site+" · "+spread.toFixed(1)+" m between fits · no ground fix");
+  }
   if (t) line.push("Search only · "+t.name+" (+) · "+t.distance+" m from "+t.reference+" ("+t.compare+", ring)");
   if (id) line.push("Fig. "+id+" · "+plateNames[id]+" · image match");
+  if (d) {
+    $("points").value = d.id;
+    $("tag").textContent = d.id+" / possible";
+    $("coord").textContent = "Fig. "+d.figure+" · "+d.x+", "+d.y+" px";
+    for (const pane of views) {
+      const [east,north] = predict(pane.model,d.xy);
+      $("stats"+pane.letter).innerHTML = "<strong>"+pane.letter+"</strong>Projection"+
+        "<small>E "+signed(east)+" m</small><small>N "+signed(north)+" m</small>";
+    }
+  } else inspect(selected);
   $("review").textContent = line.join(" / ");
   $("review").hidden = !line.length;
   requestDraw();
 }
-$("targetList").onchange = $("plateList").onchange = updateReview;
+$("drainList").onchange = () => {
+  const d = drainagePick();
+  if (d) {
+    $("targetList").value = "";
+    if (plates[d.figure]) $("plateList").value = d.figure;
+  }
+  updateReview();
+};
+$("targetList").onchange = () => {
+  if (target()) $("drainList").value = "";
+  updateReview();
+};
+$("plateList").onchange = updateReview;
 $("locate").onclick = () => {
-  $("layersDialog").close();
+  if ($("layersDialog").open) $("layersDialog").close();
   const t = target(), p = detail();
-  if (!t && !p) return;
+  const d = drainagePick();
+  if (!t && !p && !d) return;
   const v = views[0];
   let centre, extent;
-  if (t) {
+  if (d) {
+    const [a,b] = views.map(pane => predict(pane.model,d.xy));
+    centre = a.map((n,i) => (n+b[i])/2);
+    extent = Math.max(850, distance(minus(a,b))*2);
+  } else if (t) {
     centre = t.ground.map((n,i) => (n+t.proxy[i])/2);
     extent = Math.max(600, t.distance*1.7);
   } else {
@@ -138,7 +180,7 @@ $("locate").onclick = () => {
   // Keep the inspector on a historical observation, never on a search coordinate.
   const reference = t?.compare ?? ({52:"G03",53:points.FR03.ref,54:"G31",55:points.FR07.ref,68:"G31"})[$("plateList").value];
   const related = names.find(k => points[k].ref === reference);
-  if (related) inspect(related);
+  if (related && !d) inspect(related);
   for (const pane of views) {
     pane.center = centre.slice();
     pane.scale = Math.min(pane.w,pane.h)/extent;
@@ -147,6 +189,17 @@ $("locate").onclick = () => {
 };
 
 function markSearch(v,c) {
+  const d = drainagePick();
+  if (d) {
+    const [x,y] = screen(v,predict(v.model,d.xy));
+    c.save();
+    c.beginPath();
+    c.arc(x,y,12,0,Math.PI*2);
+    c.lineWidth = 5; c.strokeStyle = "#fffdf4"; c.stroke();
+    c.lineWidth = 2.5; c.strokeStyle = "#652465"; c.stroke();
+    c.fillStyle = "#652465"; c.fillRect(x-1.5,y-1.5,3,3);
+    c.restore();
+  }
   const t = target();
   if (!t) return;
   const [x,y] = screen(v,t.ground);
@@ -483,8 +536,8 @@ function pane(letter, initial) {
   title();
   select.onchange = () => {
     title();
+    updateReview();
     active = v;
-    inspect(selected);
   };
   slider.oninput = () => {
     v.alpha = slider.value / 100;
@@ -515,8 +568,14 @@ function size() {
 }
 for (const v of views) new ResizeObserver(size).observe(v.canvas);
 for (const k of names) $("points").add(new Option(points[k].name + " · " + k, k));
-$("points").onchange = (e) => inspect(e.target.value, true);
-$("focus").onclick = () => inspect(selected, true);
+for (const d of survey.drainage) $("points").add(new Option(d.site+" · "+d.id, d.id));
+$("points").onchange = (e) => {
+  if (points[e.target.value]) return inspect(e.target.value,true);
+  $("drainList").value = e.target.value;
+  $("drainList").onchange();
+  $("locate").click();
+};
+$("focus").onclick = () => drainagePick() ? $("locate").click() : inspect(selected, true);
 $("reset").onclick = () => overview(true);
 $("linked").onclick = () => {
   $("linked").setAttribute("aria-pressed", String(!linked()));
@@ -536,6 +595,15 @@ $("layersDialog").onchange = () => {
 $("info").onclick = () => $("guide").showModal();
 $("research").href = research + "geodetic.md";
 $("details").onclick = () => {
+  const d = drainagePick();
+  if (d) {
+    $("evidence").innerHTML = "<h2>"+d.site+"</h2><p>"+d.description+
+      ".</p><p>"+d.id+" · Fig. "+d.figure+" ("+d.x+", "+d.y+") · WebP ("+d.xy.join(", ")+
+      ")</p><p>Violet rings show where each fit places this drawing detail. Local east and north are predicted metres from the atlas origin. No independent ground fix or residual is available.</p>"+
+      '<a target="_blank" rel="noopener" href="'+research+'drainage.md">Source audit</a>';
+    $("detailDialog").showModal();
+    return;
+  }
   const p = points[selected];
   $("evidence").innerHTML =
     "<h2>" +

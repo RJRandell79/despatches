@@ -1,0 +1,41 @@
+id,type,name,reference,label,mark,reading,conditionLead
+PS01,place,Aleksinki,G17,Chateau,X,generic,outline
+PS02,place,Artyomki,,Outilsa,18,other,mixed
+PS03,place,Ashchepkovo,,,,absent,intact
+PS04,place,Bezzubovo,G16,Bizubov,15,matched,mixed
+PS05,place,Borodino,G01,Barodina,35,matched,burned
+PS06,place,Doronino,G07,Doronina,10,matched,burned
+PS07,place,Fomkino,G08,Schevardina,15,other,mixed
+PS08,place,Golovino,,Golivina,25,matched,intact
+PS09,place,Gorki,G03,Gorky,19,matched,mixed
+PS10,place,Goroshkovo,,Maloe,22,other,intact
+PS11,place,Gryaz,,Bosadi,25,other,mixed
+PS12,place,Ilyinskoye,,Staroe,X,other,intact
+PS13,place,Knyazkovo,G10,Kniaskovo,2,matched,outline
+PS14,place,Makrushino,,,,lost,mixed
+PS15,place,Maloye,,,,absent,intact
+PS16,place,Maslovo,G13,,,absent,mixed
+PS17,place,Mikhailovskoye,,Tatarinovo,4,other,intact
+PS18,place,Myshino,,Novo Selnia,7,other,intact
+PS19,place,Novoye,G14,Novo Zelza,17,matched,mixed
+PS20,place,Polibino,,,,absent,intact
+PS21,place,Psarevo,G11,Kakarena,15,other,mixed
+PS22,place,Putyatino,,,,absent,intact
+PS23,place,Ratovo,G18,Makrouschina,7,other,intact
+PS24,place,Rykachevo,,Folikina,29,other,mixed
+PS25,place,Semyonovskoye,G04,Semenovskaya,25,matched,burned
+PS26,place,Shevardino,G06,Aleksinky,5,other,mixed
+PS27,place,Staroye Selo,G15,Novoe,19,other,intact
+PS28,place,Tatarinovo,G12,Chateau,X,generic,intact
+PS29,place,Uspenskoye / Kriushino,,,,absent,intact
+PS30,place,Utitsa,G05,Stara Selnia,17,other,burned
+PS31,place,Valuevo,G09,Valoueva,20,matched,mixed
+PS32,place,Yelnya,G21,GELNE,50?,matched,mixed
+PS33,place,Zakharyino,,Zacharina,9,matched,burned
+PW01,water,Kolocha,,Kologha,,named,
+PW02,water,Setka,,Zetka,,named,
+PW03,water,Stonets,,Stonitz Riska,,named,
+PW04,water,Semyonovsky,,Avragick,,reach,
+PW05,water,Moskva,,,,absent,
+PW06,water,Voinka,,,,absent,
+PW07,water,Yelenka,,,,absent,
