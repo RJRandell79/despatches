@@ -52,7 +52,12 @@ with sync_playwright() as p:
         page.select_option("#factor", "5")
         page.check("#damage")
         page.check("#modern")
-        assert page.locator("#drainList option").count() == 32
+        assert page.locator("#drainList option").count() == 38
+        page.select_option("#drainList", "D35")
+        assert "KO3 (+)" in page.inner_text("#review")
+        assert "Fig. 145" not in page.inner_text("#review")
+        page.select_option("#drainList", "D33")
+        assert "KO3" not in page.inner_text("#review")
         page.select_option("#drainList", "D31")
         assert "Fig. 145" in page.inner_text("#review")
         page.select_option("#drainList", "D01")

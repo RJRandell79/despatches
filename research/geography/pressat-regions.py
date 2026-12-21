@@ -57,6 +57,8 @@ if sys.argv[3:] == ["--drainage"]:
     objects = [(51,240), (59,262), (63,273), (100,409), (145,555), (146,558)]
 if sys.argv[3:] == ["--stonets"]:
     objects = [(49,232), (61,266), (81,343), (83,347), (87,357)]
+if sys.argv[3:] == ["--knyazkovo"]:
+    objects = [(69,295)]
 with pymupdf.open(pdf) as doc:
     for fig, obj in objects:
         item = doc.extract_image(obj)

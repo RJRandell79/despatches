@@ -9,7 +9,7 @@ SCALE = 8.897
 
 
 def plates():
-    return {k: p for source in ("drainage","stonets")
+    return {k: p for source in ("drainage","stonets","knyazkovo")
             for k,p in json.loads((DATA/f"pressat-{source}.json").read_text()).items()
             if "similarity" in p and k != "49"}
 
@@ -23,7 +23,7 @@ def observations():
     models = json.loads((DATA/"pressat-regions.json").read_text()) | plates()
     with (DATA/"drainage-picks.csv").open(encoding="utf8") as f:
         rows = list(csv.DictReader(f))
-    assert [r["id"] for r in rows] == [f"D{i:02}" for i in range(1,32)]
+    assert [r["id"] for r in rows] == [f"D{i:02}" for i in range(1,38)]
     for r in rows:
         if r["figure"] == "M02":
             r["xy"] = [int(r["x"]),int(r["y"])]

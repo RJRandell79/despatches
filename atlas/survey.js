@@ -1167,6 +1167,120 @@ const survey = {
         2178.66,
         1059.37
       ]
+    },
+    {
+      "id": "D32",
+      "figure": "69",
+      "x": "344",
+      "y": "666",
+      "site": "Knyazkovo junction",
+      "confidence": "possible",
+      "description": "Side valley meets Stonets below the garden. Blue cross indicates KO1 wooded junction candidate",
+      "xy": [
+        601.233,
+        489.698
+      ],
+      "proxyLabel": "KO1",
+      "proxyLonLat": [
+        35.859232,
+        55.526624
+      ],
+      "estateXY": [
+        2477.63,
+        738.17
+      ]
+    },
+    {
+      "id": "D33",
+      "figure": "69",
+      "x": "447",
+      "y": "676",
+      "site": "Dry dam candidate",
+      "confidence": "possible",
+      "description": "Transverse stroke across the side valley. No modern dam confirmed",
+      "xy": [
+        623.596,
+        491.857
+      ]
+    },
+    {
+      "id": "D34",
+      "figure": "69",
+      "x": "492",
+      "y": "655",
+      "site": "Manor outline",
+      "confidence": "possible",
+      "description": "Small hollow rectangle against garden. Blue cross indicates G10 manor proxy",
+      "xy": [
+        633.363,
+        487.292
+      ],
+      "proxyLabel": "G10",
+      "proxyLonLat": [
+        35.85928,
+        55.52283
+      ],
+      "estateXY": [
+        2480.9,
+        315.77
+      ]
+    },
+    {
+      "id": "D35",
+      "figure": "69",
+      "x": "506",
+      "y": "630",
+      "site": "Basin candidate",
+      "confidence": "possible",
+      "description": "Small lobe beside garden may be a gully head. Blue cross indicates KO3 angular feature near G10b. Identity disputed",
+      "xy": [
+        636.399,
+        481.863
+      ],
+      "proxyLabel": "KO3",
+      "proxyLonLat": [
+        35.857828,
+        55.523079
+      ],
+      "estateXY": [
+        2389.18,
+        343.44
+      ]
+    },
+    {
+      "id": "D36",
+      "figure": "69",
+      "x": "475",
+      "y": "632",
+      "site": "Garden",
+      "confidence": "possible",
+      "description": "Centre of regularly spaced tree marks. Historical extent and survival unknown",
+      "xy": [
+        629.669,
+        482.301
+      ]
+    },
+    {
+      "id": "D37",
+      "figure": "69",
+      "x": "548",
+      "y": "631",
+      "site": "Detached mark",
+      "confidence": "possible",
+      "description": "Small isolated mark under the Kniaskovo lettering. Test as an alternative basin or lettering artefact. Blue cross indicates KO3",
+      "xy": [
+        645.518,
+        482.075
+      ],
+      "proxyLabel": "KO3",
+      "proxyLonLat": [
+        35.857828,
+        55.523079
+      ],
+      "estateXY": [
+        2389.18,
+        343.44
+      ]
     }
   ],
   "targets": [

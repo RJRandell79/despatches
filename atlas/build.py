@@ -12,7 +12,7 @@ sys.path.insert(0, str(ROOT / "research/geography"))
 from targets import targets
 from settlements import records
 from drainage import plates
-from stonets import comparisons
+from knyazkovo import estate_review
 from pressat import PLACES, forward, metric
 from registration import DATA, read
 
@@ -81,7 +81,7 @@ def snapshot():
             row["proxy"] = [q.real, q.imag]
             row["proxyNote"] = ref["classification"]
             row["proxyName"] = ref["name"]
-    return dict(places=places, drainage=comparisons(), targets=targets(), points=points, checks=checks, models=models, outlines=outlines, sha=SHA)
+    return dict(places=places, drainage=estate_review(), targets=targets(), points=points, checks=checks, models=models, outlines=outlines, sha=SHA)
 
 
 def main():
