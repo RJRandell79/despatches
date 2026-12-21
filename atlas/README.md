@@ -45,3 +45,9 @@ python3 -B atlas/build.py --private ../IMG_5901.webp --plates ../istor*.pdf --ou
 ## Drainage review
 
 Select D01–D16 in the point menu or choose **Layers → Drainage pick → Show on both maps**. The violet ring follows the same native observation through each fit. The panel shows predicted local metres. The separation between fits is independent of arrow magnification. Choose a control to return to residuals. The optional private plate build now contains eleven figures. Keep a pick active and switch to figure 100 to inspect damage at that location. [Evidence, measurements and replay](../research/geography/drainage.md).
+
+## Settlement lookup
+
+Use **Places** (magnifier) to search the 33 combined records by English or Russian name, French inscription, alternate spelling or ID. Try Aleksink for the name swap and Chateau for the two generic labels. Only 15 rows currently link to gazetteer coordinates. The blue ring locates an existing reference in both views. It can represent a moved village, manor or disputed locator. Inspect the reference type before using it. Where there is no matching historical observation, the bottom panel continues to report the previously selected observation.
+
+[Source and export notes](../research/geography/drainage.md#settlement-register-update)

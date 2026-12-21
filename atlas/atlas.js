@@ -56,6 +56,7 @@ function overview(full = false) {
   requestDraw();
 }
 function inspect(k, focus = false) {
+  if (focus) clearPlace();
   if (drainagePick()) {
     $("drainList").value = "";
     updateReview();
@@ -117,6 +118,7 @@ const target = () => survey.targets.find(t => t.id === $("targetList").value);
 const detail = () => plates[$("plateList").value];
 
 function updateReview() {
+  if (placePin && (target() || detail() || drainagePick())) clearPlace();
   const t = target(), id = $("plateList").value;
   $("targetNote").textContent = t
     ? t.latitude+"° N, "+t.longitude+"° E. "+t.note
@@ -189,6 +191,12 @@ $("locate").onclick = () => {
 };
 
 function markSearch(v,c) {
+  if (placePin) {
+    const [x,y] = screen(v,placePin.proxy);
+    c.save(); c.beginPath(); c.arc(x,y,20,0,Math.PI*2);
+    c.strokeStyle = "#fffdf0"; c.lineWidth = 6; c.stroke();
+    c.strokeStyle = "#134977"; c.lineWidth = 3; c.stroke(); c.restore();
+  }
   const d = drainagePick();
   if (d) {
     const [x,y] = screen(v,predict(v.model,d.xy));
@@ -691,3 +699,86 @@ else
   message(
     "Observation view · Load the original IMG_5901.webp locally to compare the French survey.",
   );
+
+// A gazetteer proxy never enters either registration.
+let placePin;
+function showPlace(r) {
+  const panel = $("placeRecord");
+  panel.replaceChildren();
+  const add = (tag, text) => {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    panel.append(node);
+    return node;
+  };
+  for (const button of $("results").children)
+    button.setAttribute("aria-pressed", String(button.dataset.id === r.id));
+  add("h3", r.name+" · "+r.nameRu);
+  const cites = [r.inventoryPage,r.indexPage].filter(Boolean).join(", ");
+  add("small", r.id+" · "+r.settlementType+" · "+(r.inventoryPage && r.indexPage ? "pp. " : "p. ")+cites);
+  const label = r.label || (r.label1815 ? r.label1815+" (1815 copy only)" : "No label");
+  add("p", [label, r.labelStatus.replaceAll("_"," "), r.mark && r.mark+" m."].filter(Boolean).join(" · "));
+  add("p", [r.damageClass,r.symbol].map(s => s.replaceAll("_"," ")).join(" · "));
+  add("p", r.notes);
+  if (r.id === "PS20") add("p","Index only. Condition and location unverified.");
+  if (r.id === "PS22") add("p","Descriptive inventory only. Distorted manuscript sector.");
+  if (r.id === "PS03") add("p","Also recorded as Ащепкова and Ащенково.");
+  if (!r.proxy) {
+    add("p","No mapped reference available.");
+    return;
+  }
+  add("p", r.reference+" · "+r.proxyName+" · "+r.proxyNote);
+  add("button","Show reference on both maps").onclick = () => {
+    $("gazetteer").close();
+    $("targetList").value = $("drainList").value = $("plateList").value = "";
+    updateReview();
+    const related = names.find(k => points[k].ref === r.reference);
+    if (related) inspect(related,true);
+    placePin = r;
+    $("placeBanner").hidden = false;
+    $("placeBanner").querySelector("span").textContent =
+      r.name+" · "+r.reference+" · "+r.proxyNote+" · reference only";
+    for (const v of views) {
+      v.center = r.proxy.slice();
+      if (!related) v.scale = Math.min(v.w,v.h)/1700;
+    }
+    requestDraw();
+  };
+}
+function clearPlace() {
+  placePin = undefined;
+  $("placeBanner").hidden = true;
+  requestDraw();
+}
+$("placeBanner").querySelector("button").onclick = clearPlace;
+function searchPlaces() {
+  const norm = s => s.toLowerCase().replaceAll("ё","е").trim();
+  const query = norm($("query").value);
+  const aliases = {PS03:"Atchenkovo Ащепкова Ащенково",PS18:"Novo Solnia"};
+  const matches = survey.places.filter(r =>
+    [r.name,r.nameRu,r.id,r.reference,r.label,r.label1815,r.proxyName,aliases[r.id]]
+      .some(s => s && norm(s).includes(query)));
+  $("matches").textContent = matches.length+" of 33 · English name / French label";
+  $("results").replaceChildren();
+  $("placeRecord").replaceChildren();
+  for (const r of matches) {
+    const button = document.createElement("button");
+    button.textContent = r.name;
+    button.dataset.id = r.id;
+    const small = document.createElement("small");
+    small.textContent = r.label || (r.label1815 ? "Lost" : "Unlabelled");
+    button.append(small);
+    button.onclick = () => showPlace(r);
+    $("results").append(button);
+  }
+  $("results").scrollTop = 0;
+  if (matches.length) showPlace(matches[0]);
+  else $("matches").textContent = "No matches. Try a shorter name.";
+}
+$("query").oninput = searchPlaces;
+$("findPlace").onclick = () => {
+  $("query").value = "";
+  searchPlaces();
+  $("gazetteer").showModal();
+  $("query").focus();
+};

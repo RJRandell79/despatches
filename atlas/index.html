@@ -20,6 +20,7 @@
 <header>
 <div class="brand"><svg><use href="#compass"/></svg>Despatches</div>
 <div class="place">Borodino <span>5–7 September 1812</span></div>
+<button id="findPlace" aria-label="Find settlement" title="Find settlement"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg><span>Places</span></button>
 <button id="plan" aria-label="Load local French plan"><svg><use href="#file"/></svg><span>Load plan</span></button>
 <input type="file" accept=".webp,image/webp" hidden id="fileInput">
 <button id="layersButton" aria-label="Layers"><svg><use href="#layers"/></svg><span>Layers</span></button>
@@ -27,6 +28,7 @@
 </header>
 <div id="notice" role="status" hidden></div>
 <div id="review" hidden></div>
+<div id="placeBanner" hidden><span></span> <button aria-label="Clear settlement">×</button></div>
 <main>
 <div id="maps"></div>
 <div id="tools" aria-label="Map controls">
@@ -54,6 +56,15 @@
 <label class="opacity">Opacity<input type="range" min="0" max="100" value="85"><output>85%</output></label>
 </div></section>
 </template>
+<dialog id="gazetteer" aria-labelledby="gazTitle">
+<form method="dialog"><button aria-label="Close">×</button></form>
+<h2 id="gazTitle">Settlements</h2>
+<input id="query" type="search" placeholder="English, Russian, French or ID" aria-label="Search settlements" autofocus>
+<p id="matches" role="status"></p>
+<div id="results"></div>
+<section id="placeRecord"></section>
+<small>Pressat · Russian study, pp. 112–123 and 231. Conditions and notes are supplied interpretations of the post-battle plan. The house mark may differ from the number drawn.</small>
+</dialog>
 <dialog id="layersDialog">
 <form method="dialog"><button aria-label="Close">×</button></form>
 <h2>Map layers</h2>

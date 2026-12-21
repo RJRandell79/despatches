@@ -20,6 +20,22 @@ with sync_playwright() as p:
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         assert "491.0 m" in page.inner_text("#statsA")
         assert "370.3 m" in page.inner_text("#statsB")
+        page.click("#findPlace")
+        assert page.locator("#results button").count() == 33
+        for term, count in [("Chateau",2), ("Aleksink",2), ("Полибино",1), ("xyz",0)]:
+            page.fill("#query",term)
+            assert page.locator("#results button").count() == count
+            if term == "Полибино":
+                assert not page.locator("#placeRecord button").count()
+        page.fill("#query","Rotovo")
+        assert "1815 copy only" in page.inner_text("#placeRecord")
+        page.fill("#query","Шевардино")
+        assert "Aleksinky" in page.inner_text("#placeRecord")
+        page.click("#placeRecord button")
+        assert "G06" in page.inner_text("#placeBanner")
+        assert page.evaluate("views.every(v => distance(minus(v.center,placePin.proxy)) < .01)")
+        page.click("#placeBanner button")
+        page.click("#reset")
         page.set_input_files("#fileInput", root / "index.html")
         page.wait_for_function("notice.textContent.includes('Wrong reproduction')")
         if len(sys.argv) > 1:

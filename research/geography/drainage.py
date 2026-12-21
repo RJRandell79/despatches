@@ -46,7 +46,7 @@ def audit():
     assert len(rows) == len({r["id"] for r in rows}) == 40
     assert Counter(r["type"] for r in rows) == {"place":33,"water":7}
     assert all(not r["reference"] or r["reference"] in read("gazetteer.csv") for r in rows)
-    assert all(len(r)==8 and None not in r for r in rows)
+    assert all(None not in r and None not in r.values() for r in rows)
     print("Place readings", Counter(r["reading"] for r in rows if r["type"]=="place"))
     points = {r["id"]:complex(*r["xy"]) for r in observations()}
     for a,b in [(3,4),(6,7),(9,10),(14,15),(1,2)]:

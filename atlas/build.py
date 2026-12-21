@@ -10,6 +10,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / "research/geography"))
 from targets import targets
+from settlements import records
 from drainage import observations, plates
 from pressat import PLACES, forward, metric
 from registration import DATA, read
@@ -70,7 +71,16 @@ def snapshot():
         for p in ring:
             z = forward(*p)
             outlines[-1].append([z.real,z.imag])
-    return dict(drainage=observations(), targets=targets(), points=points, checks=checks, models=models, outlines=outlines, sha=SHA)
+    places = records()
+    for row in places:
+        ref = PLACES.get(row["reference"])
+        row["proxy"] = None
+        if ref and ref["longitude"] and ref["latitude"]:
+            q = forward(float(ref["longitude"]), float(ref["latitude"]))
+            row["proxy"] = [q.real, q.imag]
+            row["proxyNote"] = ref["classification"]
+            row["proxyName"] = ref["name"]
+    return dict(places=places, drainage=observations(), targets=targets(), points=points, checks=checks, models=models, outlines=outlines, sha=SHA)
 
 
 def main():

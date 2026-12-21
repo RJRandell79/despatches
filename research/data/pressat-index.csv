@@ -1,41 +1,41 @@
-id,type,name,reference,label,mark,reading,conditionLead
-PS01,place,Aleksinki,G17,Chateau,X,generic,outline
-PS02,place,Artyomki,,Outilsa,18,other,mixed
-PS03,place,Ashchepkovo,,,,absent,intact
-PS04,place,Bezzubovo,G16,Bizubov,15,matched,mixed
-PS05,place,Borodino,G01,Barodina,35,matched,burned
-PS06,place,Doronino,G07,Doronina,10,matched,burned
-PS07,place,Fomkino,G08,Schevardina,15,other,mixed
-PS08,place,Golovino,,Golivina,25,matched,intact
-PS09,place,Gorki,G03,Gorky,19,matched,mixed
-PS10,place,Goroshkovo,,Maloe,22,other,intact
-PS11,place,Gryaz,,Bosadi,25,other,mixed
-PS12,place,Ilyinskoye,,Staroe,X,other,intact
-PS13,place,Knyazkovo,G10,Kniaskovo,2,matched,outline
-PS14,place,Makrushino,,,,lost,mixed
-PS15,place,Maloye,,,,absent,intact
-PS16,place,Maslovo,G13,,,absent,mixed
-PS17,place,Mikhailovskoye,,Tatarinovo,4,other,intact
-PS18,place,Myshino,,Novo Selnia,7,other,intact
-PS19,place,Novoye,G14,Novo Zelza,17,matched,mixed
-PS20,place,Polibino,,,,absent,intact
-PS21,place,Psarevo,G11,Kakarena,15,other,mixed
-PS22,place,Putyatino,,,,absent,intact
-PS23,place,Ratovo,G18,Makrouschina,7,other,intact
-PS24,place,Rykachevo,,Folikina,29,other,mixed
-PS25,place,Semyonovskoye,G04,Semenovskaya,25,matched,burned
-PS26,place,Shevardino,G06,Aleksinky,5,other,mixed
-PS27,place,Staroye Selo,G15,Novoe,19,other,intact
-PS28,place,Tatarinovo,G12,Chateau,X,generic,intact
-PS29,place,Uspenskoye / Kriushino,,,,absent,intact
-PS30,place,Utitsa,G05,Stara Selnia,17,other,burned
-PS31,place,Valuevo,G09,Valoueva,20,matched,mixed
-PS32,place,Yelnya,G21,GELNE,50?,matched,mixed
-PS33,place,Zakharyino,,Zacharina,9,matched,burned
-PW01,water,Kolocha,,Kologha,,named,
-PW02,water,Setka,,Zetka,,named,
-PW03,water,Stonets,,Stonitz Riska,,named,
-PW04,water,Semyonovsky,,Avragick,,reach,
-PW05,water,Moskva,,,,absent,
-PW06,water,Voinka,,,,absent,
-PW07,water,Yelenka,,,,absent,
+id,type,name,reference,label,mark,reading,conditionLead,inventoryPage,indexPage,nameRu,settlementType,damageClass,symbol,notes,labelStatus,label1815
+PS01,place,Aleksinki,G17,Chateau,X,generic,outline,118,231,Алексинки,seltso,dismantled,hollow_dashed,Wooden manor house on steep right bluff of Kolocha; actual name Aleksinky mistakenly given to Shevardino.,generic,
+PS02,place,Artyomki,,Outilsa,18,other,mixed,119,231,Артемки,derevnya,mixed_dismantled_intact,hollow_dashed_and_black,Stretched along Mzhut stream at southern border; large 1- and 2-section courtyard compounds (kare).,swapped,
+PS03,place,Ashchepkovo,,,,absent,intact,123,231,Ащепково (Атченково),seltso,intact,solid_black,Small hillside settlement near Old Smolensk Road with garden and converging tracks.,unlabeled,
+PS04,place,Bezzubovo,G16,Bizubov,15,matched,mixed,121,231,Беззубово,seltso,mostly_intact,solid_black_and_dashed,"Left bank of Voinka; dam, overgrown pond, mill, and two fords (upper ford used by Platov's Cossacks).",correct,
+PS05,place,Borodino,G01,Barodina,35,matched,burned,115,231,Бородино,selo,burned,red_and_crimson,"Central village at Kolocha/Voinka/Stonets junction; crimson masonry Smolensk Church (~40 m), manor park, mill dam, and Kolocha bridge.",correct,
+PS06,place,Doronino,G07,Doronina,10,matched,burned,117,231,Доронино,seltso,burned,red,"Straddles ravine with surviving garden, pond, and two dams; inside fire sector of Shevardino Redoubt.",correct,
+PS07,place,Fomkino,G08,Schevardina,15,other,mixed,118,231,Фомкино,seltso,mixed_dismantled_intact,hollow_dashed_and_black,"High right bluff of Kolocha; dam, large pond, and twin bridges (Ponts) at western edge.",swapped,
+PS08,place,Golovino,,Golivina,25,matched,intact,122,231,Головина,derevnya,intact,solid_black,Near Goreshnya stream; linear street plan with four-house square compounds (kare).,correct,
+PS09,place,Gorki,G03,Gorky,19,matched,mixed,116,231,Горки,derevnya,burned_and_dismantled,red_and_hollow_dashed,Linear along New Smolensk Road; one large intact U-shaped building; Upper Gorki Battery (#11) on dominant hill.,correct,
+PS10,place,Goroshkovo,,Maloe,22,other,intact,121,231,Горошково,seltso,intact,solid_black,Steep left bank of Moskva River; 12 intact buildings on meadow at foot of hill.,swapped,
+PS11,place,Gryaz,,Bosadi,25,other,mixed,118,231,Грязь,seltso,mixed_dismantled_intact,hollow_dashed_and_black,Shifted ~60-70 m upward during post-1815 restoration (Fragment 3); mislabeled Bol. Sady on 1815 Russian copy.,incorrect,
+PS12,place,Ilyinskoye,,Staroe,X,other,intact,121,231,Ильинское,selo,intact,solid_black_and_crimson,Left bank of Moskva River on a 5x7 cm mounted insert; crimson masonry church and two brick buildings (one 30x20 m).,swapped,
+PS13,place,Knyazkovo,G10,Kniaskovo,2,matched,outline,118,231,Князьково,derevnya,dismantled,hollow_dashed,"Near mouth of small stream entering Stonets; dam without pond, garden, and dug pond.",correct,
+PS14,place,Makrushino,,,,lost,mixed,120,231,Макрушино,selo,mixed_dismantled_intact,solid_black_and_dashed,Intersected by western map border (7x3 cm torn loss); manor house and old-growth trees.,torn_away,Rotovo
+PS15,place,Maloye,,,,absent,intact,123,231,Малое,seltso,intact,solid_black,"Steep left bank of Kolocha; mill, sandy shoals/ford (Platov's crossing), and earthen ramparts adjoining settlement.",unlabeled,
+PS16,place,Maslovo,G13,,,absent,mixed,120,231,Маслово,seltso,mixed_dismantled_intact,hollow_dashed_and_black,"Steep bluff near Moskva River crossing; 8 dashed houses along street, two large kare compounds; adjacent to Maslovo Fleches (#16).",unlabeled,
+PS17,place,Mikhailovskoye,,Tatarinovo,4,other,intact,121,231,Михайловское,seltso,intact,solid_black,"Left bank of Stonets near New Smolensk Road; Barclay de Tolly's HQ; main house, park, and 2-section outbuilding.",swapped,
+PS18,place,Myshino,,Novo Selnia,7,other,intact,122,231,Мышина,derevnya,intact,solid_black,On a hill surrounded by young woods/brush; 7 intact houses including a large 2-section structure.,incorrect,
+PS19,place,Novoye,G14,Novo Zelza,17,matched,mixed,117,231,Новое,seltso,mostly_burned,red_and_black,"High left bank of Kolocha (20-30 m above floodplain); formal terraced park, red main house; Uvarov's cavalry crossing.",correct,
+PS20,place,Polibino,,,,absent,intact,,231,Полибино,selo,intact,solid_black,Located near the southeastern corner of the survey sheet.,unlabeled,
+PS21,place,Psarevo,G11,Kakarena,15,other,mixed,118,231,Псарево,seltso,mixed_dismantled_intact,solid_black_and_dashed,"Belonged to three minor landowners (one U-shaped house + three smaller manors, two ponds/dams, and surviving boundary ramparts).",incorrect,
+PS22,place,Putyatino,,,,absent,intact,123,,Путятино,selo,intact,solid_black,Located in the distorted Kolocha/Moskva confluence zone above the legend; two large kare buildings and large garden.,unlabeled,
+PS23,place,Ratovo,G18,Makrouschina,7,other,intact,122,231,Ратово,derevnya,intact,solid_black,Bank of Setka River; drawn schematically without gardens or connecting roads.,swapped,
+PS24,place,Rykachevo,,Folikina,29,other,mixed,118,231,Рыкачева,derevnya,mixed_dismantled_intact,hollow_dashed_and_black,High right bank of Yelenka; central dug pond (survives today) and square crossed-out gardens behind dismantled street houses.,incorrect,
+PS25,place,Semyonovskoye,G04,Semenovskaya,25,matched,burned,116,231,Семеновская,derevnya,burned,red,On hill 200 m behind Bagration Fleches; 12 red houses and burned gardens; split by clockwise-rotated Torn Fragment 2.,correct,
+PS26,place,Shevardino,G06,Aleksinky,5,other,mixed,117,231,Шевардино,seltso,partially_burned,red_and_black,Divided by stream into peasant and manor halves; two ponds with three dams; adjacent to Shevardino Redoubt (#1/A) and Napoleon's CP (C).,swapped,
+PS27,place,Staroye Selo,G15,Novoe,19,other,intact,122,231,Старое,selo,intact,solid_black_and_crimson,Left bank at Kolocha-Moskva confluence; central square with crimson masonry church symbol (+) and mill labeled Moulin.,swapped,
+PS28,place,Tatarinovo,G12,Chateau,X,generic,intact,121,231,Татариново,seltso,intact,solid_black,"Left bank of Stonets; Kutuzov's HQ; classical manor (35x17 m wooden house), formal park with rectangular earth embankments, and pond.",generic,
+PS29,place,Uspenskoye / Kriushino,,,,absent,intact,122,231,Успенское (Криушино),selo,intact,solid_black_and_crimson,"On the un-surveyed 7 cm added northern/eastern strip; church (+) on right bank of brook, regular layout on left.",unlabeled,
+PS30,place,Utitsa,G05,Stara Selnia,17,other,burned,117,231,Утица,derevnya,burned,red,"Straddles Old Smolensk Road inside Utitsa Forest; bridge over brook, small pond, and nearby twin-peaked Utitsa Kurgan.",incorrect,
+PS31,place,Valuevo,G09,Valoueva,20,matched,mixed,121,231,Валуева,derevnya,mostly_intact,solid_black_and_dashed,Linear along New Smolensk Road; 3 western houses dashed; Napoleon's Sept 5-6 HQ (J) ~800 m NW on Valuevo Heights.,correct,
+PS32,place,Yelnya,G21,GELNE,50?,matched,mixed,117,231,Ельня,selo,mixed_dismantled_intact,hollow_dashed_black_crimson,"Largest settlement (sole name in ALL CAPS); crimson masonry Znamenskaya Church (~25 m) on hill, and 3 brickworks sheds (Tuilerie, 75 m).",correct,
+PS33,place,Zakharyino,,Zacharina,9,matched,burned,116,231,Захарьино,seltso,burned,red,High bank above sharp Kolocha bend; 11 red buildings in open fields within range of Gorki Batteries #12-14.,correct,
+PW01,water,Kolocha,,Kologha,,named,,,,,,,,,,
+PW02,water,Setka,,Zetka,,named,,,,,,,,,,
+PW03,water,Stonets,,Stonitz Riska,,named,,,,,,,,,,
+PW04,water,Semyonovsky,,Avragick,,reach,,,,,,,,,,
+PW05,water,Moskva,,,,absent,,,,,,,,,,
+PW06,water,Voinka,,,,absent,,,,,,,,,,
+PW07,water,Yelenka,,,,absent,,,,,,,,,,

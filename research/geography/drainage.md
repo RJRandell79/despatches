@@ -68,3 +68,18 @@ python3 -B atlas/build.py
 python3 research/geography/pressat-regions.py ../istor*.pdf ../IMG_5901.webp --drainage > /tmp/drainage.json
 diff -u research/data/pressat-drainage.json /tmp/drainage.json
 ```
+
+## Settlement register update
+
+The supplied 21 December settlement CSV extends PS01–PS33 in place. The equivalent JSON paste had stray text inside Ratovo. Generate both derivatives from the same rows. The seven PW readings retain their original values. The cataloguing source is SRC-MAP-FR-001, Russian printed edition. Inventory pages identify the start of the description and indexPage identifies the p. 231 entry. These locators were checked against the edition. They do not substantiate every claim in the supplied notes.
+
+Both lists contain 32 settlement entries. With the provisional PS03 spelling link, they share 31. PS20 Polibino appears only in the index and PS22 Putyatino only in the descriptive inventory. The union of 33 is a research register. The count of distinct 1812 sites remains open. Page 231 gives Ащепкова and p. 123 gives Атченково (Ащенково). Preserve the supplied PS03 equivalents alongside both readings. Knyazkovo's type differs between the two lists.
+
+The supplied labelStatus, settlementType, nameRu, damageClass, symbol and notes record interpretations from the CSV. Preserve the earlier conditionLead separately. Do not infer a dated state, troop events or complete building totals. The supplied classes split the earlier 13 other labels into eight swapped and five incorrect. X and absent marks are null in numeric exports. Yelnya retains 50? alongside the supplied numeric 50. Makrushino's Rotovo is confined to label1815 in the research table and qualified explicitly in the interchange files. No new geographical control is implied.
+
+From the repository root, validate or export to new files with Python 3. Numeric IDs 1–33 correspond in order to PS01–PS33.
+
+```sh
+python3 -B research/geography/settlements.py
+python3 -B research/geography/settlements.py --json ../places.json --csv ../places.csv
+```
