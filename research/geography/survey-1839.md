@@ -1,6 +1,8 @@
 # The 1839 survey and the excavation grid
 
-**One map, eight sheets.** The [National Library of Russia copy](https://kp.rusneb.ru/item/material/topograficheskaya-semka-okrestnostey-sela-borodina) resolves the question raised in SRC-NOTE-004, lines 9–15. The [national register, entry 9247](https://knpam.rusneb.ru/kp/item9247), describes eight sheets in a common frame mounted on cloth. This accounts for a single folded object and eight constituent sheets. The next test is where its roads and watercourses fall against independent terrain controls.
+**Eight sheets and a separate overview cited for the edition.** The [National Library of Russia copy](https://kp.rusneb.ru/item/material/topograficheskaya-semka-okrestnostey-sela-borodina) resolves the question raised in SRC-NOTE-004, lines 9–15. The [national register, entry 9247](https://knpam.rusneb.ru/kp/item9247), describes eight sheets in a common frame mounted on cloth. This accounts for a single folded object and eight constituent sheets. The next test is where its roads and watercourses fall against independent terrain controls.
+
+**Edition versus surviving object.** SRC-NOTE-007 line 384 points to SRC-MAP-FR-001, printed p. 165, note 191, item 8. The authors list eight sheets **and** a compilation sheet (сборный лист). The overview is not a ninth terrain tile. The register describes the mounted M27 copy. Whether M28 shows the overview or a reproduction of the mounted sheets is unresolved. Compare marginal titles, subdivisions and neatlines before assuming that the two digital views represent the same object. The separate plan of the 1839 troop gathering is item 3 in the note.
 
 ## Which map to open
 

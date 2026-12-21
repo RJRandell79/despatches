@@ -1296,5 +1296,16 @@
     "notes": "Index to SRC-MAP-FR-001. Derived source, no additional survey.",
     "reviewStatus": "indexed",
     "rightsStatus": "not-assessed"
+  },
+  {
+    "id": "SRC-NOTE-007",
+    "author": "Project research notes",
+    "title": "Borodino framework with French plan.md",
+    "type": "research-notes",
+    "language": "en",
+    "url": null,
+    "notes": "Supplied synthesis, lines 21–65, 184, 308–389. SHA-256 a33ae009308d63de69bb1679a18e781c5e59a1052df7b9d0b3c11ffe25190361. Control leads checked against SRC-MAP-FR-001. No independent coordinate survey.",
+    "reviewStatus": "indexed",
+    "rightsStatus": "not-assessed"
   }
 ]
