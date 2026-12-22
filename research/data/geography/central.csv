@@ -1,0 +1,156 @@
+id,kind,name,evidence,method,notes
+HY01,river,Kolocha,PW01 D03 D04 K04 K05,composite,"Axis through wash, with short interpolations at folds and the mill. Ends are limits of this study."
+HY02,stream,Voinka,PW06 T01 D05,trace,"Opposite the southern valley, with a separate mouth. The lower channel beside the mill is provisional."
+HY03,stream,Stonets,PW03 T02 D07 D08 D12 D13 D31,composite,Acute western join. D06 and the alternative split at D08 remain open. The bank description is disputed.
+HY04,stream,Semyonovsky,PW04 D01 D02 D03 D04 D15,composite,Valley axis where the channel fades. Interpolated through torn paper. Avragick is a local reading only.
+HY05,stream,Kamenka,D01 D02,interpolation,Working join D01 across damaged paper. D02 may be another fork.
+HY06,ravine,Ognik Ravine,D09 D10 D11 R07,composite,"Dry floor, traced to the Stonets corridor. Its exact outlet is uncertain."
+HY07,channel,Mill channel candidate,D08 K06,interpretation,Possible side channel along a bank. Division of the waters is disputed.
+HY08,gully,Stonets side valley,,trace,
+HY09,gully,Gorki side valley,,trace,
+HY10,gully,Western fork,D02,trace,Alternative site for the Kamenka junction.
+HY11,gully,Semyonovsky side valley,,trace,
+HY12,gully,North-west hollow,,trace,
+HY13,pond,Gorki circular hollow,GH,interpretation,Depression with coloured wash. Water and identification with the canopy proxy are uncertain.
+HY14,pond,Upland basin candidate,,interpretation,Isolated wash above the village. Water permanence unknown.
+HY15,pond,Upland basin candidate,,interpretation,Isolated wash above the village. Water permanence unknown.
+HY16,pond,Upland basin candidate,,interpretation,Isolated wash above the village. Water permanence unknown.
+RD01,post,New Smolensk Road,T01 K04 D29,composite,Wide double line. Short links through the Borodino fold and at the river are interpolated. Western and eastern limits of tracing.
+RD02,road,Church lane,PS05,trace,Trace ends at plate edge.
+RD03,road,Park lane,PS05,trace,Western side of the formal garden.
+RD04,road,Borodino approach,PS05,trace,Plate edge.
+RD05,road,Downstream crossing road,K05 R09,composite,Continuation behind the trench is obscured. Stops at the north edge.
+RD06,road,Stonets to Semyonovskoye,T02,composite,Eastern branch to the woodland fork. Survey line obscured on the plateau.
+RD07,road,Village road across the plateau,PS25 D15,composite,Mixed plates. Exact alignment through village and Kamenka approaches uncertain. Stops at western study edge.
+RD08,road,Road east from Semyonovskoye,PS25,composite,End in woodland at trace limit.
+RD09,road,Eastern field road,PS25,composite,Trace limit at approach to eastern wood.
+RD10,track,Track past Kurgan Height,D16,interpretation,Study fig. 74 shows both temporary and permanent strokes. The junction near the ravine and the fold are uncertain. Ends at faint strokes.
+RD11,temporary,Dotted route east of Gorki,T02,interpretation,"Dotted alignment, likely ephemeral. No date of use inferred."
+RD12,road,East woodland approach,,interpretation,Road through trees. Compare fig. 74 with the unmarked plan.
+CR01,bridge,Voinka post bridge,T01 D05,interpretation,One of the two candidates.
+CR02,bridge,Voinka upper bridge,T01,interpretation,Transverse stroke above the postal road. Approach unresolved.
+CR03,bridge,Kolocha post bridge,K04 K06,interpretation,By the dam. Relationship to K09 and K10 unknown.
+CR04,bridge,Downstream bridge,K05,interpretation,Downstream of the mill. Structure and operational date unresolved.
+CR05,dam,Mill dam candidate,K06,interpretation,Transverse mark beside the park. Relation to bridge and channel uncertain.
+CR06,bridge,Stonets western crossing,T02,interpretation,Possible crossing by the road fork.
+CR07,crossing,Stonets upper crossing,T02,interpretation,Check the short transverse stroke separately from the road classification.
+CR08,crossing,Semyonovsky crossing,D15,interpretation,Road at the village. No claim of a particular structure.
+CR09,crossing,Kamenka crossing,D01,interpretation,Line intersection only.
+CR10,crossing,Stonets turn,D30 D31,interpretation,Unresolved. The route and bend are uncertain.
+CR11,crossing,Upper valley passage,PS25,interpretation,Junction in the upper valley. Type unknown.
+ST01,village,Borodino,PS05 FR01,interpretation,Approximate occupied cluster around visible marks. No cadastral limit or dated occupancy.
+ST02,village,Gorki,PS09 FR02,interpretation,Approximate occupied cluster around visible marks. No cadastral limit or dated occupancy.
+ST03,village,Semyonovskoye,PS25 FR07,interpretation,Approximate occupied cluster around visible marks. No cadastral limit or dated occupancy.
+BL01,church,Church of the Smolensk Icon,PS05 FR01,trace,"Masonry symbol. Compare Russian fig. 78 and English fig. 30. Outline follows the sign, not a survey of the walls."
+BL02,intact,Gorki courtyard,PS09,trace,Dark U-shaped mark. Condition read from symbol only.
+BLB01,burned,Red building mark,PS05,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLB02,burned,Red building mark,PS05,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLB03,burned,Red building mark,PS05,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLB04,burned,Red building mark,PS05,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLB05,burned,Red building mark,PS05,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLB06,burned,Red building mark,PS05,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLB07,burned,Red building mark,PS05,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLB08,burned,Red building mark,PS05,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLB09,burned,Red building mark,PS05,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLB10,burned,Red building mark,PS05,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLB11,burned,Red building mark,PS05,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLB12,burned,Red building mark,PS05,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLB13,burned,Red building mark,PS05,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLB14,burned,Red building mark,PS05,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLB15,burned,Red building mark,PS05,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLB16,burned,Red building mark,PS05,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLG01,burned,Red building mark,PS09,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLG02,burned,Red building mark,PS09,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLG03,burned,Red building mark,PS09,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLG04,burned,Red building mark,PS09,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLG05,burned,Red building mark,PS09,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLD01,outline,Hollow building mark,PS09,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLD02,outline,Hollow building mark,PS09,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLD03,outline,Hollow building mark,PS09,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLD04,outline,Hollow building mark,PS09,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLD05,outline,Hollow building mark,PS09,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLD06,outline,Hollow building mark,PS09,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLD07,outline,Hollow building mark,PS09,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLS01,burned,Red building mark,PS25,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLS02,burned,Red building mark,PS25,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLS03,burned,Red building mark,PS25,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLS04,burned,Red building mark,PS25,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLS05,burned,Red building mark,PS25,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLS06,burned,Red building mark,PS25,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLS07,burned,Red building mark,PS25,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLS08,burned,Red building mark,PS25,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLS09,burned,Red building mark,PS25,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+BLS10,burned,Red building mark,PS25,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
+AG01,garden,Borodino formal garden,PS05,interpretation,Extent of regular planting marks.
+AG02,garden,Garden rows,PS25,interpretation,Extent of regular planting marks.
+AG03,garden,Orchard candidate,,interpretation,Extent of regular planting marks.
+AG04,meadow,Western meadow,,interpretation,Wash and pattern interpretation. Exact edge and land use uncertain.
+AG05,meadow,Kamenka meadow,,interpretation,Wash and pattern interpretation. Exact edge and land use uncertain.
+AG06,arable,Clearing by the southern lunette,,interpretation,Wash and pattern interpretation. Exact edge and land use uncertain.
+AG07,field,Open field west of the Kamenka,,interpretation,Wash and pattern interpretation. Exact edge and land use uncertain.
+AG08,meadow,Valley floor,,interpretation,Wash and pattern interpretation. Exact edge and land use uncertain.
+AG09,field,Open land on the bend,,interpretation,Wash and pattern interpretation. Exact edge and land use uncertain.
+AG10,field,Land above the Stonets,,interpretation,Wash and pattern interpretation. Exact edge and land use uncertain.
+AG11,meadow,Strip by the Voinka,,interpretation,Wash and pattern interpretation. Exact edge and land use uncertain.
+AG12,meadow,Eastern valley,,interpretation,Wash and pattern interpretation. Exact edge and land use uncertain.
+WD01,wood,Tree cover,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
+WD02,wood,Tree cover,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
+WD03,scrub,Scrub or open growth,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
+WD04,wood,Tree cover,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
+WD05,wood,Tree cover,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
+WD06,scrub,Scrub or open growth,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
+WD07,wood,Tree cover,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
+WD08,wood,Tree cover,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
+WD09,scrub,Scrub or open growth,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
+WD10,scrub,Scrub or open growth,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
+WD11,wood,Tree cover,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
+WD12,scrub,Scrub or open growth,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
+WD13,wood,Tree cover,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
+WD14,scrub,Scrub or open growth,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
+WD15,wood,Tree cover,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
+WD16,scrub,Scrub or open growth,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
+FT03,work,Southern lunette,R03,interpretation,Unequal faces. Survey sign only.
+FT04,work,Rear redan,R04,interpretation,Compare the excavation grid before fixing this small work. Survey sign only.
+FT05,work,Northern lunette,R05,interpretation,Partly interrupted by damage. Survey sign only.
+FT06,work,Raevsky Battery,R06 R06D R06E R06G R06J R06K R06M R06N R06Q,interpretation,"Visible stroke ends at the crush. Open gorge, timber protection, 18 symbols versus capacity for 19–20, ditch extensions and breach routes remain separate questions. No closure inferred. Survey sign only."
+FT07,work,Ognik Battery,R07 D11,interpretation,Across the dry ravine. No gun count inferred. Survey sign only.
+FT08,work,Voinka bridgehead,R08,interpretation,Short stroke west of the river. Survey sign only.
+FT09,work,Borodino trenches,R09,interpretation,Approximate course of broken line. Survey sign only.
+FT10,work,Lower Gorki battery,R10,interpretation,Road defence. Survey sign only.
+FT10a,work,Gorki rear trench,R10,interpretation,Separate from the battery. Survey sign only.
+FT11,work,Upper Gorki battery,R11,interpretation,"Upper height, identification provisional. Survey sign only."
+FT12,work,Bluff battery,R12,interpretation,Right bank work. Survey sign only.
+FT13,work,Bend battery,R12,interpretation,Right bank work. Survey sign only.
+FT14,work,Woodland battery,R12,interpretation,Right bank work. Survey sign only.
+RL01,slope,Northern bluff,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL02,slope,Gorki Heights,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL03,slope,Gorki defile,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL04,slope,Lower Stonets,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL05,slope,Stonets slopes,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL06,slope,Kurgan Height,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL07,slope,Ognik bank,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL08,slope,Semyonovsky gorge,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL09,slope,Western wall,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL10,slope,Kamenka valley,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL11,slope,Village scarp,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL12,slope,Upper valley,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL13,slope,Voinka bank,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL14,slope,Kolocha bank,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL15,slope,Mill spur,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL16,slope,Stonets spur,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL17,slope,Western ravine,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL18,slope,Village slope,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL19,slope,Voinka heights,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL20,slope,Bend slopes,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+UZ01,warning,Fragment 2 · Semyonovskoye,,estimate,Approximate inspection window only. Russian fig. 100 and pp. 140–142. No displacement applied.
+UZ02,warning,Fragment 1 · Borodino,,estimate,Approximate inspection window only. Russian fig. 100 and pp. 140–142. No displacement applied.
+UZ03,warning,Fragment 3 · existing warning C,,estimate,Approximate inspection window only. Russian fig. 100 and pp. 140–142. No displacement applied.
+UZ04,warning,Additional strip,,estimate,Approximate inspection window only. Russian fig. 100 and pp. 140–142. No displacement applied.
+UZ05,warning,Putyatino and false confluence,,estimate,Approximate inspection window only. Russian fig. 100 and pp. 140–142. No displacement applied.
+UZ06,warning,Edge loss,,estimate,Approximate inspection window only. Russian fig. 100 and pp. 140–142. No displacement applied.
+UZ07,warning,Central fold · Raevsky,,estimate,Approximate inspection window only. Russian fig. 100 and pp. 140–142. No displacement applied.
+UZ08,warning,Fragment 3 · Gryaz,,estimate,Approximate inspection window only. Russian fig. 100 and pp. 140–142. No displacement applied.
+UZ09,warning,Battery B crease,,estimate,Approximate inspection window only. Russian fig. 100 and pp. 140–142. No displacement applied.
+UZ10,warning,Utitsa overlap,,estimate,Approximate inspection window only. Russian fig. 100 and pp. 140–142. No displacement applied.
+UZ11,warning,Golovino overlap,,estimate,Approximate inspection window only. Russian fig. 100 and pp. 140–142. No displacement applied.
+CR12,crossing,Gully crossing,D02,interpretation,Intersection with a side valley. No evidence of a bridge.

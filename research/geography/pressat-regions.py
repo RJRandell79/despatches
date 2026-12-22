@@ -59,6 +59,8 @@ if sys.argv[3:] == ["--stonets"]:
     objects = [(49,232), (61,266), (81,343), (83,347), (87,357)]
 if sys.argv[3:] == ["--knyazkovo"]:
     objects = [(69,295)]
+if sys.argv[3:] == ["--central"]:
+    objects = [(74,312), (78,330), (92,378), (94,388), (95,391)]
 with pymupdf.open(pdf) as doc:
     for fig, obj in objects:
         item = doc.extract_image(obj)
