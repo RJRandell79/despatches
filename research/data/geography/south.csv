@@ -1,0 +1,258 @@
+id,kind,name,evidence,method,notes
+HY17,river,Kolocha,PW01 K01 K02,composite,West reach to HY01. Interrupted by the fold and the annotated arrows. Pair sites represent crossings of one axis.
+HY18,ravine,Shevardino brook,PS26,composite,Chubarovsky or Kudinsky attribution unresolved. Dry portions possible. Outlet obscured on fig. 99.
+HY19,ravine,Doronino brook,PS06,composite,Western tributary. Compare both names in Table 1 n. 2.
+HY20,stream,Setka,PW02,interpretation,Zetka. Lower reach and meanders through the sheet break.
+HY21,stream,Utitsa brook,PS30,interpretation,Valley axis. Upper and lower trace limits. Direction and dry lengths unresolved.
+HY22,stream,Yelenka,PW07 PS32,interpretation,Trace limited by fig. 80. Check the mill approach and dam separately.
+HY23,stream,Yelnya branch,PS32,interpretation,Water through Yelnya. Dam and roadway partly coincide.
+HY24,stream,Western approach stream,PS31,interpretation,Northern approach. Lower course partly obscured.
+HY25,stream,Valuevo hollow,PS31,interpretation,Mouth on outside of the bend.
+HY26,gully,Shevardino western branch,PS26,interpretation,Head and junction approximate.
+WA01,pond,Shevardino upper pool,PS26,interpretation,Extent interpreted from wash. Check weir locations and seasonal limits.
+WA02,pond,Shevardino garden pool,PS26,interpretation,Extent interpreted from wash. Check weir locations and seasonal limits.
+WA03,pond,Doronino pond,PS06,interpretation,Extent interpreted from wash. Check weir locations and seasonal limits.
+WA04,pond,Utitsa pond candidate,PS30,interpretation,Extent interpreted from wash. Check weir locations and seasonal limits.
+WA05,pond,Fomkino mill pool,PS07,interpretation,Extent interpreted from wash. Check weir locations and seasonal limits.
+WA06,marsh,Mzhut headwater marsh,PS30,interpretation,Extent interpreted from wash. Western limit clipped. See Russian pp. 102–104. Konopleva Hill is unnamed.
+RD13,post,New Smolensk Road,PS31,composite,"Western continuation of RD01, interrupted at paper seam."
+RD14,old,Old Smolensk Road,PS30 PS32,composite,Chemin de Mojaisk Praticable à l’Artillerie · Road to Mozhaysk passable for artillery. Retraite des Russes at eastern margin. Inscription is evidence of the survey reading only. Gaps interpolated near the forest seam.
+RD15,temporary,Valuevo bridge approach,K02,interpretation,Temporary approach. Track beside the bend faint. Verify each parallel span separately.
+RD16,temporary,Fomkino bridge approach,K01,interpretation,Approach through Fomkino. Course by houses and ford status unresolved.
+RD17,road,Shevardino approach,PS26,interpolation,Links uncertain western tracks with the visible lane beside the ponds. Faint sections need checking.
+RD18,road,Shevardino to the lunettes,PS26 R02,interpretation,Connects to RD07 at plate edge. Alignment at Kamenka provisional.
+RD19,road,Doronino lane,PS06,interpretation,Joins Shevardino lane at northern frame edge. Crossing by the garden uncertain.
+RD20,road,Utitsa field road,PS30,interpretation,Continuation lost among trees.
+RD21,road,Myshino lane,PS18,interpretation,Lane from Artyomki. Leaves the study on the east.
+RD22,road,Mound fork,PS30,interpretation,"Fork by the inscription, parallel to RD14."
+RD23,track,Woodland track,PS30,interpretation,Woodland approach below the twin crest.
+RD24,temporary,Kurgan Height track,R06,interpretation,"Red in the analytical overlay, fig. 74. Links into RD11. No independent bridge inferred."
+RD25,temporary,Flèches track,R03,interpretation,"Red stroke in fig. 74, joins the woodland fork."
+RD26,temporary,Village spur,R03,interpretation,Short link along the field road. Check the junction on the unmarked sheet.
+CR13,pair,Ponts · south of Valuevo,K02,interpretation,"Two bridge signs at one site. Compare Russian fig. 75. Span offsets, construction and date unresolved."
+CR14,pair,Ponts · west of Fomkino,K01,interpretation,"Two bridge signs at one site. Compare Russian fig. 75. Span offsets, construction and date unresolved."
+CR15,bridge,Utitsa bridge,PS30,interpretation,Reported on p. 117. Point at road junction.
+CR16,crossing,Aleksinki approach,PS01,interpretation,Route and valley intersection. No structure or ford assigned.
+CR17,crossing,Shevardino dam road,PS26,interpretation,Route and valley intersection. No structure or ford assigned.
+CR18,crossing,Doronino tributary,PS07,interpretation,Route and valley intersection. No structure or ford assigned.
+CR19,crossing,Doronino lane,PS06,interpretation,Route and valley intersection. No structure or ford assigned.
+CR20,crossing,Setka post crossing,PW02,interpretation,Route and valley intersection. No structure or ford assigned.
+CR21,crossing,Setka passage,PW02,interpretation,Route and valley intersection. No structure or ford assigned.
+CR22,crossing,Yelnya road,PS32,interpretation,Route and valley intersection. No structure or ford assigned.
+CR23,crossing,Western post road,PS31,interpretation,Route and valley intersection. No structure or ford assigned.
+CR24,crossing,Valuevo approach,PS31,interpretation,Route and valley intersection. No structure or ford assigned.
+CR25,crossing,Ognik head,R06,interpretation,Route and valley intersection. No structure or ford assigned.
+CR26,crossing,Upper valley track,PS25,interpretation,Route and valley intersection. No structure or ford assigned.
+CR27,crossing,Woodland passage,PS25,interpretation,Route and valley intersection. No structure or ford assigned.
+CR28,dam,Lower Shevardino dam,PS26,interpretation,Provisional station on the channel. Check each transverse sign. No surviving structure assumed.
+CR29,dam,Middle Shevardino dam,PS26,interpretation,Provisional station on the channel. Check each transverse sign. No surviving structure assumed.
+CR30,dam,Upper Shevardino dam,PS26,interpretation,Provisional station on the channel. Check each transverse sign. No surviving structure assumed.
+CR31,dam,Doronino dam,PS06,interpretation,Provisional station on the channel. Check each transverse sign. No surviving structure assumed.
+CR32,dam,Doronino dam,PS06,interpretation,Provisional station on the channel. Check each transverse sign. No surviving structure assumed.
+CR33,dam,Fomkino mill dam,PS07,interpretation,Provisional station on the channel. Check each transverse sign. No surviving structure assumed.
+CR34,dam,Yelnya weir,PS32,interpretation,Provisional station on the channel. Check each transverse sign. No surviving structure assumed.
+ST04,village,Shevardino,PS26,interpretation,"Aleksinky, 5 m. Manor on the right bank. Mixed signs. Interpreted extent only."
+ST05,village,Doronino,PS06,interpretation,"Doronina, 10 m. Red signs on both sides. Interpreted extent only."
+ST06,village,Utitsa,PS30,interpretation,"Stara Selnia, 17 m. Red marks on both sides of the road. Interpreted extent only."
+ST07,village,Valuevo,PS31,interpretation,"Valoueva, 20 m. Interpreted extent only."
+ST08,village,Fomkino,PS07,interpretation,"Schevardina, 15 m. Mixed signs by the mill. Interpreted extent only."
+ST09,village,Yelnya,PS32,interpretation,"GELNE, 50? m. Incomplete envelope at the sheet edge. Interpreted extent only."
+ST10,village,Myshino,PS18,interpretation,"Novo Selnia, 7 m. Restricted to visible cluster. Interpreted extent only."
+ST11,village,Aleksinki,PS01,interpretation,"Chateau. Estate candidate, central sign uncertain. Interpreted extent only."
+ST12,village,Knyazkovo,PS13,interpretation,"Kniaskovo, 2 m. Possible estate site only. D32–37 remain outside control. Interpreted extent only."
+BLU01,burned,Red building mark,PS30,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLU02,burned,Red building mark,PS30,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLU03,burned,Red building mark,PS30,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLU04,burned,Red building mark,PS30,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLU05,burned,Red building mark,PS30,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLU06,burned,Red building mark,PS30,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLU07,burned,Red building mark,PS30,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLU08,burned,Red building mark,PS30,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLU09,burned,Red building mark,PS30,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLU10,burned,Red building mark,PS30,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLU11,burned,Red building mark,PS30,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLU12,burned,Red building mark,PS30,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLU13,burned,Red building mark,PS30,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLU14,burned,Red building mark,PS30,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLU15,burned,Red building mark,PS30,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLU16,burned,Red building mark,PS30,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLU17,burned,Red building mark,PS30,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLU18,burned,Red building mark,PS30,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLU19,burned,Red building mark,PS30,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLDO01,burned,Red building mark,PS06,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLDO02,burned,Red building mark,PS06,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLDO03,burned,Red building mark,PS06,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLDO04,burned,Red building mark,PS06,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLDO05,burned,Red building mark,PS06,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLDO06,burned,Red building mark,PS06,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLDO07,burned,Red building mark,PS06,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLDO08,burned,Red building mark,PS06,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLDO09,burned,Red building mark,PS06,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLDO10,burned,Red building mark,PS06,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLDO11,burned,Red building mark,PS06,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLDO12,burned,Red building mark,PS06,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLDO13,burned,Red building mark,PS06,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLH01,burned,Red building mark,PS26,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLH02,burned,Red building mark,PS26,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLH03,burned,Red building mark,PS26,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLH04,burned,Red building mark,PS26,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLH05,burned,Red building mark,PS26,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLH06,burned,Red building mark,PS26,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLP01,structure,Dark building sign,PS26,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLP02,structure,Dark building sign,PS26,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLF01,outline,Unfilled building candidate,PS07,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLF02,outline,Unfilled building candidate,PS07,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLF03,outline,Unfilled building candidate,PS07,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLF04,outline,Unfilled building candidate,PS07,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLV01,outline,Unfilled building candidate,PS31,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLV02,outline,Unfilled building candidate,PS31,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLV03,outline,Unfilled building candidate,PS31,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLV04,outline,Unfilled building candidate,PS31,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLV05,outline,Unfilled building candidate,PS31,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLA01,outline,Unfilled building candidate,PS01,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLK01,outline,Manor outline candidate,PS13 D34,interpretation,Possible hollow symbol at the garden. Not an alignment control.
+BLY01,outline,Unfilled building candidate,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLY02,outline,Unfilled building candidate,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLY03,outline,Unfilled building candidate,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLY04,outline,Unfilled building candidate,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLY05,outline,Unfilled building candidate,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLY06,outline,Unfilled building candidate,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLM01,structure,Dark building sign,PS18,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLM02,structure,Dark building sign,PS18,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLM03,structure,Dark building sign,PS18,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLY07,church,Church of the Sign,PS32,interpretation,Znamenskaya. Crimson masonry sign on high ground.
+BLY08,structure,Tuilerie,PS32,interpretation,Brickworks group by weir. Possible drying sheds. Mill unlocated.
+BLH07,intact,Shevardino manor candidate,PS26,interpretation,Possible manor symbol. Function and survival unconfirmed.
+FT01,work,Shevardino Redoubt,R01,interpretation,"1 / A. Five guns in the legend. The authors allow three to five and describe coverage of Doronino and Shevardino. No embrasures depicted. Gorge left open provisionally despite near-closed sign."
+FT02,work,Sorbier Battery,R02 FB,interpretation,"B. Northern edge of timber. Compare 400 m east attribution with conflicting 300 and 500 m separation accounts, pp. 131 and 136."
+FT02a,work,Fouché Battery,FB,interpretation,B. Crease shears northern parapet. No displacement correction or artillery layout.
+HQJ,site,J · Imperial headquarters,R01,interpretation,"Napoleon. 5–6 September, Valuevo Heights. Reported 800 m NW of Valuevo and 3 km from A. Published star position, pp. 136–138. No occupied extent inferred."
+HQC,site,C · Command post,R01,interpretation,"Napoleon. 7 September until about 15:00. Published star position, pp. 136–138. No occupied extent inferred."
+HQK,site,K · Bivouac,R01,interpretation,"Napoleon. Overnight after the battle. Reported 100 m west of A near Doronino Kurgan. Published star position, pp. 136–138. No occupied extent inferred."
+RL21,kame,Shevardino kame,,interpretation,Qualitative hachure envelope. Relative ink weight only. No surveyed elevation or slope.
+RL22,kame,Doronino Kurgan,,interpretation,Qualitative hachure envelope. Relative ink weight only. No surveyed elevation or slope.
+RL23,rise,Southern kame,,interpretation,Qualitative hachure envelope. Relative ink weight only. No surveyed elevation or slope.
+RL24,rise,Western kame,,interpretation,Qualitative hachure envelope. Relative ink weight only. No surveyed elevation or slope.
+RL25,rise,Doronino spur,,interpretation,Qualitative hachure envelope. Relative ink weight only. No surveyed elevation or slope.
+RL26,scarp,Shevardino east bank,,interpretation,Qualitative hachure envelope. Relative ink weight only. No surveyed elevation or slope.
+RL27,scarp,Shevardino west bank,,interpretation,Qualitative hachure envelope. Relative ink weight only. No surveyed elevation or slope.
+RL28,scarp,Doronino bank,,interpretation,Qualitative hachure envelope. Relative ink weight only. No surveyed elevation or slope.
+RL29,scarp,Doronino bank,,interpretation,Qualitative hachure envelope. Relative ink weight only. No surveyed elevation or slope.
+RL30,kame,Utitsa Kurgan · west,UW R22,interpretation,Larger pale crown. UW and UE are about 162 m apart on paper. No unique modern summit or fixed gun position.
+RL31,kame,Utitsa Kurgan · east,UE R22,interpretation,Smaller pale crown. Compare Russian figures 54 and 70. Absolute locations remain unresolved.
+RL32,rise,Utitsa ridge,,interpretation,Qualitative hachure envelope. Relative ink weight only. No surveyed elevation or slope.
+RL33,rise,Utitsa village rise,,interpretation,Qualitative hachure envelope. Relative ink weight only. No surveyed elevation or slope.
+RL34,rise,Kurgan Height,,interpretation,Qualitative hachure envelope. Relative ink weight only. No surveyed elevation or slope.
+RL35,rise,Southern lunette rise,,interpretation,Qualitative hachure envelope. Relative ink weight only. No surveyed elevation or slope.
+RL36,rise,Northern lunette rise,,interpretation,Qualitative hachure envelope. Relative ink weight only. No surveyed elevation or slope.
+RL37,rise,Redan rise,,interpretation,Qualitative hachure envelope. Relative ink weight only. No surveyed elevation or slope.
+RL38,swale,Shallow depression,,interpretation,"Qualitative hachure envelope. Interpretation around meadow, no level or depth."
+RL39,swale,Shallow depression,,interpretation,"Qualitative hachure envelope. Interpretation around meadow, no level or depth."
+RL40,swale,Shallow depression,,interpretation,"Qualitative hachure envelope. Interpretation around meadow, no level or depth."
+RL41,rise,Konopleva Hill candidate,,interpretation,Qualitative hachure envelope. Relative ink weight only. No surveyed elevation or slope.
+BN01,crest,Utitsa crest trees,,interpretation,Row on west summit. Use as sighting feature remains interpretive.
+BN02,bank,Utitsa field corner,,interpretation,"Angular planting or scrub. Possible old boundary bank, cadastral link unproven."
+BN03,bank,Utitsa field edge,,interpretation,"Angular planting or scrub. Possible old boundary bank, cadastral link unproven."
+BN04,bank,Artyomki field corner,,interpretation,"Angular planting or scrub. Possible old boundary bank, cadastral link unproven."
+BN05,bank,Field corner west of Utitsa,,interpretation,"Angular planting or scrub. Possible old boundary bank, cadastral link unproven."
+BN06,hedge,Knyazkovo regrowth,,interpretation,Linear fallow growth. Intentional hedging not established.
+BN07,hedge,Knyazkovo strips,,interpretation,Linear fallow growth. Intentional hedging not established.
+BN08,hedge,Knyazkovo strips,,interpretation,Linear fallow growth. Intentional hedging not established.
+BN09,hedge,Knyazkovo strips,,interpretation,Linear fallow growth. Intentional hedging not established.
+BN10,bank,Myshino field corner candidate,,interpretation,"Angular planting or scrub. Possible old boundary bank, cadastral link unproven."
+WD17,timber,Sorbier timber · continuation,,interpretation,Provisional symbol class. Crisp edge and tall-tree marks. Species unknown.
+WD18,coppice,Utitsa Wood,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD19,thicket,Utitsa Wood,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD20,scrub,Utitsa Wood,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD21,sparse,Utitsa Wood,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD22,scrub,Utitsa Wood,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD23,coppice,Utitsa Wood,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD24,coppice,Utitsa Wood,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD25,coppice,Utitsa Wood,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD26,scrub,Utitsa Wood,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD27,thicket,Utitsa Wood,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD28,timber,Western timber candidate,,interpretation,Provisional symbol class. Crisp edge and tall-tree marks. Species unknown.
+WD29,timber,Doronino timber,,interpretation,Provisional symbol class. Crisp edge and tall-tree marks. Species unknown.
+WD30,timber,Western timber,,interpretation,Provisional symbol class. Crisp edge and tall-tree marks. Species unknown.
+WD31,wood,Setka wood,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD32,timber,Eastern timber · clearing edge,,interpretation,Provisional symbol class. Crisp edge and tall-tree marks. Species unknown.
+WD33,timber,Eastern timber · southern part,,interpretation,Provisional symbol class. Crisp edge and tall-tree marks. Species unknown.
+WD34,thicket,Utitsa Wood,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD35,coppice,Utitsa Wood,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD36,scrub,Utitsa Wood,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD37,thicket,Utitsa Wood,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD38,coppice,Upper Utitsa growth,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD39,timber,Utitsa garden-side stand,,interpretation,Provisional symbol class. Crisp edge and tall-tree marks. Species unknown.
+WD40,sparse,Roadside regrowth,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD41,scrub,Yelnya approach,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD42,thicket,Western approach wood,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD43,scrub,Eastern approaches,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+WD44,coppice,Eastern approaches,,interpretation,Provisional symbol class. Density varies within this margin. Divisions generalise changes of wash and stipple. Frame cuts may truncate the edge.
+AG13,meadow,Third plateau meadow,,interpretation,Interpreted from the wash and margins. Unshaded plots may be open ground. No crop attribution.
+AG14,garden,Shevardino manor garden,PS26,interpretation,Interpreted from the wash and margins. Unshaded plots may be open ground. No crop attribution.
+AG15,garden,Doronino garden,PS06,interpretation,Interpreted from the wash and margins. Unshaded plots may be open ground. No crop attribution.
+AG16,garden,Utitsa garden,PS30,interpretation,Interpreted from the wash and margins. Unshaded plots may be open ground. No crop attribution.
+AG18,meadow,Knyazkovo meadow,PS13,interpretation,Interpreted from the wash and margins. Unshaded plots may be open ground. No crop attribution.
+AG19,meadow,Knyazkovo meadow,PS13,interpretation,Interpreted from the wash and margins. Unshaded plots may be open ground. No crop attribution.
+AG20,arable,Utitsa south fields,PS30,interpretation,Interpreted from the wash and margins. Unshaded plots may be open ground. No crop attribution.
+AG21,field,Utitsa eastern cutting,PS30,interpretation,Interpreted from the wash and margins. Unshaded plots may be open ground. No crop attribution.
+AG22,field,Eastern square clearing,,interpretation,Interpreted from the wash and margins. Unshaded plots may be open ground. No crop attribution.
+AG23,meadow,Kamenka clearing,,interpretation,Interpreted from the wash and margins. Unshaded plots may be open ground. No crop attribution.
+AG24,meadow,Utitsa clearing,,interpretation,Interpreted from the wash and margins. Unshaded plots may be open ground. No crop attribution.
+AG25,arable,Field south of Utitsa,,interpretation,Interpreted from the wash and margins. Unshaded plots may be open ground. No crop attribution.
+AG26,meadow,Road meadow candidate,,interpretation,Interpreted from the wash and margins. Unshaded plots may be open ground. No crop attribution.
+AG27,arable,Doronino fields,,interpretation,Interpreted from the wash and margins. Unshaded plots may be open ground. No crop attribution.
+AG28,arable,Valuevo field,,interpretation,Interpreted from the wash and margins. Unshaded plots may be open ground. No crop attribution.
+AG29,garden,Aleksinki enclosure,PS01,interpretation,Interpreted from the wash and margins. Unshaded plots may be open ground. No crop attribution.
+AG30,meadow,Old road margin,,interpretation,Interpreted from the wash and margins. Unshaded plots may be open ground. No crop attribution.
+WD45,timber,Eastern timber · west margin,,interpretation,Provisional symbol class. Crisp edge and tall-tree marks. Species unknown.
+HY27,gully,Western Kolocha tributary,PS07,interpretation,Eastern fork of the channel above Fomkino. Dry stretches possible.
+HY28,gully,Tributary fork,PS07,interpretation,Branch rising in the open fields.
+HY29,gully,Western hollow,,interpretation,"Faint head, stops at plate limit."
+HY30,gully,Yelnya ravine,PS32,interpretation,Dry side valley. Exact outlet uncertain.
+WA07,pond,Yelenka pond,PS32,interpretation,Shown downstream of the weir. The authors query this ordering on p. 117. Kept as drawn.
+RL42,slope,Kolocha bluff west of Fomkino,,interpretation,Selected band or envelope of hachures. Qualitative relief only.
+RL43,slope,Valuevo slope,,interpretation,Selected band or envelope of hachures. Qualitative relief only.
+RL44,slope,Right bank by the mill,,interpretation,Selected band or envelope of hachures. Qualitative relief only.
+RL45,slope,Kolocha upper bank,,interpretation,Selected band or envelope of hachures. Qualitative relief only.
+RL46,slope,Setka gorge,,interpretation,Selected band or envelope of hachures. Qualitative relief only.
+RL47,slope,Setka bank,,interpretation,Selected band or envelope of hachures. Qualitative relief only.
+RL48,slope,Yelenka west bank,,interpretation,Selected band or envelope of hachures. Qualitative relief only.
+RL49,rise,Yelnya church spur,,interpretation,Selected band or envelope of hachures. Qualitative relief only.
+RL50,slope,Yelnya upper bank,,interpretation,Selected band or envelope of hachures. Qualitative relief only.
+RL51,slope,Utitsa bank,,interpretation,Selected band or envelope of hachures. Qualitative relief only.
+RL52,slope,Kolocha spur,,interpretation,Selected band or envelope of hachures. Qualitative relief only.
+RL53,slope,Aleksinki bank,,interpretation,Selected band or envelope of hachures. Qualitative relief only.
+BLYE01,structure,Dark building sign,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLYE02,structure,Dark building sign,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLYE03,structure,Dark building sign,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLYE04,structure,Dark building sign,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLYE05,structure,Dark building sign,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLYE06,structure,Dark building sign,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLYE07,structure,Dark building sign,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLYE08,structure,Dark building sign,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLYE09,structure,Dark building sign,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLYE10,structure,Dark building sign,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLYE11,structure,Dark building sign,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLYE12,structure,Dark building sign,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLYE13,structure,Dark building sign,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLYE14,structure,Dark building sign,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLYE15,structure,Dark building sign,PS32,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLFO01,structure,Dark building sign,PS07,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLFO02,structure,Dark building sign,PS07,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLFO03,structure,Dark building sign,PS07,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLFO04,structure,Dark building sign,PS07,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLFO05,structure,Dark building sign,PS07,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLFO06,structure,Dark building sign,PS07,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLVA01,structure,Dark building sign,PS31,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLVA02,structure,Dark building sign,PS31,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLVA03,structure,Dark building sign,PS31,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+BLVA04,structure,Dark building sign,PS31,interpretation,Individual sign or cluster centre. Symbol count and maison annotation are independent. No earlier state inferred.
+AG31,field,Western open field,PS07,interpretation,Limited to the unwashed interior of the bend.
+AG32,meadow,Doronino meadow tongue,PS06,interpretation,Pale wash at the forest edge.
+AG33,meadow,Western verge,PS30,interpretation,Roadside clearing. Extent of mown grass uncertain.
+AG34,meadow,Meadow beyond Utitsa,PS30,interpretation,Verges narrow toward the fork.
+AG35,field,Utitsa west clearing,PS30,interpretation,Opening between the road and marsh.
+AG36,field,Roadside opening,PS32,interpretation,Pale right-angled opening in the western wood.
+BN11,bank,Western boundary candidate,PS30,interpretation,Angular vegetation along the field edge. Cadastral relationship uncertain.
+BN12,hedge,Yelnya approach strip,PS32,interpretation,Linear planting candidate by the road. Agricultural function uncertain.

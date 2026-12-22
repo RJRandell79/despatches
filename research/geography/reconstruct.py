@@ -1,4 +1,4 @@
-"""Compile the central study from native M02 and Russian figure pixels."""
+"""Compile the central and southern studies from native M02 and Russian figure pixels."""
 
 import argparse
 from collections import Counter
@@ -21,21 +21,36 @@ A, B = (complex(*MODEL[k]) for k in ("a", "b"))
 SOURCE = "SRC-MAP-FR-001"
 KINDS = {
     "HY": "river stream channel ravine gully hollow pond",
-    "RD": "road post temporary track",
+    "WA": "pond marsh",
+    "BN": "bank hedge crest",
+    "HQ": "site",
+    "RD": "road old post temporary track",
     "ST": "village",
-    "BL": "burned intact outline church",
-    "WD": "wood scrub",
+    "BL": "burned intact outline church structure",
+    "WD": "wood scrub timber coppice sparse thicket",
     "AG": "garden meadow arable field",
     "FT": "work",
-    "RL": "slope",
-    "CR": "bridge crossing dam",
+    "RL": "slope scarp rise kame swale",
+    "CR": "bridge pair crossing dam",
     "UZ": "warning",
 }
-POLYGONS = "hollow pond village wood scrub garden meadow arable field warning church intact".split()
-DISPUTED = {"HY05", "HY07", "HY13", "CR05", "FT06"}
+POLYGONS = "hollow pond village wood scrub timber coppice sparse thicket marsh garden meadow arable field warning church intact".split()
+DISPUTED = {
+    "HY05",
+    "HY07",
+    "HY13",
+    "CR05",
+    "FT06",
+    "FT02a",
+    "FT02",
+    "BLK01",
+    "ST12",
+    "HY18",
+    "HY19",
+}
 # One open end per listed index. All others must meet another route.
 LIMITS = {
-    "RD01": [0, -1],
+    "RD01": [-1],
     "RD02": [-1],
     "RD04": [-1],
     "RD05": [-1],
@@ -43,11 +58,19 @@ LIMITS = {
     "RD08": [-1],
     "RD09": [-1],
     "RD10": [-1],
+    "RD13": [0],
+    "RD14": [0, -1],
+    "RD19": [0],
+    "RD20": [-1],
+    "RD21": [0, -1],
+    "RD22": [-1],
+    "RD23": [0],
 }
 
 
 def extra_plates():
     data = json.loads((DATA / "pressat-central.json").read_text())
+    data.update(json.loads((DATA / "pressat-south.json").read_text()))
     return {k: v for k, v in data.items() if "similarity" in v}
 
 
@@ -80,7 +103,7 @@ def intersections(g, h):
     return [hit] if hit.geom_type == "Point" else list(hit.geoms)
 
 
-def topology(db):
+def topology(db, kinds):
     def group(prefix):
         return {k: g for k, g in db.items() if k.startswith(prefix)}
 
@@ -98,6 +121,19 @@ def topology(db):
         (4, 5),
         (4, 10),
         (4, 11),
+        (1, 17),
+        (17, 18),
+        (17, 19),
+        (17, 20),
+        (17, 24),
+        (17, 25),
+        (18, 26),
+        (22, 23),
+        (17, 27),
+        (17, 28),
+        (17, 29),
+        (23, 30),
+        (27, 28),
     }
     found = set()
     for i, g in water.items():
@@ -119,14 +155,38 @@ def topology(db):
                 assert p.coords[0] in g.coords and p.coords[0] in h.coords, (i, j)
                 ends -= {e for e in ends if g.coords[e] == p.coords[0]}
         assert ends == set(LIMITS.get(i, [])), (i, ends)
-        for j, h in water.items():
+        for j, h in (water | group("WA")).items():
+            if h.geom_type == "Polygon":
+                assert g.disjoint(h), (i, j)
+                continue
             for p in intersections(g, h):
-                hits = [k for k, v in crossings.items() if v.equals(p)]
+                assert p.coords[0] in g.coords and p.coords[0] in h.coords, (i, j)
+                hits = [
+                    k for k, v in crossings.items() if v.equals(p) and kinds[k] != "dam"
+                ]
                 assert len(hits) == 1, (i, j, hits)
                 used.update(hits)
-    assert crossings.keys() - used == {"CR02", "CR05"}
+    # A weir and a passage are distinct records even where they coincide.
+    assert crossings.keys() - used == {
+        "CR02",
+        "CR05",
+        *(f"CR{i}" for i in range(28, 35)),
+    }
+    for route, crossing in [("RD15", "CR13"), ("RD16", "CR14")]:
+        assert kinds[crossing] == "pair"
+        assert roads["RD13"].intersects(roads[route])
+        assert crossings[crossing].intersects(roads[route])
+        assert crossings[crossing].intersects(water["HY17"])
+    assert roads["RD14"].intersects(crossings["CR15"])
+    assert roads["RD14"].intersects(db["ST06"])
+    assert roads["RD14"].intersects(db["ST09"])
+    for k, channel in zip(range(28, 35), [18, 18, 18, 19, 19, 17, 22]):
+        assert crossings[f"CR{k}"].intersects(water[f"HY{channel}"])
+    for k, channel in enumerate([18, 18, 19, 21, 17], 1):
+        assert db[f"WA0{k}"].intersects(water[f"HY{channel}"])
+    assert db["WA07"].intersects(water["HY22"])
     for i, g in group("BL").items():
-        for j, h in (water | roads).items():
+        for j, h in (water | roads | group("WA")).items():
             assert g.disjoint(h), (i, j)
     land = group("WD") | group("AG")
     for i, g in land.items():
@@ -149,25 +209,30 @@ def compile_map():
     sources = {s["id"] for s in json.loads((DATA / "sources.json").read_text())}
     idx = read("pressat-index.csv")
     field = read("field-evidence.csv")
+    landmarks = read("pressat-landmarks.csv")
     valid = (
         set(idx)
         | set(field)
         | set(read("drainage-picks.csv"))
         | set(read("pressat-picks.csv"))
-        | {"GH"}
+        | set(landmarks)
     )
+    sectors = ("central", "south")
     raw = [
         json.loads(l)
-        for l in (BASE / "observations/central.jsonl").read_text().splitlines()
+        for sector in sectors
+        for l in (BASE / f"observations/{sector}.jsonl").read_text().splitlines()
     ]
     obs = {o["id"]: o["runs"] for o in raw}
-    with (BASE / "central.csv").open() as f:
-        rows = list(csv.DictReader(f))
+    rows = []
+    for sector in sectors:
+        with (BASE / f"{sector}.csv").open() as f:
+            rows.extend(csv.DictReader(f))
     assert len(obs) == len(raw) == len(rows)
     features, db = [], {}
     for row in rows:
         key, k = row["id"], row["kind"]
-        assert key not in db and k in KINDS[key[:2]].split()
+        assert key not in db and k in KINDS[key[:2]].split(), key
         method = row["method"]
         assert method in (
             "trace",
@@ -197,7 +262,10 @@ def compile_map():
         names = (
             place
             if k == "village"
-            else next((idx[l] for l in links if l.startswith("PW")), None)
+            else next(
+                (idx[l] for l in links if key.startswith("HY") and l.startswith("PW")),
+                None,
+            )
         )
         if names:
             assert names["name"] == row["name"]
@@ -208,7 +276,7 @@ def compile_map():
             if key in DISPUTED
             else (
                 "confirmed"
-                if names or k == "post"
+                if names or k in ("post", "old")
                 else (
                     "unknown"
                     if k in ("crossing", "field", "pond", "track")
@@ -244,10 +312,28 @@ def compile_map():
             ),
             notes=row["notes"],
         )
+        if key in ("RL30", "RL31"):
+            mark = landmarks[links[0]]
+            runs = [("M02", [(int(mark["x"]), int(mark["y"]))])]
+            point, props["crownLonLat"] = next(native(runs, figures))
+            assert Polygon(local).covers(Point(point))
+        if key == "RD14":
+            props["historicalLabels"] = [
+                "Chemin de Mojaisk Praticable à l’Artillerie",
+                "Retraite des Russes",
+            ]
+        if k == "pair":
+            props["historicalLabels"] = ["Ponts"]
         features.append(
             dict(type="Feature", id=key, geometry=mapping(geom), properties=props)
         )
-    used = topology(db)
+    crowns = [
+        forward(*f["properties"]["crownLonLat"])
+        for f in features
+        if "crownLonLat" in f["properties"]
+    ]
+    assert len(crowns) == 2 and round(abs(crowns[1] - crowns[0]), 1) == 162.4
+    used = topology(db, {f["id"]: f["properties"]["kind"] for f in features})
     for f in features:
         props = f["properties"]
         assert all(props["confidence"].values()) and props["transformation"]
@@ -268,8 +354,10 @@ def compile_map():
 def coverage(fs, db):
     data = [f for f in fs if not f["id"].startswith("UZ")]
     counts = Counter(f["properties"]["confidence"]["identity"] for f in data)
+    crossing = Counter(f["properties"]["kind"] for f in fs if f["id"].startswith("CR"))
+    assert crossing == {"bridge": 6, "pair": 2, "dam": 8, "crossing": 18}
     summary = [
-        "# Central sector coverage · 2.3A visual review",
+        "# Central and southern coverage · 2.3A visual review",
         "",
         f"{len(fs)} new native records yield {len(data)} landscape features and {len(fs)-len(data)} paper warnings. "
         "The older 37 D and 15 alignment observations remain separate and can refer to the same sites. "
@@ -291,7 +379,10 @@ def coverage(fs, db):
         ("BL", "Building signs", ""),
         ("CR", "Crossing and dam candidates", ""),
         ("FT", "Fieldwork strokes", ""),
-        ("RL", "Hachure bands", ""),
+        ("RL", "Hachure bands and envelopes", ""),
+        ("WA", "Southern pools and marsh", "ha"),
+        ("BN", "Linear vegetation and boundary candidates", "km"),
+        ("HQ", "Historical position signs", ""),
     ]:
         group = [
             g
@@ -307,7 +398,9 @@ def coverage(fs, db):
         "",
         "Three isolated wash polygons and the Gorki hollow are additional candidates. Lengths include uncertain joins, dry valleys and unclassified tracks. Areas cover selected patches only. Open land includes unclassified fields, not a crop acreage. No extrapolation to the reported 127 km².",
         "",
-        "Against Russian Table 1 (p. 96), five provisional bridge signs, one dam candidate and six unresolved passages do not reconcile 31 bridges, >74 fords, 19 dams/weirs and four mills. No ford or mill building is fixed. The table has nine Kolocha bridges, eight labelled Pont. This study tentatively relates two to K04–05. Remaining identities are unassigned. See [limitations](unresolved.md).",
+        "Against Russian Table 1 (p. 96), six single bridge candidates and two pair sites could represent ten of 31 bridges. The pairs K01–02 and single sites K04–05 could account for six of nine Kolocha bridges. Eight Kolocha bridges are labelled Pont. No individual ford or mill building is fixed against >74 fords and four mills. Eight candidate dams against 19 reported. Eighteen passages lack structural classification. See [limitations](south.md).",
+        "",
+        "Polygon totals exclude the illustrative valley washes. Areas describe sampled portions of a post-battle map. There is no uniform sampling frame for comparison with the published 5.5% tall woodland, 35.4% scrub and coppice or 41.7% arable and other open ground.",
         "",
     ]
     return "\n".join(summary)

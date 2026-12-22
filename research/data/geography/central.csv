@@ -24,7 +24,7 @@ RD06,road,Stonets to Semyonovskoye,T02,composite,Eastern branch to the woodland 
 RD07,road,Village road across the plateau,PS25 D15,composite,Mixed plates. Exact alignment through village and Kamenka approaches uncertain. Stops at western study edge.
 RD08,road,Road east from Semyonovskoye,PS25,composite,End in woodland at trace limit.
 RD09,road,Eastern field road,PS25,composite,Trace limit at approach to eastern wood.
-RD10,track,Track past Kurgan Height,D16,interpretation,Study fig. 74 shows both temporary and permanent strokes. The junction near the ravine and the fold are uncertain. Ends at faint strokes.
+RD10,temporary,Track past Kurgan Height,D16,interpretation,Study fig. 74 shows both temporary and permanent strokes. The junction near the ravine and the fold are uncertain. Ends at faint strokes.
 RD11,temporary,Dotted route east of Gorki,T02,interpretation,"Dotted alignment, likely ephemeral. No date of use inferred."
 RD12,road,East woodland approach,,interpretation,Road through trees. Compare fig. 74 with the unmarked plan.
 CR01,bridge,Voinka post bridge,T01 D05,interpretation,One of the two candidates.
@@ -83,7 +83,7 @@ BLS09,burned,Red building mark,PS25,trace,Symbol centre only. The house annotati
 BLS10,burned,Red building mark,PS25,trace,Symbol centre only. The house annotation counts something different. Condition on 5–7 September unknown.
 AG01,garden,Borodino formal garden,PS05,interpretation,Extent of regular planting marks.
 AG02,garden,Garden rows,PS25,interpretation,Extent of regular planting marks.
-AG03,garden,Orchard candidate,,interpretation,Extent of regular planting marks.
+AG03,garden,Knyazkovo garden candidate,PS13 D36,interpretation,Regular planting marks. Extent and survival uncertain.
 AG04,meadow,Western meadow,,interpretation,Wash and pattern interpretation. Exact edge and land use uncertain.
 AG05,meadow,Kamenka meadow,,interpretation,Wash and pattern interpretation. Exact edge and land use uncertain.
 AG06,arable,Clearing by the southern lunette,,interpretation,Wash and pattern interpretation. Exact edge and land use uncertain.
@@ -100,7 +100,7 @@ WD04,wood,Tree cover,,interpretation,Drawn edge generalised. Density and species
 WD05,wood,Tree cover,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
 WD06,scrub,Scrub or open growth,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
 WD07,wood,Tree cover,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
-WD08,wood,Tree cover,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
+WD08,timber,Sorbier timber,,interpretation,Sharp edge and mature tree signs. Southern limit continues in WD17. Species unresolved.
 WD09,scrub,Scrub or open growth,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
 WD10,scrub,Scrub or open growth,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
 WD11,wood,Tree cover,,interpretation,Drawn edge generalised. Density and species unresolved. Clipped at study or plate limits.
@@ -122,15 +122,15 @@ FT11,work,Upper Gorki battery,R11,interpretation,"Upper height, identification p
 FT12,work,Bluff battery,R12,interpretation,Right bank work. Survey sign only.
 FT13,work,Bend battery,R12,interpretation,Right bank work. Survey sign only.
 FT14,work,Woodland battery,R12,interpretation,Right bank work. Survey sign only.
-RL01,slope,Northern bluff,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
-RL02,slope,Gorki Heights,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
-RL03,slope,Gorki defile,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL01,scarp,Northern bluff,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL02,scarp,Gorki Heights,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL03,scarp,Gorki defile,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
 RL04,slope,Lower Stonets,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
 RL05,slope,Stonets slopes,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
 RL06,slope,Kurgan Height,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
 RL07,slope,Ognik bank,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
-RL08,slope,Semyonovsky gorge,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
-RL09,slope,Western wall,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL08,scarp,Semyonovsky gorge,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
+RL09,scarp,Western wall,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
 RL10,slope,Kamenka valley,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
 RL11,slope,Village scarp,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
 RL12,slope,Upper valley,,interpretation,Band of historical hachures. Stroke spacing is decorative. No elevation or quantitative slope.
