@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Borodino · Despatches research atlas</title>
 <link rel="stylesheet" href="atlas.css">
+<link rel="stylesheet" href="landscape.css">
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -24,6 +25,7 @@
 <button id="plan" aria-label="Load local French plan"><svg><use href="#file"/></svg><span>Load plan</span></button>
 <input type="file" accept=".webp,image/webp" hidden id="fileInput">
 <button id="layersButton" aria-label="Layers"><svg><use href="#layers"/></svg><span>Layers</span></button>
+<a style="color:inherit" href="#field">Atlas</a>
 <button id="info" aria-label="Guide and sources">i</button>
 </header>
 <div id="notice" role="status" hidden></div>
@@ -96,7 +98,48 @@
 <p>Grid north · WGS84 local equidistant projection centred at 35.82° E, 55.52° N. Distances in metres. Uncertainty U022 remains open.</p>
 <a id="research" target="_blank" rel="noopener">Research and methods ↗</a>
 </dialog>
+<section id="landscape" aria-label="Battlefield atlas">
+  <div id="mast">
+    <div class="brand"><svg><use href="#compass"/></svg>Despatches</div>
+    <select id="mode" aria-label="View">
+      <option value="map">Reconstructed 1812</option>
+      <option value="plan">Historical manuscript</option>
+      <option value="modern">Modern landscape</option>
+      <option value="risk">Research confidence</option>
+    </select>
+    <button id="compare" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16"/><path d="M12 4V20"/></svg>Compare</button>
+    <button id="findLand" aria-label="Find a feature"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg><span>Find</span></button>
+    <button id="key" aria-label="Layers and map key"><svg><use href="#layers"/></svg><span>Layers</span></button>
+    <a href="#alignment" id="workbench">Alignment</a>
+  </div>
+  <div id="sheet">
+    <aside id="margin">
+      <div class="folio">DESPATCHES &nbsp; / &nbsp; I</div>
+      <h1>Borodino</h1>
+      <div class="date">5–7 September 1812</div>
+      <div class="ornament">✧</div>
+      <h2>Central sector</h2>
+      <p id="intro"></p>
+      <div id="keylist"></div>
+      <div id="edition">After Pressat, Chevrier &amp; Regnault<br>Geographical Reference v0.1</div>
+    </aside>
+    <div id="sheets">
+      <div class="leaf"><canvas id="paper" tabindex="0" aria-label="Central sector"></canvas></div>
+      <div class="leaf" hidden><canvas id="other" tabindex="0" aria-label="Comparison view"></canvas><select id="reference" aria-label="Compare with"><option value="plan">Historical manuscript</option><option value="map">Reconstructed 1812</option><option value="modern">Modern landscape</option><option value="risk">Research confidence</option></select></div>
+    </div>
+    <div id="maptools">
+      <button id="enlarge" aria-label="Zoom in">+</button><button id="shrink" aria-label="Zoom out">−</button>
+      <button id="home" title="Central sector" aria-label="Reset central sector"><svg><use href="#target"/></svg></button>
+      <button id="measure" title="Measure between two points" aria-label="Measure distance" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M2 15L15 2L22 9L9 22ZM6 11L9 14M10 7L13 10M14 3L17 6"/></svg></button>
+    </div>
+    <div id="drawer" hidden><button id="shut" aria-label="Close panel">×</button><div id="content"></div></div>
+    <div id="missing" hidden><button id="loadLocal">Load original plan</button><span></span></div>
+    <div id="readout" hidden></div>
+  </div>
+  <div id="foot"><span>Borodino · Central sector</span><span id="where"></span><a href="#alignment">Alignment</a><span>Provisional · 2.3A</span></div>
+</section>
 <script src="survey.js"></script>
 <script src="atlas.js"></script>
+<script src="landscape.js"></script>
 </body>
 </html>

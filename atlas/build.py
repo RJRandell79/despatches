@@ -9,6 +9,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / "research/geography"))
+from reconstruct import products, extra_plates
 from targets import targets
 from settlements import records
 from drainage import plates
@@ -79,9 +80,30 @@ def snapshot():
         if ref and ref["longitude"] and ref["latitude"]:
             q = forward(float(ref["longitude"]), float(ref["latitude"]))
             row["proxy"] = [q.real, q.imag]
+            row.update(lon=float(ref["longitude"]),lat=float(ref["latitude"]))
             row["proxyNote"] = ref["classification"]
             row["proxyName"] = ref["name"]
     return dict(places=places, drainage=estate_review(), targets=targets(), points=points, checks=checks, models=models, outlines=outlines, sha=SHA)
+
+
+def landscape():
+    # Serialize the validated interchange product in the atlas metric frame.
+    for path, content in products().items():
+        if path.read_text() != content:
+            raise SystemExit("Stale reconstruction. Run reconstruct.py --write")
+    result = []
+    for f in json.loads((DATA/"geography/central.geojson").read_text())["features"]:
+        geom = f["geometry"]
+        coords = geom["coordinates"]
+        if geom["type"] == "Polygon":
+            coords = coords[0][:-1]
+        elif geom["type"] == "Point":
+            coords = [coords]
+        xy = [forward(*p) for p in coords]
+        result.append(dict(id=f["id"],shape=geom["type"],**f["properties"],
+                           xy=[[round(q.real,3),round(q.imag,3)] for q in xy]))
+    shade = (DATA/"geography/modern-shade.png").read_bytes()
+    return "survey.shade='data:image/png;base64,"+base64.b64encode(shade).decode()+"';\n"+"survey.land=" + json.dumps(result,ensure_ascii=False,separators=(",",":")) + ";\n"
 
 
 def main():
@@ -92,16 +114,17 @@ def main():
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     bundle = "const survey = "+json.dumps(snapshot(),ensure_ascii=False,indent=2)+";\n"
+    bundle += landscape()
     dest = HERE/"survey.js"
     if args.write:
         dest.write_text(bundle,encoding="utf8")
     elif dest.read_text(encoding="utf8") != bundle:
         raise SystemExit("Stale survey.js, regenerate with --write")
     if args.private or args.output or args.plates:
-        if not args.private or not args.output or args.output.resolve().is_relative_to(ROOT):
-            parser.error("Supply --private WEBP and a new --output outside the repository")
-        raw = args.private.read_bytes()
-        if hashlib.sha256(raw).hexdigest() != SHA:
+        if not args.output or (args.plates and not args.private) or args.output.resolve().is_relative_to(ROOT):
+            parser.error("Supply a new --output outside Git and include --private WEBP if using plates")
+        raw = args.private.read_bytes() if args.private else None
+        if raw is not None and hashlib.sha256(raw).hexdigest() != SHA:
             parser.error("Expected unmodified IMG_5901.webp")
         if args.plates:
             import pymupdf
@@ -109,6 +132,7 @@ def main():
                 parser.error("Unexpected Russian edition")
             regions = json.loads((DATA/"pressat-regions.json").read_text())
             regions.update(plates())
+            regions.update(extra_plates())
             with pymupdf.open(args.plates) as doc:
                 for item in regions.values():
                     crop = doc.extract_image(item["xref"])
@@ -117,9 +141,13 @@ def main():
             bundle += "survey.plates=" + json.dumps(regions) + ";"
         html = (HERE/"index.html").read_text(encoding="utf8")
         html = html.replace('<link rel="stylesheet" href="atlas.css">',"<style>"+(HERE/"atlas.css").read_text()+"</style>")
-        html = html.replace('<script src="survey.js"></script>',"<script>"+bundle+"survey.image='data:image/webp;base64,"+base64.b64encode(raw).decode()+"';</script>")
+        if raw:
+            bundle += "survey.image='data:image/webp;base64,"+base64.b64encode(raw).decode()+"';"
+        html = html.replace('<script src="survey.js"></script>',"<script>"+bundle+"</script>")
+        html = html.replace('<link rel="stylesheet" href="landscape.css">',"<style>"+(HERE/"landscape.css").read_text()+"</style>")
+        html = html.replace('<script src="landscape.js"></script>',"<script>"+(HERE/"landscape.js").read_text()+"</script>")
         html = html.replace('<script src="atlas.js"></script>',"<script>"+(HERE/"atlas.js").read_text()+"</script>")
-        assert 'src="' not in html and "data:image/webp" in html
+        assert 'src="' not in html and ("data:image/webp" in html) == bool(raw)
         with args.output.open("x",encoding="utf8") as f:
             f.write(html)
     print("Verified 8 models, 15 observations and 6 common checks")

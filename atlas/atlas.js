@@ -34,6 +34,7 @@ function world(v, [x, y]) {
   return [v.center[0] + (x - v.w / 2) / v.scale, v.center[1] - (y - v.h / 2) / v.scale];
 }
 function sync(v) {
+  if (v.onSync) return v.onSync(v);
   active = v;
   if (linked())
     for (const other of views) {
@@ -105,7 +106,7 @@ for (const p of survey.drainage) {
   $("drainList").add(new Option(p.id+" · "+p.site+" · "+p.figure,p.id));
 }
 const pickSource = d => d.figure === "M02" ? "M02 WebP" : "Fig. "+d.figure;
-const plateNames = {69:"Knyazkovo",61:"Maloye",81:"Psarevo",83:"Rykachevo",87:"Stonets estates",51:"Cirque",59:"Stonets",63:"River mouths",100:"Sheet damage",146:"Registration mesh",52:"Gorki",53:"Doronino",54:"Utitsa",55:"Semyonovsky stream",58:"Kolocha",68:"Field boundaries"};
+const plateNames = {74:"Roads",92:"Central works",94:"Borodino",95:"Gorki works",69:"Knyazkovo",61:"Maloye",81:"Psarevo",83:"Rykachevo",87:"Stonets estates",51:"Cirque",59:"Stonets",63:"River mouths",100:"Sheet damage",146:"Registration mesh",52:"Gorki",53:"Doronino",54:"Utitsa",55:"Semyonovsky stream",58:"Kolocha",68:"Field boundaries"};
 const plates = survey.plates || {};
 for (const [id, plate] of Object.entries(plates)) {
   $("plateList").add(new Option(id + " · " + plateNames[id], id));
@@ -487,7 +488,7 @@ function navigation(v) {
       : { center: p, span: 0 };
   }
   c.onpointerdown = (e) => {
-    active = v;
+    if (!v.onSync) active = v;
     c.setPointerCapture(e.pointerId);
     start = location(e);
     pointers.set(e.pointerId, start);
@@ -496,6 +497,7 @@ function navigation(v) {
   c.onpointermove = (e) => {
     const p = location(e);
     if (!pointers.has(e.pointerId)) {
+      if (v.onHover) return v.onHover(p);
       if (!v.hits) return;
       c.style.cursor = hit(v, p) ? "pointer" : "grab";
       return;
@@ -509,8 +511,11 @@ function navigation(v) {
   };
   c.onpointerup = (e) => {
     if (tap && pointers.has(e.pointerId)) {
-      const k = hit(v, location(e));
-      if (k) inspect(k);
+      if (v.onTap) v.onTap(location(e));
+      else {
+        const k = hit(v, location(e));
+        if (k) inspect(k);
+      }
     }
     pointers.delete(e.pointerId);
     tap = false;
@@ -525,7 +530,7 @@ function navigation(v) {
     { passive: false },
   );
   c.onfocus = () => {
-    active = v;
+    if (!v.onSync) active = v;
   };
   c.onkeydown = (e) => {
     const dir = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1] }[
@@ -696,6 +701,7 @@ async function loadPlan(url) {
   await next.decode();
   if (next.width !== 1373 || next.height !== 1536) throw Error("Incorrect dimensions");
   image = next;
+  window.dispatchEvent(new Event("planready"));
   message("");
   requestDraw();
   $("plan").querySelector("span").textContent = "Plan loaded";

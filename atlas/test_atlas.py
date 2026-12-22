@@ -15,7 +15,7 @@ with sync_playwright() as p:
                                 has_touch=mobile, is_mobile=mobile)
         page.on("pageerror", lambda error: errors.append(str(error)))
         page.on("request", lambda req: errors.append(req.url) if req.url.startswith("http") else None)
-        page.goto((root / "index.html").as_uri())
+        page.goto((root / "index.html").as_uri()+"#alignment")
         page.wait_for_function("views.every(v => v.hits?.length)")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         assert "491.0 m" in page.inner_text("#statsA")

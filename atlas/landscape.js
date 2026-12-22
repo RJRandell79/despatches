@@ -1,0 +1,1043 @@
+"use strict";
+// All feature coordinates are metres east and north. Ornament lives only here.
+(() => {
+  const atlas = $("landscape"),
+    land = survey.land,
+    byId = new Map(land.map((f) => [f.id, f]));
+  const layers = {
+    HY: "Rivers and streams",
+    basin: "Ponds and marshes",
+    CR: "Crossings",
+    RD: "Roads",
+    ST: "Settlements",
+    BL: "Buildings",
+    WD: "Woodland",
+    AG: "Agricultural land",
+    FT: "Fortifications",
+    RL: "Relief",
+    old: "Historical labels",
+    names: "Reconciled labels",
+    UZ: "Research uncertainty",
+    pins: "Control points",
+    grid: "500 m grid",
+  };
+  const visible = new Set(Object.keys(layers).filter((k) => !["old", "UZ", "grid", "pins"].includes(k)));
+  const order = ["AG", "WD", "RL", "basin", "HY", "ST", "RD", "FT", "BL", "CR", "UZ"];
+  const colour = { river: "#547e89", stream: "#628d98", ink: "#453929", work: "#80492f" };
+  let selectedFeature,
+    queuedDraw = false,
+    split = false,
+    opacity = 0,
+    plate = "",
+    measuring = false,
+    ends = [];
+  const views2 = ["paper", "other"].map((key, i) => {
+    const v = {
+      canvas: $(key),
+      center: [400, -100],
+      scale: 0.15,
+      hits: [],
+      mode: () => $(i ? "reference" : "mode").value,
+    };
+    v.onSync = () => {
+      for (const p of views2) {
+        p.center = v.center.slice();
+        p.scale = v.scale;
+      }
+      schedule();
+    };
+    v.onTap = (p) => tap(v, p);
+    v.onHover = (p) => position(world(v, p));
+    navigation(v);
+    return v;
+  });
+  const first = views2[0];
+  const median = (f) => f.xy[Math.floor(f.xy.length / 2)];
+  const random = (seed) => {
+    let n = 1;
+    for (const a of seed) n = (Math.imul(n, 31) + a.charCodeAt(0)) >>> 0;
+    return () => (n = (Math.imul(n, 1664525) + 1013904223) >>> 0) / 4294967296;
+  };
+  const noise = document.createElement("canvas");
+  noise.width = noise.height = 320;
+  const nc = noise.getContext("2d"),
+    pixels = nc.createImageData(320, 320),
+    rand = random("paper");
+  for (let i = 0; i < pixels.data.length; i += 4) {
+    pixels.data.set(rand() < 0.5 ? [88, 58, 24, rand() * 19] : [255, 253, 219, rand() * 57], i);
+  }
+  nc.putImageData(pixels, 0, 0);
+  const line = (pts, close = false) => {
+    const path = new Path2D();
+    for (const pt of pts) path.lineTo(...pt);
+    if (close) path.closePath();
+    return path;
+  };
+  const localPath = (pts) =>
+    line(
+      pts.map(([x, y]) => [x, -y]),
+      true,
+    );
+  // Stable, clipped groups of canopy symbols. No individual tree records.
+  function engrave(f) {
+    const [x0, y0, x1, y1] = f.bounds,
+      rnd = random(f.id);
+    const wood = f.kind === "wood",
+      step = wood ? 25 : 33;
+    const dots = new Path2D(),
+      crowns = new Path2D(),
+      hatch = new Path2D();
+    for (let y = -y1; y < -y0 + step; y += step)
+      for (let x = x0; x < x1 + step; x += step) {
+        const a = x + (rnd() - 0.5) * step,
+          b = y + (rnd() - 0.5) * step,
+          r = (wood ? 14 : 10) * (0.55 + rnd() * 0.85);
+        if (rnd() < 0.14 + 0.13 * Math.sin(a / 52) * Math.cos(b / 71)) continue;
+        dots.moveTo(a + r, b);
+        dots.arc(a, b, r, 0, Math.PI * 2);
+        crowns.moveTo(a - r, b + r * 0.3);
+        crowns.bezierCurveTo(
+          a - 1.5 * r,
+          b - r * 0.3,
+          a - r * 0.65,
+          b - r * 0.75,
+          a - r * 0.45,
+          b - r * 0.65,
+        );
+        crowns.bezierCurveTo(a, b - r * 1.55, a + r * 0.66, b - r, a + r * 0.75, b - r * 0.3);
+        crowns.quadraticCurveTo(a + r * 1.5, b + r * 0.65, a + r * 0.22, b + r * 0.65);
+        crowns.lineTo(a - r * 0.6, b + r * 0.7);
+        crowns.closePath();
+        hatch.moveTo(a, b + r * 0.5);
+        hatch.lineTo(a, b + r * 1.18);
+        hatch.lineTo(a + r * 0.78, b + r * 1.18);
+        for (let j = 0; j < 3; j++) {
+          hatch.moveTo(a + r * (j * 0.33 - 0.3), b + r * 0.5);
+          hatch.lineTo(a + r * (j * 0.33 + 0.03), b - r * (0.12 + rnd() * 0.33));
+        }
+      }
+    // Feather the boundary with a narrow band of ink, never changing the polygon.
+    const edge = new Path2D();
+    for (let i = 0; i < f.xy.length; i++) {
+      const [x, y] = f.xy[i],
+        [dx, dy] = minus(f.xy[(i + 1) % f.xy.length], f.xy[i]);
+      const n = Math.ceil(Math.hypot(dx, dy) / 12);
+      for (let j = 0; j < n; j++) {
+        const r = 3 + 8 * rnd(),
+          a = x + (dx * j) / n,
+          b = -y - (dy * j) / n;
+        edge.moveTo(a + r, b);
+        edge.arc(a, b, r, 0, 2 * Math.PI);
+      }
+    }
+    f.ornament = { dots, crowns, hatch, edge };
+  }
+  for (const f of land) {
+    f.group = ["pond", "hollow"].includes(f.kind) ? "basin" : f.id.slice(0, 2);
+    const xs = f.xy.map((p) => p[0]),
+      ys = f.xy.map((p) => p[1]);
+    f.bounds = [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
+    f.focus = [(f.bounds[0] + f.bounds[2]) / 2, (f.bounds[1] + f.bounds[3]) / 2];
+    f.poly = f.shape === "Polygon";
+    if (f.group === "WD") {
+      f.path = localPath(f.xy);
+      engrave(f);
+    }
+  }
+  land.sort((a, b) => order.indexOf(a.group) - order.indexOf(b.group));
+  const shade = new Image();
+  shade.onload = schedule;
+  shade.src = survey.shade;
+  function schedule() {
+    if (queuedDraw || atlas.hidden) return;
+    queuedDraw = true;
+    requestAnimationFrame(() => {
+      queuedDraw = false;
+      for (const v of split ? views2 : [first]) if (v.w && v.h) paint(v);
+      position(first.center);
+      const want = [$("mode").value, split && $("reference").value].includes("plan") || opacity > 0;
+      $("missing").hidden = !want || !!image;
+      $("missing").lastElementChild.textContent = $("notice").textContent.includes("Wrong")
+        ? " Wrong reproduction"
+        : "";
+    });
+  }
+  function sizeViews() {
+    for (const v of views2) {
+      v.w = v.canvas.clientWidth;
+      v.h = v.canvas.clientHeight;
+      v.dpr = Math.min(2, devicePixelRatio || 1);
+      v.canvas.width = Math.round(v.w * v.dpr);
+      v.canvas.height = Math.round(v.h * v.dpr);
+    }
+    schedule();
+  }
+  function locate(p, scale) {
+    first.center = p;
+    first.scale = scale;
+    first.onSync();
+  }
+  function reset() {
+    const s = Math.min((first.w - 36) / 5350, (first.h - 55) / 5450);
+    locate([510, -110], first.w < 500 && !split ? Math.min(0.14, (first.h - 45) / 4190) : s);
+  }
+  function position([x, y]) {
+    $("where").textContent = "E " + signed(x) + "   ·   N " + signed(y) + " m";
+  }
+  function background(c, v) {
+    if (!v.texture || v.texture.width !== v.canvas.width || v.texture.height !== v.canvas.height) {
+      v.texture = document.createElement("canvas");
+      v.texture.width = v.canvas.width;
+      v.texture.height = v.canvas.height;
+      const paper = v.texture.getContext("2d");
+      paper.scale(v.dpr, v.dpr);
+      paperTexture(paper, v);
+    }
+    c.drawImage(v.texture, 0, 0, v.w, v.h);
+  }
+  function paperTexture(c, v) {
+    const gr = c.createRadialGradient(
+      v.w * 0.46,
+      v.h * 0.42,
+      0,
+      v.w * 0.5,
+      v.h * 0.5,
+      Math.hypot(v.w, v.h) * 0.61,
+    );
+    gr.addColorStop(0, "#f9f3e3");
+    gr.addColorStop(0.72, "#f0e7cf");
+    gr.addColorStop(1, "#dfceaa");
+    c.fillStyle = gr;
+    c.fillRect(0, 0, v.w, v.h);
+    c.fillStyle = c.createPattern(noise, "repeat");
+    c.fillRect(0, 0, v.w, v.h);
+  }
+  function manuscript(c, v, alpha) {
+    if (!image || !alpha) return;
+    c.save();
+    const [x, y] = screen(v, models.area.b),
+      [a, b] = models.area.a.map((n) => n * v.scale);
+    c.transform(a, -b, b, a, x, y);
+    c.globalAlpha = alpha;
+    c.drawImage(image, 0, 0);
+    const region = plates[plate];
+    if (region?.image.naturalWidth) {
+      const [[r, s, u], [t, w, z]] = region.similarity.matrix;
+      c.transform(r, t, s, w, u, z);
+      c.drawImage(region.image, 0, 0);
+    }
+    c.restore();
+  }
+  function stroke(c, p, col, w, dashes = []) {
+    c.strokeStyle = col;
+    c.lineWidth = w;
+    c.setLineDash(dashes);
+    c.stroke(p);
+    c.setLineDash([]);
+  }
+  function fill(c, p, col) {
+    c.fillStyle = col;
+    c.fill(p);
+  }
+  function dot(x, y, r) {
+    const p = new Path2D();
+    p.arc(x, y, r, 0, 2 * Math.PI);
+    return p;
+  }
+  function trees(ctx, v, f) {
+    // Cache ornament only. Bound the longest side and reuse across pan and pinch.
+    const [left, bottom, right, top] = f.bounds,
+      width = right - left + 30,
+      height = top - bottom + 30;
+    const level = v.scale < 0.1 ? 0.09 : v.scale < 0.24 ? 0.16 : v.scale < 0.52 ? 0.35 : 0.75;
+    const density = Math.min(1200 / Math.max(width, height), level * 2);
+    const [x, y] = screen(v, [left - 15, top + 15]);
+    if (f.cache?.level !== level) {
+      const plate = document.createElement("canvas");
+      plate.width = Math.ceil(width * density);
+      plate.height = Math.ceil(height * density);
+      const c = plate.getContext("2d");
+      c.scale(density, density);
+      c.translate(15 - left, top + 15);
+      printTrees(c, f, level);
+      f.cache = { level, plate };
+    }
+    const plate = f.cache.plate;
+    ctx.drawImage(plate, x, y, (plate.width * v.scale) / density, (plate.height * v.scale) / density);
+  }
+  function printTrees(c, f, s) {
+    c.save();
+    fill(c, f.ornament.edge, "#67764970");
+    stroke(c, f.ornament.edge, "#5e724666", Math.max(0.35 / s, 0.6));
+    c.clip(f.path);
+    const { dots, crowns, hatch } = f.ornament;
+    fill(c, dots, "#4b644930");
+    if (s > 0.087) {
+      fill(c, crowns, "#e0e5b16b");
+      stroke(c, crowns, "#435c3de0", Math.max(0.46 / s, 0.85));
+    }
+    if (s > 0.12) stroke(c, hatch, "#485739a8", Math.max(0.55 / s, 0.73));
+    c.restore();
+  }
+  function hachures(c, pts, f, s) {
+    const rnd = random(f.id),
+      path = new Path2D();
+    for (let i = 1; i < pts.length; i++) {
+      const [x, y] = pts[i - 1],
+        [a, b] = minus(pts[i], pts[i - 1]),
+        len = Math.hypot(a, b);
+      if (!len) continue;
+      const u = a / len,
+        t = b / len,
+        count = Math.ceil(len / Math.max(2.3, 6 * s));
+      for (let j = 0; j < count; j++) {
+        const n = (j + 0.15 * rnd()) / count,
+          l = (0.58 + rnd() * 0.64) * Math.max(5, s * 54);
+        path.moveTo(x + a * n + t * l * 0.38, y + b * n - u * l * 0.38);
+        path.lineTo(x + a * n - t * l * 0.62 + u * l * 0.11, y + b * n + u * l * 0.62 + t * l * 0.11);
+      }
+    }
+    stroke(c, path, "#795e3e99", Math.max(0.64, s * 0.84));
+  }
+  // Round the ink join only. Keep junctions, endpoints and raw vertex data.
+  const joints = new Set();
+  const seen = new Set();
+  for (const f of land)
+    for (const p of f.xy) {
+      const key = p.join();
+      if (seen.has(key)) joints.add(key);
+      seen.add(key);
+    }
+  function inkPath(pts, poly, s, source) {
+    const path = new Path2D(),
+      n = pts.length;
+    const mix = (p, q) => {
+      const t = Math.min(0.28, (s * 13) / Math.max(0.001, distance(minus(q, p))));
+      return [p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t];
+    };
+    for (let i = 0; i < n; i++) {
+      const p = pts[i];
+      if ((!poly && (i === 0 || i === n - 1)) || joints.has(source[i].join())) path.lineTo(...p);
+      else {
+        path.lineTo(...mix(p, pts[(i + n - 1) % n]));
+        path.quadraticCurveTo(...p, ...mix(p, pts[(i + 1) % n]));
+      }
+    }
+    if (poly) path.closePath();
+    return path;
+  }
+  function feature(c, v, f, pts) {
+    const s = v.scale,
+      k = f.kind,
+      g = f.group,
+      [x, y] = pts[0];
+    const p = g === "HY" || g === "WD" || g === "AG" ? inkPath(pts, f.poly, s, f.xy) : line(pts, f.poly);
+    const pen = (col, w, dashes) => stroke(c, p, col, w, dashes);
+    const wash = (col) => fill(c, p, col);
+    let hit = p,
+      w = 12;
+    if (g === "WD") {
+      wash(k === "wood" ? "#9aaa83" : "#c0c3a1");
+      trees(c, v, f);
+      pen("#52604099", 0.7, [1, 2]);
+    } else if (g === "AG") {
+      wash({ garden: "#abba86", field: "#eadbb5", arable: "#dfce9f", meadow: "#ced3a8" }[k]);
+      pen("#86785199", 0.8);
+      c.save();
+      c.clip(p);
+      const [l, b, r, t] = f.bounds,
+        span = r - l + t - b;
+      const path = new Path2D(),
+        step = Math.max(4 / s, k === "garden" ? 21 : 12);
+      for (let i = 0; i < span; i += step) {
+        if (k === "garden") {
+          if (i > r - l) break;
+          for (let j = 0; j < t - b; j += step)
+            path.addPath(dot(...screen(v, [l + i, b + j]), Math.max(0.8, 5 * s)));
+        } else {
+          path.moveTo(...screen(v, [l + i, t]));
+          path.lineTo(...screen(v, [l + i - t + b, b]));
+        }
+      }
+      if (k === "garden") fill(c, path, "#536136");
+      else stroke(c, path, "#846f4940", 0.65);
+      c.restore();
+    } else if (g === "RL") {
+      hachures(c, pts, f, s);
+    } else if (g === "HY") {
+      const river = k === "river",
+        dry = k === "ravine" || k === "gully";
+      const width = river ? Math.max(3.8, 20 * s) : Math.max(1.9, s * 8);
+      if (dry) {
+        pen("#89745244", Math.max(4, s * 35));
+        pen("#856e4c", 1, [3, 3]);
+      } else {
+        pen("#8ba69c35", width + Math.max(4, 23 * s));
+        pen(colour.river, width + 1.2);
+        pen(river ? "#97bac0" : "#9ebfc0", width);
+        if (width > 6) pen("#dce6d7", 0.6, [19, 3, 6, 2]);
+        w += width;
+      }
+    } else if (g === "basin") {
+      wash(k === "hollow" ? "#b2aa89" : "#99b4ab");
+      pen("#5e7978", 1.2, [3, 2]);
+    } else if (g === "ST") {
+      wash("#c8a07240");
+      pen("#8e634878", 0.9, [2, 3]);
+    } else if (g === "RD") {
+      if (k === "post" || k === "road") {
+        const r = k === "post" ? Math.max(4.4, s * 17) : Math.max(1.7, s * 8);
+        pen(k === "post" ? "#885434" : "#806546", r + 1.55);
+        pen(k === "post" ? "#e9b878" : "#faf0d7", r);
+        if (r > 6) pen("#a57647", 0.7, [6, 5]);
+        w += r;
+      } else pen("#896a4a", 1.4, k === "temporary" ? [2, 3] : [6, 3]);
+    } else if (g === "BL") {
+      if (f.poly) {
+        wash("#71503e");
+        pen("#503927", 1.1);
+      } else {
+        const a = Math.max(2.9, 13 * s);
+        hit = new Path2D();
+        hit.rect(x - a * 0.56, y - a * 0.37, a * 1.12, a * 0.74);
+        fill(c, hit, k === "outline" ? "#fff2d8" : "#b75a40");
+        stroke(c, hit, "#6a4130", 0.87);
+      }
+      if (k === "church") {
+        const cross = line([
+          [x, y + 3],
+          [x, y - 10],
+        ]);
+        cross.moveTo(x - 4, y - 6);
+        cross.lineTo(x + 4, y - 6);
+        stroke(c, cross, "#f9f3dc", 3.8);
+        stroke(c, cross, colour.ink, 1.7);
+      }
+    } else if (g === "FT") {
+      pen("#faf2d8", Math.max(5.4, 11 * s));
+      pen("#633820", Math.max(3.6, 9 * s));
+      pen("#b17148", Math.max(1.7, 5 * s));
+      pen("#f2d6a1", 1, [1.5, 3]);
+    } else if (g === "CR") {
+      const a = Math.max(3, s * 9);
+      hit = dot(x, y, a + 2);
+      if (k === "crossing") {
+        fill(c, hit, "#f5e8c8");
+        stroke(c, hit, "#8f6842", 1, [2, 2]);
+      } else {
+        c.save();
+        c.translate(x, y);
+        c.rotate({ CR01: -0.12, CR02: 0.15, CR03: 0.77, CR04: -0.78, CR05: 0.8, CR06: 1.8 }[f.id]);
+        c.fillStyle = "#fbebc4";
+        c.fillRect(-a * 1.45, -a, a * 2.9, a * 2);
+        for (const sign of [-1, 1])
+          stroke(
+            c,
+            line([
+              [-a * 1.65, sign * a * 1.32],
+              [-a, sign * a],
+              [a, sign * a],
+              [a * 1.65, sign * a * 1.32],
+            ]),
+            "#544532",
+            1.55,
+          );
+        c.restore();
+      }
+    } else if (g === "UZ") {
+      wash("#c3713230");
+      pen("#af5b30", 1.5, [6, 5]);
+    }
+    if (selectedFeature === f) {
+      stroke(c, hit, "#ac431d", 3, [5, 3]);
+      if (f.shape === "Point") stroke(c, dot(x, y, 12), "#ac431d", 2);
+    }
+    v.hits.push({ f, p: hit, w });
+  }
+  // Label anchor indices and typographic offsets, never additional geography.
+  const captions = [
+    ["ST01", null, 0, -1, 0],
+    ["ST02", null, 0, -1, 0],
+    ["ST03", null, 0, -1, 0],
+    ["FT06", "Raevsky Battery", 1, 1, 0],
+    ["FT05", "Bagration flèches", -1, 1, 0],
+    ["HY01", "Kolocha", -1, -1, -0.5, 0, 28],
+    ["HY03", "Stonets", 0, 1, -0.24, 0, 60],
+    ["HY02", "Voinka", -1, 0, -0.04, 0, 16],
+    ["HY05", "Kamenka", 0, -1, -1.48, 0, 29],
+    ["HY04", "Semyonovsky", 0, 1, 0.78, 0, 55],
+    ["HY06", "Ognik Ravine", 1, -1, 0.58, 0.1, 14],
+    ["RD01", "New Smolensk Road", 0, -1, -0.39, 0, 2],
+    ["FT13", "Gorki Heights", 1, 1, -0.32, 0.1],
+    ["FT07", null, 1, -1, 0, 0.33],
+    ["FT10", null, -1, 1, 0, 0.38],
+    ["FT05", "Northern lunette", 1, -1, 0, 0.38],
+    ["FT04", null, 1, 0, 0, 0.32],
+    ["FT03", null, 1, 0, 0, 0.32],
+    ["FT08", null, -1, 1, 0, 0.32],
+    ["FT09", null, 1, -1, 0, 0.32],
+    ["BL01", "Smolensk Church", 1, 0, 0, 0.34],
+    ["AG01", "Formal garden", -1, 0, 0, 0.9],
+    ["CR03", "Post bridge", 1, 1, 0, 0.68],
+    ["HY07", "Mill channel ?", 1, 1, 0, 0.77],
+  ];
+  function label(c, v, f, p, text, dx, dy, angle = 0) {
+    const town = f.group === "ST",
+      wet = f.group === "HY",
+      fort = f.group === "FT";
+    const sz = (town ? 20 : fort ? 15 : 14) * (v.w < 490 ? 0.86 : 1) * Math.min(1.16, 1 + v.scale * 0.1);
+    c.save();
+    c.font = (town ? "bold " : fort ? "" : "italic ") + sz + "px Georgia, serif";
+    const width = c.measureText(text).width,
+      dist = town ? Math.min(125, 160 * v.scale) + 17 : 16;
+    let [x, y] = p;
+    x += dx * (width / 2 + 10) * Math.cos(angle) - dy * dist * Math.sin(angle);
+    y += dy * dist * Math.cos(angle) + dx * (width / 2 + 10) * Math.sin(angle);
+    const l = Math.abs(Math.cos(angle)) * width + Math.abs(Math.sin(angle)) * sz;
+    const h = Math.abs(Math.sin(angle)) * width + Math.abs(Math.cos(angle)) * sz;
+    const box = [x - l / 2 - 3, y - h / 2 - 2, x + l / 2 + 3, y + h / 2 + 2];
+    if (
+      box[0] > 5 &&
+      box[1] > 6 &&
+      box[2] < v.w - 6 &&
+      box[3] < v.h - 5 &&
+      !v.boxes.some(([a, b, d, e]) => box[0] < d && box[2] > a && box[1] < e && box[3] > b)
+    ) {
+      v.boxes.push(box);
+      v.labels.push({ box, f });
+      c.translate(x, y);
+      c.rotate(angle);
+      c.textAlign = "center";
+      c.textBaseline = "middle";
+      c.lineWidth = 4;
+      c.strokeStyle = "#f6efdbef";
+      c.strokeText(text, 0, 0);
+      c.fillStyle = wet ? "#335e69" : fort ? "#733e2b" : "#392f22";
+      c.fillText(text, 0, 0);
+    }
+    c.restore();
+  }
+  function pins(c, v, modern) {
+    if (modern) {
+      for (const ring of survey.outlines) {
+        const p = line(
+          ring.map((pt) => screen(v, pt)),
+          true,
+        );
+        fill(c, p, "#738c694d");
+        stroke(c, p, "#4a674c", 1.5);
+      }
+      for (const r of survey.places.filter((p) => p.proxy)) {
+        const q = screen(v, r.proxy),
+          f = { name: r.name, group: "proxy", focus: r.proxy, place: r };
+        const p = dot(...q, 4);
+        fill(c, p, "#4b716f");
+        stroke(c, p, "#fff", 1);
+        v.hits.push({ p, f, w: 12 });
+        label(c, v, f, q, r.name, 0, -1);
+      }
+    }
+    if (visible.has("pins")) {
+      for (const id of models.area.controls) {
+        const r = points[id],
+          f = { group: "proxy", name: id, focus: r.ground, point: r };
+        const q = screen(v, r.ground),
+          p = dot(...q, 6);
+        stroke(c, p, "#755398", 2);
+        v.hits.push({ p, f, w: 10 });
+        label(c, v, f, q, id, 1, 0);
+      }
+    }
+  }
+  function furniture(c, v) {
+    c.save();
+    c.fillStyle = colour.ink;
+    c.textAlign = "center";
+    const d = unit(Math.min(155, v.w * 0.36) / v.scale),
+      w = d * v.scale;
+    c.translate(25, v.h - 27);
+    c.font = "13px Georgia";
+    c.textAlign = "left";
+    c.fillStyle = "#f9f0d9ce";
+    c.fillRect(-6, -21, Math.max(w + 13, 62), 32);
+    c.fillStyle = colour.ink;
+    c.fillText(d >= 1000 ? d / 1000 + " km" : d + " m", 0, -6);
+    for (let i = 0; i < 4; i += 2) c.fillRect((w * i) / 4, 0, w / 4, 5);
+    const bar = new Path2D();
+    bar.rect(0, 0, w, 5);
+    stroke(c, bar, colour.ink, 1);
+    c.restore();
+    c.save();
+    c.translate(v.w - 46, 62);
+    c.fillStyle = colour.ink;
+    c.textAlign = "center";
+    c.font = "bold 14px Georgia";
+    c.fillText("N", 0, -30);
+    stroke(c, dot(0, 0, 15), colour.ink, 0.8);
+    for (let j = 0; j < 8; j++) {
+      const h = j === 0 ? 27 : j % 2 ? 12 : 20;
+      const p = line(
+        [
+          [-3, 0],
+          [0, -h],
+          [3, 0],
+        ],
+        true,
+      );
+      fill(c, p, "#efe6ca");
+      stroke(c, p, colour.ink, 0.85);
+      fill(
+        c,
+        line(
+          [
+            [0, 0],
+            [0, -h],
+            [3, 0],
+          ],
+          true,
+        ),
+        colour.ink,
+      );
+      c.rotate(Math.PI / 4);
+    }
+    c.restore();
+  }
+  function paint(v) {
+    const c = v.canvas.getContext("2d"),
+      mode = v.mode(),
+      risk = mode === "risk";
+    c.setTransform(v.dpr, 0, 0, v.dpr, 0, 0);
+    c.lineCap = "round";
+    c.lineJoin = "round";
+    background(c, v);
+    v.hits = [];
+    v.labels = [];
+    v.boxes = [
+      [v.w - 74, 10, v.w, 90],
+      [12, v.h - 49, 175, v.h],
+    ];
+    if ((v === first && !split) || (v !== first && innerWidth > 760))
+      v.boxes.push([v.w - 67, v.h - 202, v.w, v.h]);
+    if (v !== first) v.boxes.push([0, 0, 190, 58]);
+    if (mode === "plan") manuscript(c, v, 1);
+    if (mode === "modern" && shade.naturalWidth) {
+      c.save();
+      c.globalCompositeOperation = "multiply";
+      c.globalAlpha = 0.68;
+      c.drawImage(shade, ...screen(v, [-4800, 5100]), 10500 * v.scale, 10500 * v.scale);
+      c.restore();
+    }
+    const [west, north] = world(v, [-20, -20]),
+      [east, south] = world(v, [v.w + 20, v.h + 20]);
+    if (visible.has("grid") || mode === "modern") {
+      for (let x = Math.ceil(west / 500) * 500; x < east; x += 500)
+        stroke(
+          c,
+          line(
+            [
+              [x, south],
+              [x, north],
+            ].map((p) => screen(v, p)),
+          ),
+          "#645b4740",
+          1,
+          [3, 4],
+        );
+      for (let y = Math.ceil(south / 500) * 500; y < north; y += 500)
+        stroke(
+          c,
+          line(
+            [
+              [west, y],
+              [east, y],
+            ].map((p) => screen(v, p)),
+          ),
+          "#645b4740",
+          1,
+          [3, 4],
+        );
+    }
+    if (mode === "map" || risk) {
+      const riskPanel = $("mode").value === "risk" || (split && $("reference").value === "risk");
+      const showWarnings = visible.has("UZ") && (risk || !riskPanel);
+      for (const f of land) {
+        if (
+          !visible.has(f.group) ||
+          (f.group === "UZ" && !showWarnings)
+        )
+          continue;
+        const [x, y, r, t] = f.bounds;
+        if (x > east || y > north || r < west || t < south) continue;
+        feature(
+          c,
+          v,
+          f,
+          f.xy.map((p) => screen(v, p)),
+        );
+      }
+      if (visible.has("names") || visible.has("old")) {
+        for (const [id, txt, dx, dy, angle, min = 0, i] of captions) {
+          const f = byId.get(id);
+          if (!visible.has(f.group) || min > v.scale) continue;
+          const title = [
+            visible.has("names") && (txt || f.name),
+            visible.has("old") && f.historicalLabels[0],
+          ]
+            .filter(Boolean)
+            .join(" · ");
+          if (title) label(c, v, f, screen(v, i == null ? f.focus : f.xy[i]), title, dx, dy, angle);
+        }
+      }
+      if (showWarnings) {
+        for (const f of land.filter((f) => f.group === "UZ"))
+          label(c, v, f, screen(v, f.focus), f.name, 0, 0);
+        for (const f of land.filter((f) => visible.has(f.group) && f.confidence.identity === "disputed")) {
+          const p = dot(...screen(v, median(f)), 9);
+          stroke(c, p, "#923d26", 2, [3, 3]);
+        }
+      }
+      manuscript(c, v, opacity);
+    }
+    pins(c, v, mode === "modern");
+    if (ends.length) {
+      const pts = ends.map((p) => screen(v, p));
+      stroke(c, line(pts), "#832d19", 2, [6, 3]);
+      for (const p of pts) fill(c, dot(...p, 5), "#832d19");
+    }
+    furniture(c, v);
+  }
+  function tap(v, p) {
+    if (measuring) {
+      if (ends.length === 2) ends = [];
+      ends.push(world(v, p));
+      measureText();
+      schedule();
+      return;
+    }
+    const target = v.labels.find(
+      ({ box: [a, b, d, e] }) => p[0] > a && p[0] < d && p[1] > b && p[1] < e,
+    );
+    if (target) return inspectFeature(target.f);
+    const c = v.canvas.getContext("2d");
+    c.save();
+    c.resetTransform();
+    c.setLineDash([]);
+    const hits = v.hits
+      .slice()
+      .reverse()
+      .filter(({ f, p: path, w }) => {
+        c.lineWidth = w;
+        if (f.group === "UZ") return c.isPointInStroke(path, ...p);
+        return (
+          ((f.poly || f.shape === "Point") && c.isPointInPath(path, ...p)) ||
+          c.isPointInStroke(path, ...p)
+        );
+      });
+    c.restore();
+    hits.sort((a, b) => Number(a.f.poly) - Number(b.f.poly));
+    if (hits.length) inspectFeature(hits[0].f);
+    else {
+      const zone = v.hits.find(
+        (h) => h.f.group === "UZ" && c.isPointInPath(h.p, p[0] * v.dpr, p[1] * v.dpr),
+      );
+      if (zone) inspectFeature(zone.f);
+      else close();
+    }
+  }
+  const panel = $("content");
+  function show(head, kicker) {
+    $("drawer").hidden = false;
+    panel.replaceChildren();
+    $("drawer").scrollTop = 0;
+    add("small", kicker);
+    add("h2", head);
+  }
+  function add(tag, text, where = panel) {
+    const el = document.createElement(tag);
+    el.textContent = text;
+    where.append(el);
+    return el;
+  }
+  function pair(name, value) {
+    const row = add("div", name);
+    row.className = "pair";
+    add("b", value, row);
+  }
+  function close() {
+    $("drawer").hidden = true;
+    selectedFeature = null;
+    schedule();
+  }
+  $("shut").onclick = close;
+  function inspectFeature(f) {
+    selectedFeature = f;
+    schedule();
+    show(f.name, f.group === "proxy" ? "Modern comparison" : f.id + " · " + f.kind);
+    const [e, n] = f.focus;
+    if (f.group === "proxy") {
+      add("p", f.place?.proxyNote || f.point.note);
+      add("p", f.place?.reference || f.point.ref);
+    } else {
+      if (f.historicalLabels.length) add("p", "French reading · " + f.historicalLabels.join(", "));
+      add("p", f.notes);
+      add("small", "Evidence");
+      add("p", "Pressat, Chevrier & Regnault · " + f.observationPeriod);
+      add(
+        "p",
+        f.plates.map((k) => (k === "M02" ? k : "Russian fig. " + k)).join(" · ") +
+          " · " +
+          f.sourceObservations.join(", "),
+      );
+      add("p", f.sourceReferences.concat(f.evidence).join(" · "));
+      if (f.warnings.length)
+        add("p", "Paper warnings · " + f.warnings.map((k) => byId.get(k).name).join(", "));
+      pair("Method", f.reconstructionMethod);
+      for (const [k, val] of Object.entries(f.confidence)) pair(k[0].toUpperCase() + k.slice(1), val);
+      add("p", "Reference v0.1 · 238.85 m RMS at six checks. Local error unknown.");
+      const a = add("a", "Open research notes ↗");
+      a.href =
+        research +
+        ({ FT: "fortifications/", CR: "crossings/", HY: "drainage.md", UZ: "drainage.md" }[f.group] ||
+          "reconstruction/");
+      a.target = "_blank";
+      a.rel = "noopener";
+      if (plates[f.plates[0]]) {
+        const b = add("button", "Compare detail · fig. " + f.plates[0]);
+        b.style.marginTop = "12px";
+        b.onclick = () => {
+          plate = f.plates[0];
+          $("reference").value = "plan";
+          compare(true);
+          locate(f.focus, Math.max(0.38, first.scale));
+        };
+      }
+    }
+    add("p", "Feature centre · E " + signed(e) + " · N " + signed(n) + " m");
+    if (f.group === "proxy") {
+      const link = add("a", "Inspect modern map ↗");
+      const [lon, lat] = f.place ? [f.place.lon, f.place.lat] : [f.point.lon, f.point.lat];
+      link.href = lat
+        ? "https://www.openstreetmap.org/#map=16/" + lat + "/" + lon
+        : "https://www.openstreetmap.org/#map=13/55.52/35.82";
+      link.target = "_blank";
+      link.rel = "noopener";
+    }
+  }
+  function toggle(k, on) {
+    if (on) visible.add(k);
+    else visible.delete(k);
+    keyList();
+    schedule();
+  }
+  function layerMenu() {
+    show("Layers", "Map key");
+    add("p", "A dashed circle marks an unresolved passage. Red buildings show post-battle marks only.");
+    const range = add("input", "", add("label", "Manuscript opacity"));
+    range.type = "range";
+    range.value = opacity * 100;
+    range.oninput = () => {
+      opacity = range.value / 100;
+      schedule();
+    };
+    if (Object.keys(plates).length) {
+      const choose = add("select", "", add("label", "Detail plate"));
+      choose.add(new Option("Whole sheet", ""));
+      for (const k of Object.keys(plates)) choose.add(new Option(k + " · " + plateNames[k], k));
+      choose.value = plate;
+      choose.onchange = () => {
+        plate = choose.value;
+        schedule();
+      };
+    } else add("button", "Load local French plan").onclick = () => $("fileInput").click();
+    for (const [k, name] of Object.entries(layers)) {
+      const input = add("input", "", add("label", name));
+      input.type = "checkbox";
+      input.checked = visible.has(k);
+      input.onchange = () => toggle(k, input.checked);
+    }
+    add("button", "Show entire study boundary").onclick = () => {
+      close();
+      locate([1540, 560], Math.min((first.w - 30) / 27100, (first.h - 30) / 19000));
+    };
+    add(
+      "p",
+      "Only the central sector has been traced. Blank paper means unrecorded. Select a line, symbol or name to inspect its evidence.",
+    );
+    add(
+      "p",
+      "Modern relief produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    );
+    add(
+      "p",
+      "Amber areas mark possible paper damage. Dashed rings in confidence view indicate disputed identities. Modern view includes surface relief, reference points and protected outlines.",
+    );
+  }
+  $("key").onclick = layerMenu;
+  const legend = [
+    [
+      "HY",
+      "Watercourse",
+      '<path stroke="#567984" stroke-width="5" d="M2 15Q9 4 18 11T38 6"/><path stroke="#a4c5c7" stroke-width="3" d="M2 15Q9 4 18 11T38 6"/>',
+    ],
+    [
+      "RD",
+      "Post road",
+      '<path stroke="#865336" stroke-width="6" d="M1 16L39 6"/><path stroke="#eabb81" stroke-width="4" d="M1 16L39 6"/>',
+    ],
+    ["CR", "Crossing", '<path d="M3 8H37M3 14H37M11 5L14 8V14L11 17M29 5L26 8V14L29 17"/>'],
+    [
+      "BL",
+      "Building marks",
+      '<path fill="#ae634b" d="M6 6H13V13H6ZM17 10H25V16H17Z"/><path d="M29 5H35V12H29Z"/>',
+    ],
+    [
+      "WD",
+      "Wood & scrub",
+      '<path fill="#a0af82" stroke="#596943" d="M3 13Q0 7 7 6Q12 0 15 7Q24 -2 26 8Q33 2 37 9L36 15H4Z"/><path d="M11 11V18M21 9V16M31 11V18"/>',
+    ],
+    [
+      "AG",
+      "Field & garden",
+      '<path stroke="#af9f6c" fill="#e2d2a4" d="M4 6H36V16H4ZM7 15L13 6M13 15L19 6M19 15L25 6M25 15L31 6"/>',
+    ],
+    [
+      "RL",
+      "Slope marks",
+      '<path stroke="#907351" d="M3 8L6 14M7 6L10 16M11 5L14 14M15 5L18 18M19 5L22 16M23 6L26 19M27 7L30 16M31 8L34 15"/>',
+    ],
+    ["FT", "Fieldwork", '<path stroke="#844e30" stroke-width="4" d="M5 12L12 15L21 5L36 12"/>'],
+  ];
+  function keyList() {
+    const list = $("keylist");
+    list.replaceChildren();
+    for (const [k, title, svg] of legend) {
+      const b = add("button", "", list);
+      b.innerHTML = '<svg viewBox="0 0 40 22">' + svg + "</svg>" + title;
+      b.setAttribute("aria-pressed", visible.has(k));
+      b.onclick = () => {
+        toggle(k, !visible.has(k));
+        if (!$("drawer").hidden && panel.querySelector("input[type=checkbox]")) layerMenu();
+      };
+    }
+  }
+  function change() {
+    const mode = $("mode").value;
+    if (mode === "risk" || (split && $("reference").value === "risk")) visible.add("UZ");
+    else if ($("reference").value !== "risk" || !split) visible.delete("UZ");
+    $("intro").textContent = {
+      map: "Follow the Kolocha from Borodino to the Gorki heights. Blank areas await tracing.",
+      risk: "Amber marks vulnerable paper. Rings indicate disputed readings. All positions are provisional.",
+      modern:
+        "Copernicus surface relief, modern reference points and protected outlines. Includes tree canopy.",
+      plan: "Post-battle French survey. Choose a registered detail in Layers when using the private edition.",
+    }[mode];
+    $("keylist").hidden = !["risk", "map"].includes(mode);
+    close();
+    schedule();
+  }
+  $("mode").onchange = () => {
+    if ($("mode").value === $("reference").value)
+      $("reference").value = $("mode").value === "map" ? "plan" : "map";
+    change();
+  };
+  $("reference").onchange = () => {
+    change();
+  };
+  function compare(on) {
+    split = on;
+    atlas.classList.toggle("split", on);
+    $("compare").setAttribute("aria-pressed", String(on));
+    $("other").parentElement.hidden = !on;
+    change();
+    sizeViews();
+  }
+  $("compare").onclick = () => compare(!split);
+  $("findLand").onclick = () => {
+    show("Find a feature", "Village, river or survey ID");
+    const input = add("input", "");
+    input.id = "searchLand";
+    input.placeholder = "Borodino, Barodina, FT06…";
+    const results = add("div", "");
+    results.id = "landResults";
+    const searchable = land.slice().sort((a, b) => Number(b.group === "ST") - Number(a.group === "ST"));
+    input.oninput = () => {
+      results.replaceChildren();
+      const term = input.value.toLowerCase().trim();
+      for (const f of searchable) {
+        if (
+          ![f.id, f.name, f.nameRu, ...f.historicalLabels, ...f.evidence]
+            .filter(Boolean)
+            .join(" ")
+            .toLowerCase()
+            .includes(term)
+        )
+          continue;
+        const b = add("button", f.name + " · " + f.id, results);
+        b.onclick = () => {
+          $("mode").value = "map";
+          change();
+          toggle(f.group, true);
+          const [x, y, r, t] = f.bounds;
+          locate(f.focus, Math.min(0.77, first.w / (r - x + 480), first.h / (t - y + 480)));
+          inspectFeature(f);
+        };
+      }
+      const a = add("a", "All 33 settlement identities ↗", results);
+      a.href = "#alignment";
+      a.onclick = () =>
+        setTimeout(() => {
+          $("findPlace").click();
+          $("query").value = input.value;
+          $("query").dispatchEvent(new Event("input"));
+        }, 60);
+    };
+    input.oninput();
+    input.focus();
+  };
+  function measureText() {
+    $("readout").hidden = !measuring;
+    $("readout").textContent =
+      ends.length === 2
+        ? Math.round(distance(minus(...ends))) + " m · select to start again"
+        : ends.length
+          ? "Select end point"
+          : "Select start point";
+  }
+  $("measure").onclick = () => {
+    measuring = !measuring;
+    ends = [];
+    close();
+    $("measure").setAttribute("aria-pressed", String(measuring));
+    measureText();
+  };
+  $("loadLocal").onclick = () => $("fileInput").click();
+  $("enlarge").onclick = () => zoom(first, 1.55);
+  $("shrink").onclick = () => zoom(first, 1 / 1.55);
+  $("home").onclick = () => {
+    close();
+    reset();
+  };
+  window.addEventListener("keydown", (e) => {
+    if (!atlas.hidden && e.key === "Escape") close();
+  });
+  window.addEventListener("planready", schedule);
+  new MutationObserver(schedule).observe($("notice"), { childList: true });
+  for (const p of Object.values(plates)) p.image.addEventListener("load", schedule);
+  new ResizeObserver(sizeViews).observe($("sheets"));
+  function switchPage() {
+    const field = location.hash !== "#alignment";
+    atlas.hidden = !field;
+    document.body.classList.toggle("field", field);
+    if (field) {
+      sizeViews();
+      if (!first.started) {
+        reset();
+        first.started = true;
+      }
+    }
+  }
+  window.addEventListener("hashchange", switchPage);
+  keyList();
+  change();
+  switchPage();
+})();
