@@ -1,6 +1,23 @@
-# Borodino alignment comparison · 2.2
+# Borodino · Central sector review · 2.3A
 
-Open the checked-out **atlas/index.html** in a modern browser. The observation grid works offline. For the historical background choose **Load plan** and select the original 1373 × 1536 IMG_5901.webp. The browser checks its SHA-256 locally. If local file verification is unavailable, run `python3 -m http.server 8000 --bind 127.0.0.1 --directory atlas` from the repository root and open http://localhost:8000/. Keep the reproduction and any embedded copy outside the checkout. No map tiles or file uploads are required.
+Open **index.html** locally. **Reconstructed 1812** is independent of the French image. Select a feature to see its evidence. **Find** accepts English, Russian, French labels and IDs. Follow the link in Find to search all 33 settlement candidates. **Alignment** opens the previous workbench. **Atlas** returns to the sector.
+
+Try **Compare**, then choose a second view. Both maps share their centre and scale. Use **Layers** for manuscript opacity, private detail plates, the grid, labels and uncertainty. Use the ruler for straight-line distances, the target for the central study, or Layers for the whole project extent. Blank areas await tracing. Modern hillshade has its own [source, terms and limitations](../research/geography/reconstruction/modern.md).
+
+[Evidence and data](../research/geography/reconstruction/README.md) · [validation](../research/geography/reconstruction/validation.md). This review stops before the rest of the battlefield. Python builds now also need Shapely 2. Browser use needs no installation. Create either self-contained export at a new path outside Git.
+
+```sh
+python3 -B atlas/build.py --output ../Despatches-Central.html
+python3 -B atlas/build.py --private "$WEBP" --plates "$RUSSIAN_PDF" --output ../Despatches-Central-Private.html
+python3 -B atlas/test_landscape.py
+```
+
+The private edition now contains 20 plates. Keep it and any comparison screenshots private.
+
+## Alignment workbench · 2.2 archive
+
+
+Choose **Alignment** or open index.html#alignment. The observation grid works offline. For the historical background choose **Load plan** and select the original 1373 × 1536 IMG_5901.webp. The browser checks its SHA-256 locally. If local file verification is unavailable, run `python3 -m http.server 8000 --bind 127.0.0.1 --directory atlas` from the repository root and open http://localhost:8000/. Keep the reproduction and any embedded copy outside the checkout. No map tiles or file uploads are required.
 
 ## Investigate a discrepancy
 
