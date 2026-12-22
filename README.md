@@ -1,6 +1,6 @@
 # Despatches
 
-[2.3A · Reconstructed central sector and review notes](research/geography/reconstruction/README.md)
+[2.3A · Central and southern reconstruction](research/geography/reconstruction/README.md)
 
 An independent historical research project examining the Battle of Borodino (5–7 September 1812), with the main engagement on 7 September.
 

@@ -1,4 +1,6 @@
-# Accuracy and limits · 22 December 2026
+# Central baseline and limits · 22 December 2026
+
+The following records describe the first central pass at 0e60bb6. See [southern review](south.md) for the subsequent roads, revisions and extended coverage.
 
 The clearest result is the sequence of the post road, the two opposed valleys and the narrow reach below Gorki. The map is suitable for testing that reading. A 238.85 m six-check RMS is larger than many features. The local error cannot be recovered from that number. The [area model](reference-v0.1.md) remains a working assumption.
 

@@ -29,6 +29,9 @@ Initial research questions from the project scoping discussion. These are open q
 | U023 | Which report ties Raevsky 1a to the field grid? | In review | [Archive comparison](sources/archaeology/reports.md) · Reconcile 28599 with 29278 and the 2007 file group. Obtain survey control. |
 | U024 | Does the restored middle flèche follow the excavated line? | In review | [Morev 5659](sources/archaeology/reports.md) · Compare October 1974 drawings with pre-restoration mapping and R04. |
 | U025 | Can individual traces be transferred across damaged paper and assigned to a battle date? | In review | [Central sector](geography/reconstruction/unresolved.md) · Check D01 versus D02, the mill split, CR01–12, isolated washes, settlement conditions and the incomplete R06 sign against independent witnesses. Keep dates null pending evidence. |
+| U026 | Which western tracks, span pairs, ponds and weirs were connected? | In review | [Southern crossings](geography/reconstruction/south.md#western-approaches-and-water) · Separate K01–02, CR13–34, dam stations, village lanes, the Chubarovsky and Kudinsky names, and Yelenka pond order. |
+| U027 | Which woodland and relief signs carry measurable meaning? | In review | [Southern landscape](geography/reconstruction/south.md#woodland-open-land-and-relief) · Check field banks against estate plans, distinguish young growth from hedges, and investigate the Novoye strips. Keep summit positions provisional. |
+| U028 | Where do the two B works lie relative to A and the command sites? | In review | [Sign distances](geography/reconstruction/south.md#shevardino-and-the-command-signs) · Test the crease and the 400 m offset against the 714 m trace. Reconcile the 300 and 500 m separation accounts. |
 
 ## Resolution template
 

@@ -1,4 +1,12 @@
-# Central review checks
+# Atlas checks
+
+## Southern review
+
+The 0e60bb6 baseline was checked before extending the inputs. The full suite below passed on 22 December 2026. The 26 private plates include six new matches replayed byte for byte. The study now has 2,890 native vertex entries in 412 records. There are 25 distinct road crossing sites, including dry valley passages. The compiler tests paired bridge sites against both the Kolocha and their road connections, the Utitsa bridge and two Old Road settlement intersections, and the 162.4 m interval between the two existing crown picks. Roads and building signs avoid the mapped pool and marsh polygons.
+
+Checkout, public export and private export passed both viewport sizes, including the new sector menu, French labels, K01, UW and private Fig. 70 comparison. The same 40-step public pan sample gave median intervals of 16.7 ms at both sizes and p95 of 33.4 / 33.3 ms respectively, about 46 / 52 callbacks per second. These are Linux Chromium tests, including a touch emulation at 393 × 852. No physical iPhone or Mobile Safari was tested.
+
+## Original central pass
 
 Run on 22 December 2026 in Chromium on Linux. Baseline 12f0b87 was checked before changing the inputs. Python 3.12, pyproj 3.8.0, Shapely 2.2.0, PyMuPDF 1.26.6, OpenCV headless 5.1.0.95, SciPy 1.17.0, Pillow 13.0.0 and NumPy 2.3.5 were used. The old private build reproduced the saved Knyazkovo atlas byte for byte.
 

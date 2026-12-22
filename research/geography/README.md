@@ -1,6 +1,6 @@
 # Battlefield geography, 5–7 September 1812
 
-[2.3A · Reconstructed central sector and review notes](reconstruction/README.md)
+[2.3A · Central and southern reconstruction](reconstruction/README.md)
 
 Start with [historical map alignment](alignment.md), then follow the [Kolocha crossings](crossings/README.md) and the [extent of the fieldworks](fortifications/README.md). These studies cover U004–U006 and U022. All dates use the Gregorian calendar unless stated otherwise.
 
