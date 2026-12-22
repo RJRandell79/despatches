@@ -53,7 +53,7 @@ with sync_playwright() as p:
         page.goto(path.as_uri())
         page.wait_for_function("survey.land && paper.width>100")
         if page.evaluate("!!survey.image"):
-            page.wait_for_function("image && Object.keys(plates).length===20")
+            page.wait_for_function("image && Object.keys(plates).length===26")
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
         if os.getenv("ATLAS_TIMING"):
             print(page.evaluate("""async () => {
@@ -80,18 +80,45 @@ with sync_playwright() as p:
             pinch(page, box)
             assert before != canvas.screenshot()
             page.click("#home")
+        for sector in ("central", "west", "south", "forest", "approach", "ridge"):
+            page.select_option("#sector", sector)
+            assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+        assert page.evaluate("""() => {
+            const [a,b] = survey.land.filter(f=>f.crown).map(f=>f.crown);
+            return Math.abs(Math.hypot(a[0]-b[0], a[1]-b[1])-162.4)<0.05;
+        }""")
+        if phone:
+            assert not page.locator("#foot span").first.is_visible()
+        page.select_option("#sector", "overview")
         page.click("#measure")
         hit(0.30, 0.4)
         hit(0.52, 0.55)
         assert "m ·" in page.inner_text("#readout")
         page.click("#measure")
         page.click("#key")
-        assert page.locator("#drawer input[type=checkbox]").count() == 15
+        assert page.locator("#drawer input[type=checkbox]").count() == 17
         page.locator("#drawer input[type=checkbox]").first.uncheck()
         page.locator("#drawer input[type=checkbox]").first.check()
         page.locator("#drawer input[type=range]").press("End")
         page.locator("#drawer input[type=range]").press("Home")
         page.click("#shut")
+        for term, ref in [
+            ("Stara Selnia", "PS30"),
+            ("Ponts · west", "K01"),
+            ("RL30", "UW"),
+            ("RD14", "Retraite des Russes"),
+        ]:
+            page.click("#findLand")
+            page.fill("#searchLand", term)
+            page.locator("#landResults button").first.click()
+            assert ref in page.inner_text("#content")
+            if term == "RD14" and page.evaluate("!!survey.image"):
+                assert page.evaluate("plates[67].left === 504 && !plates[75]")
+                page.get_by_text("Compare detail · fig. 70", exact=True).click()
+                assert page.is_visible("#other")
+                page.click("#compare")
+            else:
+                page.click("#shut")
         page.click("#findLand")
         page.fill("#searchLand", "Barodina")
         page.locator("#landResults button").first.click()

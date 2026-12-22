@@ -100,6 +100,9 @@ def landscape():
         elif geom["type"] == "Point":
             coords = [coords]
         xy = [forward(*p) for p in coords]
+        if "crownLonLat" in f["properties"]:
+            crown = forward(*f["properties"]["crownLonLat"])
+            f["properties"]["crown"] = [round(crown.real,3), round(crown.imag,3)]
         result.append(dict(id=f["id"],shape=geom["type"],**f["properties"],
                            xy=[[round(q.real,3),round(q.imag,3)] for q in xy]))
     shade = (DATA/"geography/modern-shade.png").read_bytes()

@@ -13,6 +13,8 @@
     BL: "Buildings",
     WD: "Woodland",
     AG: "Agricultural land",
+    BN: "Boundary and tree lines",
+    HQ: "Headquarters and bivouacs",
     FT: "Fortifications",
     RL: "Relief",
     old: "Historical labels",
@@ -22,8 +24,13 @@
     grid: "500 m grid",
   };
   const visible = new Set(Object.keys(layers).filter((k) => !["old", "UZ", "grid", "pins"].includes(k)));
-  const order = ["AG", "WD", "RL", "basin", "HY", "ST", "RD", "FT", "BL", "CR", "UZ"];
-  const colour = { river: "#547e89", stream: "#628d98", ink: "#453929", work: "#80492f" };
+  const order = ["AG", "WD", "RL", "basin", "HY", "BN", "ST", "RD", "FT", "BL", "HQ", "CR", "UZ"];
+  const colour = {
+    river: "#547e89",
+    stream: "#628d98",
+    ink: "#453929",
+    work: "#80492f",
+  };
   let selectedFeature,
     queuedDraw = false,
     split = false,
@@ -79,11 +86,19 @@
       true,
     );
   // Stable, clipped groups of canopy symbols. No individual tree records.
+  const canopy = {
+    sparse: [56, "#ddd9b6"],
+    scrub: [39, "#cdd1aa"],
+    coppice: [32, "#bbc59e"],
+    wood: [26, "#a4b38e"],
+    thicket: [20, "#8b9f7d"],
+    timber: [32, "#819779"],
+  };
   function engrave(f) {
     const [x0, y0, x1, y1] = f.bounds,
       rnd = random(f.id);
-    const wood = f.kind === "wood",
-      step = wood ? 25 : 33;
+    const timber = f.kind === "timber",
+      step = canopy[f.kind][0];
     const dots = new Path2D(),
       crowns = new Path2D(),
       hatch = new Path2D();
@@ -91,10 +106,32 @@
       for (let x = x0; x < x1 + step; x += step) {
         const a = x + (rnd() - 0.5) * step,
           b = y + (rnd() - 0.5) * step,
-          r = (wood ? 14 : 10) * (0.55 + rnd() * 0.85);
+          r = (timber ? 15 : step <= 26 ? 13 : 10) * (0.55 + rnd() * 0.85);
         if (rnd() < 0.14 + 0.13 * Math.sin(a / 52) * Math.cos(b / 71)) continue;
         dots.moveTo(a + r, b);
         dots.arc(a, b, r, 0, Math.PI * 2);
+        if (timber) {
+          crowns.moveTo(a, b - 1.52 * r);
+          for (const [i, j] of [
+            [0.53, -0.44],
+            [0.29, -0.54],
+            [0.72, 0.12],
+            [0.42, 0.04],
+            [0.84, 0.68],
+            [0, 0.53],
+            [-0.82, 0.68],
+            [-0.4, 0.04],
+            [-0.7, 0.12],
+            [-0.26, -0.54],
+            [-0.5, -0.44],
+          ])
+            crowns.lineTo(a + r * i, b + r * j);
+          crowns.closePath();
+          hatch.moveTo(a, b - 1.1 * r);
+          hatch.lineTo(a, b + r);
+          hatch.lineTo(a + 0.57 * r, b + r);
+          continue;
+        }
         crowns.moveTo(a - r, b + r * 0.3);
         crowns.bezierCurveTo(
           a - 1.5 * r,
@@ -121,11 +158,11 @@
     for (let i = 0; i < f.xy.length; i++) {
       const [x, y] = f.xy[i],
         [dx, dy] = minus(f.xy[(i + 1) % f.xy.length], f.xy[i]);
-      const n = Math.ceil(Math.hypot(dx, dy) / 12);
+      const n = Math.ceil(Math.hypot(dx, dy) / 9);
       for (let j = 0; j < n; j++) {
-        const r = 3 + 8 * rnd(),
-          a = x + (dx * j) / n,
-          b = -y - (dy * j) / n;
+        const r = 2 + 9 * rnd(),
+          a = x + (dx * j) / n + (rnd() - 0.5) * 10,
+          b = -y - (dy * j) / n + (rnd() - 0.5) * 10;
         edge.moveTo(a + r, b);
         edge.arc(a, b, r, 0, 2 * Math.PI);
       }
@@ -133,11 +170,11 @@
     f.ornament = { dots, crowns, hatch, edge };
   }
   for (const f of land) {
-    f.group = ["pond", "hollow"].includes(f.kind) ? "basin" : f.id.slice(0, 2);
+    f.group = ["pond", "hollow", "marsh"].includes(f.kind) ? "basin" : f.id.slice(0, 2);
     const xs = f.xy.map((p) => p[0]),
       ys = f.xy.map((p) => p[1]);
     f.bounds = [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
-    f.focus = [(f.bounds[0] + f.bounds[2]) / 2, (f.bounds[1] + f.bounds[3]) / 2];
+    f.focus = f.crown || [(f.bounds[0] + f.bounds[2]) / 2, (f.bounds[1] + f.bounds[3]) / 2];
     f.poly = f.shape === "Polygon";
     if (f.group === "WD") {
       f.path = localPath(f.xy);
@@ -177,10 +214,28 @@
     first.scale = scale;
     first.onSync();
   }
+  const extents = {
+    overview: [0, -1900, 11400, 8900],
+    central: [510, -110, 5350, 5450],
+    west: [-2920, -650, 4200, 3350],
+    south: [-1230, -2220, 4620, 3020],
+    forest: [920, -3640, 5410, 2920],
+    ridge: [2040, -3200, 1510, 960],
+    approach: [-2760, -5450, 3710, 2440],
+  };
   function reset() {
-    const s = Math.min((first.w - 36) / 5350, (first.h - 55) / 5450);
-    locate([510, -110], first.w < 500 && !split ? Math.min(0.14, (first.h - 45) / 4190) : s);
+    const sector = $("sector").value;
+    const [x, y, width, height] = extents[sector];
+    const compact = first.w < 500 && !split && sector !== "overview";
+    locate(
+      [x, y],
+      Math.min((first.w - 25) / (compact ? Math.min(width, height * 0.69) : width), (first.h - 35) / height),
+    );
   }
+  $("sector").onchange = () => {
+    close();
+    reset();
+  };
   function position([x, y]) {
     $("where").textContent = "E " + signed(x) + "   ·   N " + signed(y) + " m";
   }
@@ -224,6 +279,9 @@
     if (region?.image.naturalWidth) {
       const [[r, s, u], [t, w, z]] = region.similarity.matrix;
       c.transform(r, t, s, w, u, z);
+      c.beginPath();
+      c.rect(region.left, 0, region.width - region.left, region.height);
+      c.clip();
       c.drawImage(region.image, 0, 0);
     }
     c.restore();
@@ -267,19 +325,41 @@
   }
   function printTrees(c, f, s) {
     c.save();
-    fill(c, f.ornament.edge, "#67764970");
-    stroke(c, f.ornament.edge, "#5e724666", Math.max(0.35 / s, 0.6));
+    const timber = f.kind === "timber";
+    if (!timber) {
+      fill(c, f.ornament.edge, "#77845441");
+      stroke(c, f.ornament.edge, "#5e724641", Math.max(0.35 / s, 0.6));
+    }
     c.clip(f.path);
     const { dots, crowns, hatch } = f.ornament;
     fill(c, dots, "#4b644930");
     if (s > 0.087) {
-      fill(c, crowns, "#e0e5b16b");
-      stroke(c, crowns, "#435c3de0", Math.max(0.46 / s, 0.85));
+      fill(c, crowns, timber ? "#394f3b" : "#e0e5b16b");
+      stroke(c, crowns, timber ? "#304337" : "#435c3db3", Math.max(0.46 / s, 0.85));
     }
-    if (s > 0.12) stroke(c, hatch, "#485739a8", Math.max(0.55 / s, 0.73));
+    if (s > 0.12) stroke(c, hatch, timber ? "#ead7a29e" : "#485739a8", Math.max(0.55 / s, 0.73));
     c.restore();
   }
-  function hachures(c, pts, f, s) {
+  // Relative ink weights. No degrees or elevations are assigned to these traces.
+  const relief = {
+    swale: [15, 27, 0.32, 0.58],
+    rise: [12, 48, 0.48, 0.68],
+    slope: [7, 55, 0.61, 0.81],
+    kame: [5, 86, 0.77, 1.02],
+    scarp: [5, 60, 0.84, 1.24],
+  };
+  function hachures(c, pts, f, s, v) {
+    const [space, reach, alpha, weight] = relief[f.kind];
+    const radial = ["kame", "swale", "rise"].includes(f.kind);
+    const centre = f.crown
+      ? screen(v, f.crown)
+      : pts.reduce((a, [x, y]) => [a[0] + x / pts.length, a[1] + y / pts.length], [0, 0]);
+    if (radial) {
+      if (f.crown && s > 0.28) {
+        stroke(c, dot(...centre, 2), "#755a38", 1.1);
+      }
+      pts = pts.concat([pts[0]]);
+    }
     const rnd = random(f.id),
       path = new Path2D();
     for (let i = 1; i < pts.length; i++) {
@@ -289,15 +369,25 @@
       if (!len) continue;
       const u = a / len,
         t = b / len,
-        count = Math.ceil(len / Math.max(2.3, 6 * s));
+        count = Math.ceil(len / Math.max(space * 0.35, space * s));
       for (let j = 0; j < count; j++) {
         const n = (j + 0.15 * rnd()) / count,
-          l = (0.58 + rnd() * 0.64) * Math.max(5, s * 54);
+          l = (0.55 + rnd() * 0.68) * Math.max(3, s * reach);
+        if (radial) {
+          const cx = x + a * n,
+            cy = y + b * n;
+          const [rx, ry] = minus([cx, cy], centre),
+            radius = Math.hypot(rx, ry) || 1;
+          const delta = Math.min(f.crown ? 1.35 : 0.95, l / radius);
+          path.moveTo(cx - rx * delta * 0.62, cy - ry * delta * 0.62);
+          path.lineTo(cx + rx * delta * 0.38, cy + ry * delta * 0.38);
+          continue;
+        }
         path.moveTo(x + a * n + t * l * 0.38, y + b * n - u * l * 0.38);
         path.lineTo(x + a * n - t * l * 0.62 + u * l * 0.11, y + b * n + u * l * 0.62 + t * l * 0.11);
       }
     }
-    stroke(c, path, "#795e3e99", Math.max(0.64, s * 0.84));
+    stroke(c, path, `rgba(98,75,49,${alpha})`, Math.max(weight, s * weight * 1.43));
   }
   // Round the ink join only. Keep junctions, endpoints and raw vertex data.
   const joints = new Set();
@@ -331,18 +421,29 @@
       k = f.kind,
       g = f.group,
       [x, y] = pts[0];
-    const p = g === "HY" || g === "WD" || g === "AG" ? inkPath(pts, f.poly, s, f.xy) : line(pts, f.poly);
+    const p =
+      g === "HY" || (g === "WD" && k !== "timber") || g === "AG"
+        ? inkPath(pts, f.poly, s, f.xy)
+        : line(pts, f.poly);
     const pen = (col, w, dashes) => stroke(c, p, col, w, dashes);
     const wash = (col) => fill(c, p, col);
     let hit = p,
       w = 12;
     if (g === "WD") {
-      wash(k === "wood" ? "#9aaa83" : "#c0c3a1");
+      wash(canopy[k][1]);
       trees(c, v, f);
-      pen("#52604099", 0.7, [1, 2]);
+      if (k === "timber") pen("#394d36", 1.05);
+      else pen("#68745145", 0.6, [1, 4]);
     } else if (g === "AG") {
-      wash({ garden: "#abba86", field: "#eadbb5", arable: "#dfce9f", meadow: "#ced3a8" }[k]);
-      pen("#86785199", 0.8);
+      wash(
+        {
+          garden: "#abba86",
+          field: "#eadbb57d",
+          arable: "#f5ebd2",
+          meadow: "#b7cfc0",
+        }[k],
+      );
+      pen(k === "meadow" ? "#617e6f80" : "#86785170", 0.7);
       c.save();
       c.clip(p);
       const [l, b, r, t] = f.bounds,
@@ -360,16 +461,18 @@
         }
       }
       if (k === "garden") fill(c, path, "#536136");
-      else stroke(c, path, "#846f4940", 0.65);
+      else if (k !== "arable") stroke(c, path, k === "meadow" ? "#557a7539" : "#846f4937", 0.65);
       c.restore();
     } else if (g === "RL") {
-      hachures(c, pts, f, s);
+      hachures(c, pts, f, s, v);
     } else if (g === "HY") {
       const river = k === "river",
         dry = k === "ravine" || k === "gully";
       const width = river ? Math.max(3.8, 20 * s) : Math.max(1.9, s * 8);
+      if (visible.has("AG") && k !== "gully")
+        pen("#9ac9b584", Math.max(4, s * (river ? 63 : f.id === "HY06" ? 25 : 36)));
       if (dry) {
-        pen("#89745244", Math.max(4, s * 35));
+        if (["HY18", "HY19"].includes(f.id)) pen("#698f92", Math.max(1.6, s * 5));
         pen("#856e4c", 1, [3, 3]);
       } else {
         pen("#8ba69c35", width + Math.max(4, 23 * s));
@@ -379,29 +482,101 @@
         w += width;
       }
     } else if (g === "basin") {
-      wash(k === "hollow" ? "#b2aa89" : "#99b4ab");
+      if (k === "marsh") {
+        wash("#9dbbae");
+        c.save();
+        c.clip(p);
+        const [l, b, r, t] = f.bounds,
+          rnd = random(f.id);
+        for (let i = 0; i < 125; i++) {
+          const [a, d] = screen(v, [l + (r - l) * rnd(), b + (t - b) * rnd()]);
+          stroke(
+            c,
+            line([
+              [a - 13 * s, d],
+              [a + 13 * s, d],
+            ]),
+            "#486c63aa",
+            0.9,
+          );
+          stroke(
+            c,
+            line([
+              [a - 6 * s, d - 10 * s],
+              [a, d],
+              [a + 4 * s, d - 15 * s],
+            ]),
+            "#657652",
+            0.9,
+          );
+        }
+        c.restore();
+      } else wash(k === "hollow" ? "#b2aa89" : "#99b4ab");
       pen("#5e7978", 1.2, [3, 2]);
+    } else if (g === "BN") {
+      const crest = k === "crest",
+        bank = k === "bank";
+      if (bank) pen("#977955b5", Math.max(2, s * 8));
+      if (!crest) pen("#526044", 1, [2, 3]);
+      const rnd = random(f.id);
+      for (let i = 1; i < pts.length; i++) {
+        const [dx, dy] = minus(pts[i], pts[i - 1]);
+        const n = Math.ceil(Math.hypot(dx, dy) / Math.max(3, s * (crest ? 14 : 19)));
+        for (let j = 0; j < n; j++) {
+          const r = Math.max(1.2, (crest ? 8 : 5) * s) * (0.6 + rnd() * 0.8);
+          const sym = dot(pts[i - 1][0] + (dx * j) / n, pts[i - 1][1] + (dy * j) / n, r);
+          fill(c, sym, crest ? "#425438" : "#819166");
+          stroke(c, sym, "#485538", 0.7);
+        }
+      }
+    } else if (g === "HQ") {
+      const r = 6;
+      hit = new Path2D();
+      for (let i = 0; i < 10; i++) {
+        const a = (Math.PI * i) / 5,
+          l = i % 2 ? 2.6 : r;
+        hit.lineTo(x + l * Math.sin(a), y - l * Math.cos(a));
+      }
+      hit.closePath();
+      stroke(c, hit, "#fff3d7", 2.8);
+      fill(c, hit, "#8b4026");
     } else if (g === "ST") {
       wash("#c8a07240");
       pen("#8e634878", 0.9, [2, 3]);
     } else if (g === "RD") {
-      if (k === "post" || k === "road") {
-        const r = k === "post" ? Math.max(4.4, s * 17) : Math.max(1.7, s * 8);
+      if (k === "post" || k === "road" || k === "old") {
+        const r =
+          k === "post" ? Math.max(4.4, s * 17) : k === "old" ? Math.max(3.3, s * 13) : Math.max(1.7, s * 8);
         pen(k === "post" ? "#885434" : "#806546", r + 1.55);
-        pen(k === "post" ? "#e9b878" : "#faf0d7", r);
-        if (r > 6) pen("#a57647", 0.7, [6, 5]);
+        pen(k === "post" ? "#e9b878" : k === "old" ? "#edd19a" : "#faf0d7", r);
+        if (k === "post" && r > 6) pen("#a57647", 0.7, [6, 5]);
         w += r;
-      } else pen("#896a4a", 1.4, k === "temporary" ? [2, 3] : [6, 3]);
+      } else pen("#7b5038", 1.4, k === "temporary" ? [5, 4] : [1, 3]);
     } else if (g === "BL") {
       if (f.poly) {
-        wash("#71503e");
+        wash(k === "church" ? "#983b32" : "#71503e");
         pen("#503927", 1.1);
       } else {
         const a = Math.max(2.9, 13 * s);
         hit = new Path2D();
         hit.rect(x - a * 0.56, y - a * 0.37, a * 1.12, a * 0.74);
-        fill(c, hit, k === "outline" ? "#fff2d8" : "#b75a40");
-        stroke(c, hit, "#6a4130", 0.87);
+        if (k !== "outline") fill(c, hit, k === "burned" ? "#b75a40" : "#574434");
+        if (k === "burned" && a > 6) {
+          c.save();
+          c.clip(hit);
+          for (let i = -a; i < a; i += 3)
+            stroke(
+              c,
+              line([
+                [x + i, y + a * 0.4],
+                [x + i + a * 0.5, y - a * 0.4],
+              ]),
+              "#f5c593",
+              0.85,
+            );
+          c.restore();
+        }
+        stroke(c, hit, "#6a4130", k === "outline" ? 1.25 : 0.87);
       }
       if (k === "church") {
         const cross = line([
@@ -421,27 +596,65 @@
     } else if (g === "CR") {
       const a = Math.max(3, s * 9);
       hit = dot(x, y, a + 2);
-      if (k === "crossing") {
+      if (k === "dam") {
+        const angle = {
+          CR05: 0.8,
+          CR28: 0,
+          CR29: 0,
+          CR30: 0,
+          CR31: 1.8,
+          CR32: 2.1,
+          CR33: -1.4,
+          CR34: 2.1,
+        }[f.id];
+        const dx = Math.cos(angle) * a * 2.1,
+          dy = Math.sin(angle) * a * 2.1;
+        const wall = line([
+          [x - dx, y - dy],
+          [x + dx, y + dy],
+        ]);
+        stroke(c, wall, "#604831", 3.6);
+        stroke(c, wall, "#d8be93", 1.3, [2, 1]);
+      } else if (k === "crossing") {
         fill(c, hit, "#f5e8c8");
         stroke(c, hit, "#8f6842", 1, [2, 2]);
       } else {
         c.save();
         c.translate(x, y);
-        c.rotate({ CR01: -0.12, CR02: 0.15, CR03: 0.77, CR04: -0.78, CR05: 0.8, CR06: 1.8 }[f.id]);
-        c.fillStyle = "#fbebc4";
-        c.fillRect(-a * 1.45, -a, a * 2.9, a * 2);
-        for (const sign of [-1, 1])
-          stroke(
-            c,
-            line([
-              [-a * 1.65, sign * a * 1.32],
-              [-a, sign * a],
-              [a, sign * a],
-              [a * 1.65, sign * a * 1.32],
-            ]),
-            "#544532",
-            1.55,
-          );
+        c.rotate(
+          {
+            CR01: -0.12,
+            CR02: 0.15,
+            CR03: 0.77,
+            CR04: -0.78,
+            CR05: 0.8,
+            CR06: 1.8,
+            CR13: 0.7,
+            CR14: -0.35,
+            CR15: -0.48,
+          }[f.id] ?? 0,
+        );
+        if (k === "pair") {
+          c.scale(1, 0.68);
+          c.translate(0, -1.55 * a);
+        }
+        for (let span = 0; span < (k === "pair" ? 2 : 1); span++) {
+          if (span) c.translate(0, 3.1 * a);
+          c.fillStyle = "#fbebc4";
+          c.fillRect(-a * 1.45, -a, a * 2.9, a * 2);
+          for (const sign of [-1, 1])
+            stroke(
+              c,
+              line([
+                [-a * 1.65, sign * a * 1.32],
+                [-a, sign * a],
+                [a, sign * a],
+                [a * 1.65, sign * a * 1.32],
+              ]),
+              "#544532",
+              1.55,
+            );
+        }
         c.restore();
       }
     } else if (g === "UZ") {
@@ -459,6 +672,16 @@
     ["ST01", null, 0, -1, 0],
     ["ST02", null, 0, -1, 0],
     ["ST03", null, 0, -1, 0],
+    ["ST04", null, 0, -1, 0],
+    ["ST05", null, -1, 1, 0],
+    ["ST06", null, 0, -1, 0],
+    ["ST07", null, 0, -1, 0],
+    ["ST08", null, -1, 1, 0],
+    ["ST09", null, 0, -1, 0],
+    ["ST10", null, 0, 1, 0],
+    ["ST11", null, 0, -1, 0, 0.13],
+    ["ST12", null, 1, 1, 0, 0.12],
+    ["FT01", "Shevardino Redoubt", 1, 1, 0],
     ["FT06", "Raevsky Battery", 1, 1, 0],
     ["FT05", "Bagration flèches", -1, 1, 0],
     ["HY01", "Kolocha", -1, -1, -0.5, 0, 28],
@@ -479,6 +702,29 @@
     ["BL01", "Smolensk Church", 1, 0, 0, 0.34],
     ["AG01", "Formal garden", -1, 0, 0, 0.9],
     ["CR03", "Post bridge", 1, 1, 0, 0.68],
+    ["RD14", "Old Smolensk Road", 0, -1, -0.55, 0, 17],
+    ["RD14", "Old Smolensk Road", 0, -1, -0.14, 0.1, 45],
+    ["RD14", "Old Smolensk Road", 0, -1, -0.45, 0.2, 9],
+    ["HY17", "Kolocha", 0, -1, -0.44, 0.1, 26],
+    ["HY20", "Setka", 0, -1, 0.41, 0.11, 13],
+    ["HY22", "Yelenka", -1, -1, 0.77, 0.19, 6],
+    ["RL32", "Utitsa Kurgan", 0, 1, 0],
+    ["RL30", "West summit", -1, 1, 0, 0.52],
+    ["RL31", "East summit", 1, 1, 0, 0.52],
+    ["RL22", "Doronino Kurgan", 0, 1, 0, 0.21],
+    ["FT02", "Sorbier", 1, 1, 0, 0.16],
+    ["FT02a", "Fouché", 0, -1, 0, 0.16],
+    ["WD26", "U T I T S A   W O O D", 0, -1, -0.21, 0.082],
+    ["WD36", "Utitsa Wood", 0, 1, 0, 0.16],
+    ["WA06", "Mzhut marsh", 0, 1, 0, 0.15],
+    ["CR13", "Ponts", 1, -1, 0, 0.18],
+    ["CR14", "Ponts", -1, -1, 0, 0.18],
+    ["HQC", "C", 1, 0, 0, 0.2],
+    ["HQK", "K", -1, 0, 0, 0.2],
+    ["HQJ", "J", 1, 0, 0, 0.12],
+    ["BLY08", "Tuilerie", 1, -1, 0, 0.27],
+    ["BLY07", "Church of the Sign", 0, 1, 0, 0.34],
+    ["CR15", "Utitsa bridge", 1, -1, 0, 0.44],
     ["HY07", "Mill channel ?", 1, 1, 0, 0.77],
   ];
   function label(c, v, f, p, text, dx, dy, angle = 0) {
@@ -489,7 +735,8 @@
     c.save();
     c.font = (town ? "bold " : fort ? "" : "italic ") + sz + "px Georgia, serif";
     const width = c.measureText(text).width,
-      dist = town ? Math.min(125, 160 * v.scale) + 17 : 16;
+      dist =
+        f.id === "RL32" ? Math.min(170, 165 * v.scale) + 15 : town ? Math.min(125, 160 * v.scale) + 17 : 16;
     let [x, y] = p;
     x += dx * (width / 2 + 10) * Math.cos(angle) - dy * dist * Math.sin(angle);
     y += dy * dist * Math.cos(angle) + dx * (width / 2 + 10) * Math.sin(angle);
@@ -661,11 +908,7 @@
       const riskPanel = $("mode").value === "risk" || (split && $("reference").value === "risk");
       const showWarnings = visible.has("UZ") && (risk || !riskPanel);
       for (const f of land) {
-        if (
-          !visible.has(f.group) ||
-          (f.group === "UZ" && !showWarnings)
-        )
-          continue;
+        if (!visible.has(f.group) || (f.group === "UZ" && !showWarnings)) continue;
         const [x, y, r, t] = f.bounds;
         if (x > east || y > north || r < west || t < south) continue;
         feature(
@@ -676,12 +919,19 @@
         );
       }
       if (visible.has("names") || visible.has("old")) {
+        if (visible.has("old") && visible.has("RD")) {
+          const old = byId.get("RD14");
+          label(c, v, old, screen(v, old.xy.at(-1)), old.historicalLabels[1], -1, -1, -0.2);
+        }
         for (const [id, txt, dx, dy, angle, min = 0, i] of captions) {
           const f = byId.get(id);
           if (!visible.has(f.group) || min > v.scale) continue;
           const title = [
-            visible.has("names") && (txt || f.name),
-            visible.has("old") && f.historicalLabels[0],
+            ...new Set([
+              visible.has("names") && (txt || f.name),
+              visible.has("old") &&
+                (id === "RD14" ? (i === 45 ? f.historicalLabels[0] : "") : f.historicalLabels[0]),
+            ]),
           ]
             .filter(Boolean)
             .join(" · ");
@@ -714,9 +964,7 @@
       schedule();
       return;
     }
-    const target = v.labels.find(
-      ({ box: [a, b, d, e] }) => p[0] > a && p[0] < d && p[1] > b && p[1] < e,
-    );
+    const target = v.labels.find(({ box: [a, b, d, e] }) => p[0] > a && p[0] < d && p[1] > b && p[1] < e);
     if (target) return inspectFeature(target.f);
     const c = v.canvas.getContext("2d");
     c.save();
@@ -729,17 +977,20 @@
         c.lineWidth = w;
         if (f.group === "UZ") return c.isPointInStroke(path, ...p);
         return (
-          ((f.poly || f.shape === "Point") && c.isPointInPath(path, ...p)) ||
-          c.isPointInStroke(path, ...p)
+          ((f.poly || f.shape === "Point") && c.isPointInPath(path, ...p)) || c.isPointInStroke(path, ...p)
         );
       });
     c.restore();
     hits.sort((a, b) => Number(a.f.poly) - Number(b.f.poly));
-    if (hits.length) inspectFeature(hits[0].f);
-    else {
-      const zone = v.hits.find(
-        (h) => h.f.group === "UZ" && c.isPointInPath(h.p, p[0] * v.dpr, p[1] * v.dpr),
-      );
+    if (hits.length) {
+      inspectFeature(hits[0].f);
+      if (hits.length > 1) {
+        add("small", "Also here");
+        for (const { f } of hits.slice(1))
+          add("button", f.name + " · " + f.id).onclick = () => inspectFeature(f);
+      }
+    } else {
+      const zone = v.hits.find((h) => h.f.group === "UZ" && c.isPointInPath(h.p, p[0] * v.dpr, p[1] * v.dpr));
       if (zone) inspectFeature(zone.f);
       else close();
     }
@@ -797,22 +1048,34 @@
       const a = add("a", "Open research notes ↗");
       a.href =
         research +
-        ({ FT: "fortifications/", CR: "crossings/", HY: "drainage.md", UZ: "drainage.md" }[f.group] ||
-          "reconstruction/");
+        ({
+          FT: "fortifications/",
+          CR: "crossings/",
+          HY: "drainage.md",
+          UZ: "drainage.md",
+        }[f.group] || "reconstruction/");
       a.target = "_blank";
       a.rel = "noopener";
-      if (plates[f.plates[0]]) {
-        const b = add("button", "Compare detail · fig. " + f.plates[0]);
+      for (const id of f.plates.filter((k) => plates[k])) {
+        const b = add("button", "Compare detail · fig. " + id);
         b.style.marginTop = "12px";
         b.onclick = () => {
-          plate = f.plates[0];
+          plate = id;
           $("reference").value = "plan";
           compare(true);
-          locate(f.focus, Math.max(0.38, first.scale));
+          const crop = plates[id];
+          const [[a, b, x], [d, e, y]] = crop.similarity.matrix;
+          const cx = (crop.left + crop.width) / 2,
+            cy = crop.height / 2;
+          const focus =
+            f.plates.length === 1
+              ? f.focus
+              : predict(models.area, [a * cx + b * cy + x, d * cx + e * cy + y]);
+          locate(focus, Math.max(0.38, first.scale));
         };
       }
     }
-    add("p", "Feature centre · E " + signed(e) + " · N " + signed(n) + " m");
+    add("p", (f.crown ? "Crown pick · E " : "Feature centre · E ") + signed(e) + " · N " + signed(n) + " m");
     if (f.group === "proxy") {
       const link = add("a", "Inspect modern map ↗");
       const [lon, lat] = f.place ? [f.place.lon, f.place.lat] : [f.point.lon, f.point.lat];
@@ -855,13 +1118,21 @@
       input.checked = visible.has(k);
       input.onchange = () => toggle(k, input.checked);
     }
+    add(
+      "p",
+      "Sharp dark firs indicate tall forest. Lighter broken edges show five relative densities of low growth. Blue-green marks meadows. Hachure weight indicates relative steepness.",
+    );
+    add(
+      "p",
+      "Double lines mark roads. Single dashes suggest temporary tracks. Red marks indicate burning and hollow marks possible dismantling after the fighting. Stars locate the French command and bivouac signs.",
+    );
     add("button", "Show entire study boundary").onclick = () => {
       close();
       locate([1540, 560], Math.min((first.w - 30) / 27100, (first.h - 30) / 19000));
     };
     add(
       "p",
-      "Only the central sector has been traced. Blank paper means unrecorded. Select a line, symbol or name to inspect its evidence.",
+      "The centre and southern approaches are partially traced. Blank paper is unclassified. Select a line, symbol or name to inspect its evidence.",
     );
     add(
       "p",
@@ -881,7 +1152,7 @@
     ],
     [
       "RD",
-      "Post road",
+      "Roads",
       '<path stroke="#865336" stroke-width="6" d="M1 16L39 6"/><path stroke="#eabb81" stroke-width="4" d="M1 16L39 6"/>',
     ],
     ["CR", "Crossing", '<path d="M3 8H37M3 14H37M11 5L14 8V14L11 17M29 5L26 8V14L29 17"/>'],
@@ -925,7 +1196,7 @@
     if (mode === "risk" || (split && $("reference").value === "risk")) visible.add("UZ");
     else if ($("reference").value !== "risk" || !split) visible.delete("UZ");
     $("intro").textContent = {
-      map: "Follow the Kolocha from Borodino to the Gorki heights. Blank areas await tracing.",
+      map: "Follow the two Smolensk roads, from the Kolocha crossings to the woods of Utitsa. Blank paper is unclassified.",
       risk: "Amber marks vulnerable paper. Rings indicate disputed readings. All positions are provisional.",
       modern:
         "Copernicus surface relief, modern reference points and protected outlines. Includes tree canopy.",

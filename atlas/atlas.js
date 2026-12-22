@@ -106,10 +106,12 @@ for (const p of survey.drainage) {
   $("drainList").add(new Option(p.id+" · "+p.site+" · "+p.figure,p.id));
 }
 const pickSource = d => d.figure === "M02" ? "M02 WebP" : "Fig. "+d.figure;
-const plateNames = {74:"Roads",92:"Central works",94:"Borodino",95:"Gorki works",69:"Knyazkovo",61:"Maloye",81:"Psarevo",83:"Rykachevo",87:"Stonets estates",51:"Cirque",59:"Stonets",63:"River mouths",100:"Sheet damage",146:"Registration mesh",52:"Gorki",53:"Doronino",54:"Utitsa",55:"Semyonovsky stream",58:"Kolocha",68:"Field boundaries"};
+const plateNames = {66:"Utitsa Wood",67:"Mzhut · French panel",70:"Old road",80:"Yelnya",97:"Shevardino",99:"Western approaches",74:"Roads",92:"Central works",94:"Borodino",95:"Gorki works",69:"Knyazkovo",61:"Maloye",81:"Psarevo",83:"Rykachevo",87:"Stonets estates",51:"Cirque",59:"Stonets",63:"River mouths",100:"Sheet damage",146:"Registration mesh",52:"Gorki",53:"Doronino",54:"Utitsa",55:"Semyonovsky stream",58:"Kolocha",68:"Field boundaries"};
 const plates = survey.plates || {};
 for (const [id, plate] of Object.entries(plates)) {
   $("plateList").add(new Option(id + " · " + plateNames[id], id));
+  // The left half of fig. 67 is an independent cadastral comparison.
+  plate.left = id === "67" ? 504 : 0;
   plate.image = new Image();
   plate.image.onload = requestDraw;
   plate.image.src = plate.url;
@@ -186,8 +188,8 @@ $("locate").onclick = () => {
     extent = Math.max(600, t.distance*1.7);
   } else {
     const [[a,b,x],[c,d,y]] = p.similarity.matrix;
-    centre = predict(v.model,[x+(a*p.width+b*p.height)/2,y+(c*p.width+d*p.height)/2]);
-    extent = Math.hypot(a,c)*Math.max(p.width,p.height)*distance(v.model.a)*1.35;
+    centre = predict(v.model,[x+(a*(p.width+p.left)+b*p.height)/2,y+(c*(p.width+p.left)+d*p.height)/2]);
+    extent = Math.hypot(a,c)*Math.max(p.width-p.left,p.height)*distance(v.model.a)*1.35;
   }
   // Keep the inspector on a historical observation, never on a search coordinate.
   const reference = t?.compare ?? ({52:"G03",53:points.FR03.ref,54:"G31",55:points.FR07.ref,68:"G31"})[$("plateList").value];
@@ -266,11 +268,14 @@ function base(v, c) {
     const [[r,s,u],[t,w,z]] = plate.similarity.matrix;
     c.save();
     c.transform(r,t,s,w,u,z);
-    c.clearRect(0,0,plate.width,plate.height);
+    c.beginPath();
+    c.rect(plate.left,0,plate.width-plate.left,plate.height);
+    c.clip();
+    c.clearRect(plate.left,0,plate.width-plate.left,plate.height);
     c.drawImage(plate.image,0,0);
     c.strokeStyle = "#134977";
     c.lineWidth = 1.5 / (Math.hypot(a,b)*Math.hypot(r,t));
-    c.strokeRect(0,0,plate.width,plate.height);
+    c.strokeRect(plate.left,0,plate.width-plate.left,plate.height);
     c.restore();
   }
   c.strokeStyle = "#77603c";

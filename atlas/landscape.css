@@ -346,9 +346,15 @@ body.field > :not(#landscape):not(.defs) {
     padding: 7px 10px;
   }
   #mast .brand {
-    grid-column: span 4;
+    grid-column: span 2;
     font-size: 19px;
     gap: 7px;
+  }
+  #mast #sector {
+    grid-column: span 2;
+    justify-self: end;
+    width: auto;
+    height: 30px;
   }
   #mast .brand svg {
     width: 25px;
@@ -393,11 +399,7 @@ body.field > :not(#landscape):not(.defs) {
     font-size: 10px;
   }
   #foot span:first-child {
-    position: absolute;
-    top: 13px;
-    right: 12px;
-    color: #f3ddab;
-    font-size: 9px;
+    display: none;
   }
   #readout {
     font-size: 12px;
@@ -405,7 +407,6 @@ body.field > :not(#landscape):not(.defs) {
   }
 }
 @media (max-width: 370px) {
-  #foot span:first-child,
   #mast #compare svg {
     display: none;
   }
