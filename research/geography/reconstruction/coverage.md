@@ -1,8 +1,8 @@
 # Central and southern coverage · 2.3A visual review
 
-412 new native records yield 401 landscape features and 11 paper warnings. The older 37 D and 15 alignment observations remain separate and can refer to the same sites. All landscape positions are estimates. Every date and operational condition remains open.
+414 new native records yield 403 landscape features and 11 paper warnings. The older 37 D and 15 alignment observations remain separate and can refer to the same sites. All landscape positions are estimates. Every date and operational condition remains open.
 
-Identity assessments include 21 confirmed, 11 disputed, 333 probable, 36 unknown.
+Identity assessments include 21 confirmed, 11 disputed, 335 probable, 36 unknown.
 
 | Group | Count | Traced extent |
 |---|---:|---:|
@@ -14,7 +14,7 @@ Identity assessments include 21 confirmed, 11 disputed, 333 probable, 36 unknown
 | Building signs | 128 | — |
 | Crossing and dam candidates | 34 | — |
 | Fieldwork strokes | 16 | — |
-| Hachure bands and envelopes | 53 | — |
+| Hachure bands and envelopes | 55 | — |
 | Southern pools and marsh | 7 | 15.51 ha |
 | Linear vegetation and boundary candidates | 12 | 3.67 km |
 | Historical position signs | 3 | — |

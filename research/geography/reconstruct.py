@@ -30,7 +30,7 @@ KINDS = {
     "WD": "wood scrub timber coppice sparse thicket",
     "AG": "garden meadow arable field",
     "FT": "work",
-    "RL": "slope scarp rise kame swale",
+    "RL": "slope scarp rise kame swale shoulder",
     "CR": "bridge pair crossing dam",
     "UZ": "warning",
 }
@@ -333,6 +333,14 @@ def compile_map():
         if "crownLonLat" in f["properties"]
     ]
     assert len(crowns) == 2 and round(abs(crowns[1] - crowns[0]), 1) == 162.4
+    # Test the relative layout on the sheet, independent of label placement.
+    a = db["FT01"].centroid
+    assert Polygon(db["RL21"].coords).covers(a)
+    assert db["ST05"].centroid.x < a.x < min(db[i].centroid.x for i in ("FT02", "FT02a"))
+    assert db["ST05"].centroid.y < a.y < db["ST04"].centroid.y
+    assert [f["id"] for f in features if f["properties"]["kind"] == "marsh"] == ["WA06"]
+    marsh, village = db["WA06"].centroid, db["ST06"].centroid
+    assert marsh.x < village.x and marsh.y < village.y
     used = topology(db, {f["id"]: f["properties"]["kind"] for f in features})
     for f in features:
         props = f["properties"]

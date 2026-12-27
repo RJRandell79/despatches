@@ -14,7 +14,7 @@ WA02,pond,Shevardino garden pool,PS26,interpretation,Extent interpreted from was
 WA03,pond,Doronino pond,PS06,interpretation,Extent interpreted from wash. Check weir locations and seasonal limits.
 WA04,pond,Utitsa pond candidate,PS30,interpretation,Extent interpreted from wash. Check weir locations and seasonal limits.
 WA05,pond,Fomkino mill pool,PS07,interpretation,Extent interpreted from wash. Check weir locations and seasonal limits.
-WA06,marsh,Mzhut headwater marsh,PS30,interpretation,Extent interpreted from wash. Western limit clipped. See Russian pp. 102–104. Konopleva Hill is unnamed.
+WA06,marsh,Mzhut headwater marsh,PS30,interpretation,The only marsh sign reported on this plan (Russian p. 103). Southwest of Utitsa beside the Old Smolensk Road at the foot of unnamed Konopleva Hill. The left edge of fig. 68 cuts through the wash. Western extent unknown.
 RD13,post,New Smolensk Road,PS31,composite,"Western continuation of RD01, interrupted at paper seam."
 RD14,old,Old Smolensk Road,PS30 PS32,composite,Chemin de Mojaisk Praticable à l’Artillerie · Road to Mozhaysk passable for artillery. Retraite des Russes at eastern margin. Inscription is evidence of the survey reading only. Gaps interpolated near the forest seam.
 RD15,temporary,Valuevo bridge approach,K02,interpretation,Temporary approach. Track beside the bend faint. Verify each parallel span separately.
@@ -124,8 +124,8 @@ BLY07,church,Church of the Sign,PS32,interpretation,Znamenskaya. Crimson masonry
 BLY08,structure,Tuilerie,PS32,interpretation,Brickworks group by weir. Possible drying sheds. Mill unlocated.
 BLH07,intact,Shevardino manor candidate,PS26,interpretation,Possible manor symbol. Function and survival unconfirmed.
 FT01,work,Shevardino Redoubt,R01,interpretation,"1 / A. Five guns in the legend. The authors allow three to five and describe coverage of Doronino and Shevardino. No embrasures depicted. Gorge left open provisionally despite near-closed sign."
-FT02,work,Sorbier Battery,R02 FB,interpretation,"B. Northern edge of timber. Compare 400 m east attribution with conflicting 300 and 500 m separation accounts, pp. 131 and 136."
-FT02a,work,Fouché Battery,FB,interpretation,B. Crease shears northern parapet. No displacement correction or artillery layout.
+FT02,work,Sorbier Battery,R02 FB,interpretation,"B / Russian work 2. Northern edge of timber. Compare 400 m east attribution with conflicting 300 and 500 m separation accounts, pp. 131 and 136."
+FT02a,work,Fouché Battery,FB,interpretation,B / Russian work 2 group. Crease shears northern parapet. No displacement correction or artillery layout.
 HQJ,site,J · Imperial headquarters,R01,interpretation,"Napoleon. 5–6 September, Valuevo Heights. Reported 800 m NW of Valuevo and 3 km from A. Published star position, pp. 136–138. No occupied extent inferred."
 HQC,site,C · Command post,R01,interpretation,"Napoleon. 7 September until about 15:00. Published star position, pp. 136–138. No occupied extent inferred."
 HQK,site,K · Bivouac,R01,interpretation,"Napoleon. Overnight after the battle. Reported 100 m west of A near Doronino Kurgan. Published star position, pp. 136–138. No occupied extent inferred."
@@ -256,3 +256,5 @@ AG35,field,Utitsa west clearing,PS30,interpretation,Opening between the road and
 AG36,field,Roadside opening,PS32,interpretation,Pale right-angled opening in the western wood.
 BN11,bank,Western boundary candidate,PS30,interpretation,Angular vegetation along the field edge. Cadastral relationship uncertain.
 BN12,hedge,Yelnya approach strip,PS32,interpretation,Linear planting candidate by the road. Agricultural function uncertain.
+RL54,shoulder,Shevardino–Doronino western shoulder,,interpretation,"Fig. 53 (Russian p. 88). Outer hachure band from the western slope of A across the saddle to the Doronino spur. The axis of the marks is approximate."
+RL55,shoulder,Shevardino–Doronino eastern shoulder,,interpretation,"Fig. 53 (Russian p. 88). Lighter return south of A and east of the second crown. Spacing and fall direction are interpreted. No contour height."
