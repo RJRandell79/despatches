@@ -2,7 +2,7 @@
 
 Open **index.html** locally. **Reconstructed 1812** is independent of the French image. Select a feature to see its evidence. **Find** accepts English, Russian, French labels and IDs. Follow the link in Find to search all 33 settlement candidates. **Alignment** opens the previous workbench. **Atlas** returns to the sector.
 
-Choose **Shevardino** for the redoubt, batteries and ravines, **Ponts** for the western crossings, or **Utitsa** and **Twin summits** for the Old Smolensk Road. Choose **Yelnya** for the western end. In Layers, turn on Historical labels for inscriptions. Try Find with CR14, Stara Selnia, RL30 or HQJ. On overlapping features, use Also here to inspect a second reading.
+Choose **Shevardino** for the redoubt, batteries and ravines, **Ponts** for the western crossings, or **Utitsa** and **Twin summits** for the Old Smolensk Road. Choose **Mzhut marsh** to inspect WA06 southwest of Utitsa or **Yelnya** for the western end. The redoubt label points to A, the pentagon on the ridge. Tap B · Sorbier or B · Fouché for the separate eastern works. In Layers, turn on Historical labels for inscriptions. Try Find with CR14, Stara Selnia, RL30 or HQJ. On overlapping features, use Also here to inspect a second reading.
 
 Try **Compare**, then choose a second view. Both maps share their centre and scale. Use **Layers** for manuscript opacity, private detail plates, the grid, labels and uncertainty. Use the ruler for straight-line distances, the target to reset the selected sector, or Layers for the whole project extent. Blank areas await tracing. Modern hillshade has its own [source, terms and limitations](../research/geography/reconstruction/modern.md).
 

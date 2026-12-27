@@ -1,5 +1,13 @@
 # Atlas checks
 
+## Southern revisions · 27 December 2026
+
+Reproduced the c5adfca data, build, research and landscape checks before editing. The two figure 53 runs add 23 vertices. The compiler now checks 414 observations, 403 landscape features, 11 warnings and the same 25 road crossing sites. It tests the pentagon against the northern kame, both villages and both B works. It also checks for a single marsh southwest of Utitsa.
+
+The research register, reconstruction, atlas build and original WebP workbench checks passed. Checkout, public HTML and private HTML passed in Chromium at 1380 × 860 and touch-emulated 393 × 852. The browser tests tap the painted text for A, the village, both B works and WA06 and check the inspector IDs. The overview test repeats A and WA06. The private comparison with fig. 53 was also reviewed visually. The public export contains no WebP or regional plates.
+
+One 40-step public pan sample on this host averaged 23.7 and 26.5 callbacks/s with median intervals of 49.9 and 33.3 ms respectively. The older southern export also ran slower here than in December's first run (21.7 and 29.6 callbacks/s). Host load varied. These runs establish functionality only. Smoothness on a physical iPhone and Safari remains unverified.
+
 ## Southern review
 
 The 0e60bb6 baseline was checked before extending the inputs. The full suite below passed on 22 December 2026. The 26 private plates include six new matches replayed byte for byte. The study now has 2,890 native vertex entries in 412 records. There are 25 distinct road crossing sites, including dry valley passages. The compiler tests paired bridge sites against both the Kolocha and their road connections, the Utitsa bridge and two Old Road settlement intersections, and the 162.4 m interval between the two existing crown picks. Roads and building signs avoid the mapped pool and marsh polygons.

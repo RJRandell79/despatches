@@ -15,6 +15,12 @@ The clearest result is the sequence of the post road, the two opposed valleys an
 
 U004–006, U014 and U022–025 remain open. Carry forward the Gorki depression, Utitsa summit pair, cadastral banks, historical relocations, Kriushino church, Putyatino loop, 1839 sheets and excavation grid. [Knyazkovo D32–37](../knyazkovo.md) retain the rival basin candidates and inconsistent bearings. No imagery candidate was promoted. The wartime NARA lead is square 55N035E.
 
+## Southern review · 27 December 2026
+
+- WA06 ends at the left edge of Russian fig. 68. The extent to the west and the headwater outlet remain open. The unique mapped sign does not establish the absence of other wetlands.
+- The saddle marks RL54–55 cannot resolve crest elevation or slope angle. Table 1 on p. 96 pairs Chubarovskiy and Kudinskiy without securely matching the names to HY18 and HY19.
+- The location of the label for A is resolved. The near-closed sign, the opening in the gorge and the crease affecting B still require interpretation. See the [southern review](south.md).
+
 ## For 2.3B
 
 1. Re-read CR01–12 against Russian figs. 58–63, 74, 78 and 94. Pin both banks separately at the mill. Start with D06–08 and D29. Check whether CR05 is a dam or part of a channel. The ten route intersections include gullies. CR02 and CR05 have no traced approach. None establishes an operational span.
