@@ -80,6 +80,36 @@ with sync_playwright() as p:
             pinch(page, box)
             assert before != canvas.screenshot()
             page.click("#home")
+        # Capture painted label centres in CSS pixels, including rotation and DPR.
+        page.evaluate("""() => {
+          const proto = CanvasRenderingContext2D.prototype;
+          const write = proto.fillText;
+          window.captions = {};
+          proto.fillText = function (text, x, y, ...args) {
+            if (this.canvas.id === "paper") {
+              const p = new DOMPoint(x,y).matrixTransform(this.getTransform());
+              const rect = this.canvas.getBoundingClientRect();
+              window.captions[text] = [rect.x + p.x * rect.width / this.canvas.width,
+                                        rect.y + p.y * rect.height / this.canvas.height];
+            }
+            return write.call(this, text, x, y, ...args);
+          };
+        }""")
+        for sector, labels in [
+            ("south", [("Redoubt · A", "FT01"), ("B · Sorbier", "FT02"),
+                       ("B · Fouché", "FT02a"), ("Shevardino", "ST04")]),
+            ("marsh", [("Mzhut headwater marsh", "WA06")]),
+            ("overview", [("Redoubt · A", "FT01"), ("Mzhut marsh", "WA06")]),
+        ]:
+            page.evaluate("window.captions = {}")
+            page.select_option("#sector", sector)
+            for label, record in labels:
+                page.wait_for_function("label => window.captions[label]", arg=label, timeout=3000)
+                click(*page.evaluate("label => window.captions[label]", label))
+                page.wait_for_selector("#content", timeout=2000)
+                content = page.inner_text("#content")
+                assert record.lower() + " ·" in content.lower(), (sector, label, content[:100])
+                page.click("#shut")
         for sector in ("central", "west", "south", "forest", "approach", "ridge"):
             page.select_option("#sector", sector)
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")

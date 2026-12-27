@@ -24,7 +24,7 @@
     grid: "500 m grid",
   };
   const visible = new Set(Object.keys(layers).filter((k) => !["old", "UZ", "grid", "pins"].includes(k)));
-  const order = ["AG", "WD", "RL", "basin", "HY", "BN", "ST", "RD", "FT", "BL", "HQ", "CR", "UZ"];
+  const order = ["WD", "AG", "RL", "basin", "HY", "BN", "ST", "RD", "FT", "BL", "HQ", "CR", "UZ"];
   const colour = {
     river: "#547e89",
     stream: "#628d98",
@@ -85,14 +85,14 @@
       pts.map(([x, y]) => [x, -y]),
       true,
     );
-  // Stable, clipped groups of canopy symbols. No individual tree records.
+  // Stable groups of canopy symbols. No individual tree records.
   const canopy = {
     sparse: [56, "#ddd9b6"],
     scrub: [39, "#cdd1aa"],
     coppice: [32, "#bbc59e"],
     wood: [26, "#a4b38e"],
     thicket: [20, "#8b9f7d"],
-    timber: [32, "#819779"],
+    timber: [32, "#778e6f"],
   };
   function engrave(f) {
     const [x0, y0, x1, y1] = f.bounds,
@@ -108,6 +108,9 @@
           b = y + (rnd() - 0.5) * step,
           r = (timber ? 15 : step <= 26 ? 13 : 10) * (0.55 + rnd() * 0.85);
         if (rnd() < 0.14 + 0.13 * Math.sin(a / 52) * Math.cos(b / 71)) continue;
+        // Jitter the sampling boundary, allowing whole crowns to cross
+        // density changes instead of clipping a straight edge through them.
+        if (!timber && !nc.isPointInPath(f.path, a + (rnd() - 0.5) * 64, b + (rnd() - 0.5) * 64)) continue;
         dots.moveTo(a + r, b);
         dots.arc(a, b, r, 0, Math.PI * 2);
         if (timber) {
@@ -153,21 +156,46 @@
           hatch.lineTo(a + r * (j * 0.33 + 0.03), b - r * (0.12 + rnd() * 0.33));
         }
       }
-    // Feather the boundary with a narrow band of ink, never changing the polygon.
-    const edge = new Path2D();
-    for (let i = 0; i < f.xy.length; i++) {
-      const [x, y] = f.xy[i],
-        [dx, dy] = minus(f.xy[(i + 1) % f.xy.length], f.xy[i]);
-      const n = Math.ceil(Math.hypot(dx, dy) / 9);
-      for (let j = 0; j < n; j++) {
-        const r = 2 + 9 * rnd(),
-          a = x + (dx * j) / n + (rnd() - 0.5) * 10,
-          b = -y - (dy * j) / n + (rnd() - 0.5) * 10;
-        edge.moveTo(a + r, b);
-        edge.arc(a, b, r, 0, 2 * Math.PI);
+    f.ornament = { dots, crowns, hatch };
+  }
+
+  // Mix five regrowth washes on one world-anchored plate. The blur crosses
+  // internal joins and crop seams. Timber and openings are inked over it.
+  function regrowthPlate(woods) {
+    const cell = 8,
+      margin = 12 * cell;
+    const left = Math.min(...woods.map((f) => f.bounds[0])) - margin,
+      top = Math.max(...woods.map((f) => f.bounds[3])) + margin;
+    let sheet = document.createElement("canvas");
+    sheet.width = Math.ceil((Math.max(...woods.map((f) => f.bounds[2])) - left + margin) / cell);
+    sheet.height = Math.ceil((top - Math.min(...woods.map((f) => f.bounds[1])) + margin) / cell);
+    const paint = sheet.getContext("2d");
+    paint.scale(1 / cell, 1 / cell);
+    paint.translate(-left, top);
+    for (const f of woods) fill(paint, f.path, canopy[f.kind][1]);
+
+    // Separable triangular kernel, including transparent edges. Avoid a
+    // per-frame canvas filter and keep the same falloff on mobile Safari.
+    for (const [dx, dy] of [
+      [1, 0],
+      [0, 1],
+    ]) {
+      const pass = sheet.cloneNode();
+      const ink = pass.getContext("2d");
+      ink.globalCompositeOperation = "lighter";
+      for (let i = -8; i <= 8; i++) {
+        ink.globalAlpha = (9 - Math.abs(i)) / 81;
+        ink.drawImage(sheet, i * dx, i * dy);
       }
+      sheet = pass;
     }
-    f.ornament = { dots, crowns, hatch, edge };
+    return (ctx, v) =>
+      ctx.drawImage(
+        sheet,
+        ...screen(v, [left, top]),
+        sheet.width * cell * v.scale,
+        sheet.height * cell * v.scale,
+      );
   }
   for (const f of land) {
     f.group = ["pond", "hollow", "marsh"].includes(f.kind) ? "basin" : f.id.slice(0, 2);
@@ -181,7 +209,12 @@
       engrave(f);
     }
   }
-  land.sort((a, b) => order.indexOf(a.group) - order.indexOf(b.group));
+  const regrowth = regrowthPlate(land.filter((f) => f.group === "WD" && f.kind !== "timber"));
+  land.sort(
+    (a, b) =>
+      order.indexOf(a.group) - order.indexOf(b.group) ||
+      Number(a.kind === "timber") - Number(b.kind === "timber"),
+  );
   const shade = new Image();
   shade.onload = schedule;
   shade.src = survey.shade;
@@ -220,6 +253,7 @@
     west: [-2920, -650, 4200, 3350],
     south: [-1230, -2220, 4620, 3020],
     forest: [920, -3640, 5410, 2920],
+    marsh: [-110, -3980, 2370, 1580],
     ridge: [2040, -3200, 1510, 960],
     approach: [-2760, -5450, 3710, 2440],
   };
@@ -228,7 +262,7 @@
     const [x, y, width, height] = extents[sector];
     const compact = first.w < 500 && !split && sector !== "overview";
     locate(
-      [x, y],
+      [compact && sector === "south" ? -1510 : x, y],
       Math.min((first.w - 25) / (compact ? Math.min(width, height * 0.69) : width), (first.h - 35) / height),
     );
   }
@@ -326,11 +360,7 @@
   function printTrees(c, f, s) {
     c.save();
     const timber = f.kind === "timber";
-    if (!timber) {
-      fill(c, f.ornament.edge, "#77845441");
-      stroke(c, f.ornament.edge, "#5e724641", Math.max(0.35 / s, 0.6));
-    }
-    c.clip(f.path);
+    if (timber) c.clip(f.path);
     const { dots, crowns, hatch } = f.ornament;
     fill(c, dots, "#4b644930");
     if (s > 0.087) {
@@ -347,8 +377,41 @@
     slope: [7, 55, 0.61, 0.81],
     kame: [5, 86, 0.77, 1.02],
     scarp: [5, 60, 0.84, 1.24],
+    shoulder: [7, 105, 0.63, 0.9],
   };
+  // The two pairs of bank traces are independent of the water axes.
+  // Use the nearest channel segment to orient each cut into the ravine.
+  const bankAxes = { RL26: "HY18", RL27: "HY18", RL28: "HY19", RL29: "HY19" };
+  function towardFloor(x, y, axis) {
+    let best = Infinity,
+      direction;
+    for (let i = 1; i < axis.length; i++) {
+      const [a, b] = axis[i - 1],
+        [u, v] = minus(axis[i], axis[i - 1]);
+      const t = Math.max(0, Math.min(1, ((x - a) * u + (y - b) * v) / (u * u + v * v || 1)));
+      const dx = a + t * u - x,
+        dy = b + t * v - y,
+        d = Math.hypot(dx, dy);
+      if (d < best) {
+        best = d;
+        direction = [dx / (d || 1), dy / (d || 1), d];
+      }
+    }
+    return direction;
+  }
   function hachures(c, pts, f, s, v) {
+    const bank = bankAxes[f.id];
+    const axis = bank && byId.get(bank).xy.map((p) => screen(v, p));
+    const cuts = new Path2D();
+    // Blend normals across the sampled bends on the shoulders. In sheet
+    // order both runs go south, so the downhill sides are opposite.
+    const normals =
+      f.kind === "shoulder" &&
+      pts.map((p, i) => {
+        const [a, b] = minus(pts[i + 1] || p, pts[i - 1] || p);
+        const norm = Math.hypot(a, b) * (f.id === "RL54" ? 1 : -1);
+        return [-b / norm, a / norm];
+      });
     const [space, reach, alpha, weight] = relief[f.kind];
     const radial = ["kame", "swale", "rise"].includes(f.kind);
     const centre = f.crown
@@ -373,6 +436,27 @@
       for (let j = 0; j < count; j++) {
         const n = (j + 0.15 * rnd()) / count,
           l = (0.55 + rnd() * 0.68) * Math.max(3, s * reach);
+        if (axis || f.kind === "shoulder") {
+          const px = x + n * a,
+            py = y + n * b;
+          const [nx, ny, d] = axis
+            ? towardFloor(px, py, axis)
+            : normals[i].map((v, k) => v * n + normals[i - 1][k] * (1 - n));
+          // A clear central floor, with fine points facing downslope.
+          const tip = axis ? Math.min(l * 0.74, d - 18 * s) : l * 0.72;
+          const root = axis ? Math.max(0, l * 0.55 - tip * 0.25) : l * 0.28;
+          if (tip + root <= 0) continue;
+          // Let the interpreted slopes die away at the ends of the plate marks.
+          const fade = axis ? 1 : Math.min(1, (i - 1 + n) * 0.7, (pts.length - i - n) * 0.7);
+          const width = Math.max(0.62, s * 1.35) * weight * fade;
+          const rx = px - nx * root,
+            ry = py - ny * root;
+          cuts.moveTo(rx - ny * width, ry + nx * width);
+          cuts.lineTo(px + nx * tip, py + ny * tip);
+          cuts.lineTo(rx + ny * width, ry - nx * width);
+          cuts.closePath();
+          continue;
+        }
         if (radial) {
           const cx = x + a * n,
             cy = y + b * n;
@@ -387,6 +471,7 @@
         path.lineTo(x + a * n - t * l * 0.62 + u * l * 0.11, y + b * n + u * l * 0.62 + t * l * 0.11);
       }
     }
+    fill(c, cuts, `rgba(84,60,39,${alpha})`);
     stroke(c, path, `rgba(98,75,49,${alpha})`, Math.max(weight, s * weight * 1.43));
   }
   // Round the ink join only. Keep junctions, endpoints and raw vertex data.
@@ -421,24 +506,20 @@
       k = f.kind,
       g = f.group,
       [x, y] = pts[0];
-    const p =
-      g === "HY" || (g === "WD" && k !== "timber") || g === "AG"
-        ? inkPath(pts, f.poly, s, f.xy)
-        : line(pts, f.poly);
+    const p = g === "HY" || (g === "AG" && k !== "field") ? inkPath(pts, f.poly, s, f.xy) : line(pts, f.poly);
     const pen = (col, w, dashes) => stroke(c, p, col, w, dashes);
     const wash = (col) => fill(c, p, col);
     let hit = p,
       w = 12;
     if (g === "WD") {
-      wash(canopy[k][1]);
+      if (k === "timber") wash(canopy[k][1]);
       trees(c, v, f);
       if (k === "timber") pen("#394d36", 1.05);
-      else pen("#68745145", 0.6, [1, 4]);
     } else if (g === "AG") {
       wash(
         {
           garden: "#abba86",
-          field: "#eadbb57d",
+          field: "#efe2c4",
           arable: "#f5ebd2",
           meadow: "#b7cfc0",
         }[k],
@@ -483,33 +564,34 @@
       }
     } else if (g === "basin") {
       if (k === "marsh") {
-        wash("#9dbbae");
+        wash("#85b7ae");
         c.save();
         c.clip(p);
         const [l, b, r, t] = f.bounds,
           rnd = random(f.id);
-        for (let i = 0; i < 125; i++) {
+        const ripples = new Path2D(),
+          reeds = new Path2D();
+        // A fixed distribution of reed fans, with fewer marks at small scales.
+        const unit = Math.max(0.16, s);
+        for (let i = 0; i < (s < 0.1 ? 20 : s < 0.23 ? 45 : 100); i++) {
           const [a, d] = screen(v, [l + (r - l) * rnd(), b + (t - b) * rnd()]);
-          stroke(
-            c,
-            line([
-              [a - 13 * s, d],
-              [a + 13 * s, d],
-            ]),
-            "#486c63aa",
-            0.9,
-          );
-          stroke(
-            c,
-            line([
-              [a - 6 * s, d - 10 * s],
-              [a, d],
-              [a + 4 * s, d - 15 * s],
-            ]),
-            "#657652",
-            0.9,
-          );
+          const size = (9 + 8 * rnd()) * unit;
+          ripples.moveTo(a - size * 1.45, d);
+          ripples.lineTo(a + size * 1.45, d);
+          ripples.moveTo(a - size * 0.68, d + size * 0.33);
+          ripples.lineTo(a + size * 0.4, d + size * 0.33);
+          for (const dx of [-0.65, 0, 0.65]) {
+            reeds.moveTo(a, d);
+            reeds.quadraticCurveTo(
+              a + size * dx * 0.25,
+              d - size * 0.55,
+              a + size * dx,
+              d - size * (1.22 - Math.abs(dx)),
+            );
+          }
         }
+        stroke(c, ripples, "#d9e8cd", Math.max(0.8, s * 2));
+        stroke(c, reeds, "#355e50", Math.max(0.9, s * 2.4));
         c.restore();
       } else wash(k === "hollow" ? "#b2aa89" : "#99b4ab");
       pen("#5e7978", 1.2, [3, 2]);
@@ -669,10 +751,12 @@
   }
   // Label anchor indices and typographic offsets, never additional geography.
   const captions = [
+    ["FT01", "Shevardino Redoubt", 0, 1, 0],
+    ["ST04", null, 0, -1, 0],
+    ["WA06", "Mzhut marsh", 0, 1, 0],
     ["ST01", null, 0, -1, 0],
     ["ST02", null, 0, -1, 0],
     ["ST03", null, 0, -1, 0],
-    ["ST04", null, 0, -1, 0],
     ["ST05", null, -1, 1, 0],
     ["ST06", null, 0, -1, 0],
     ["ST07", null, 0, -1, 0],
@@ -681,7 +765,6 @@
     ["ST10", null, 0, 1, 0],
     ["ST11", null, 0, -1, 0, 0.13],
     ["ST12", null, 1, 1, 0, 0.12],
-    ["FT01", "Shevardino Redoubt", 1, 1, 0],
     ["FT06", "Raevsky Battery", 1, 1, 0],
     ["FT05", "Bagration flèches", -1, 1, 0],
     ["HY01", "Kolocha", -1, -1, -0.5, 0, 28],
@@ -711,12 +794,11 @@
     ["RL32", "Utitsa Kurgan", 0, 1, 0],
     ["RL30", "West summit", -1, 1, 0, 0.52],
     ["RL31", "East summit", 1, 1, 0, 0.52],
-    ["RL22", "Doronino Kurgan", 0, 1, 0, 0.21],
-    ["FT02", "Sorbier", 1, 1, 0, 0.16],
-    ["FT02a", "Fouché", 0, -1, 0, 0.16],
+    ["RL22", "Doronino Kurgan", 0, 1, 0, 0.16],
+    ["FT02", "B · Sorbier", 1, 0, 0, 0.16],
+    ["FT02a", "B · Fouché", 0, -1, 0, 0.16],
     ["WD26", "U T I T S A   W O O D", 0, -1, -0.21, 0.082],
     ["WD36", "Utitsa Wood", 0, 1, 0, 0.16],
-    ["WA06", "Mzhut marsh", 0, 1, 0, 0.15],
     ["CR13", "Ponts", 1, -1, 0, 0.18],
     ["CR14", "Ponts", -1, -1, 0, 0.18],
     ["HQC", "C", 1, 0, 0, 0.2],
@@ -727,7 +809,78 @@
     ["CR15", "Utitsa bridge", 1, -1, 0, 0.44],
     ["HY07", "Mill channel ?", 1, 1, 0, 0.77],
   ];
+  function fits(v, box) {
+    return (
+      box[0] > 5 &&
+      box[1] > 6 &&
+      box[2] < v.w - 6 &&
+      box[3] < v.h - 5 &&
+      !v.boxes.some(([a, b, d, e]) => box[0] < d && box[2] > a && box[1] < e && box[3] > b)
+    );
+  }
+  // Anchor each leader to an actual rim vertex. A fixed offset from the
+  // bounding centre placed the redoubt text over the eastern timber at fit.
+  function callout(c, v, f, text) {
+    const fort = f.id === "FT01",
+      compact = v.scale < 0.14;
+    const size = v.scale < 0.055 ? 11.5 : v.w < 490 ? 13 : 15.5;
+    const ink = fort ? "#70381e" : "#285c64";
+    const rows = fort
+      ? v.scale < 0.35
+        ? ["Shevardino", "Redoubt · A"]
+        : [text + " · A"]
+      : [compact ? text : "Mzhut headwater marsh"];
+    c.save();
+    c.font = (fort ? "bold " : "italic ") + size + "px Georgia, serif";
+    c.textAlign = "center";
+    c.textBaseline = "middle";
+    const w = Math.max(...rows.map((t) => c.measureText(t).width)) / 2 + 3;
+    const h = rows.length * size * 0.54 + 2;
+    const [cx, cy] = screen(v, f.focus);
+    if (cx < 0 || cx > v.w || cy < 0 || cy > v.h) {
+      c.restore();
+      return;
+    }
+    const pts = f.xy.map((p) => screen(v, p));
+    const below = [0, 1],
+      above = [0, -1],
+      left = [-1, 0],
+      right = [1, 0];
+    for (const [dx, dy] of fort || compact ? [below, above, left, right] : [left, above, below, right]) {
+      const score = ([x, y]) => dx * x + dy * y;
+      const [a, b] = pts.reduce((best, p) => (score(p) > score(best) ? p : best));
+      if (a < 2 || a > v.w - 2 || b < 2 || b > v.h - 2) continue;
+      const gap = compact ? 12 : Math.min(42, 12 + v.scale * 52);
+      const shift = fort && dy && !compact ? w * 0.56 : 0;
+      const x = a + dx * (gap + w) + shift,
+        y = b + dy * (gap + h);
+      const box = [x - w, y - h, x + w, y + h];
+      if (!fits(v, box)) continue;
+      v.boxes.push(box);
+      v.labels.push({ box, f });
+      const leader = line([
+        [a, b],
+        [a + dx * gap + shift * 0.5, b + dy * gap],
+      ]);
+      stroke(c, leader, "#fbf3dd", 3);
+      stroke(c, leader, ink, 1);
+      fill(c, dot(a, b, 1.8), ink);
+      c.lineWidth = 4;
+      c.strokeStyle = "#faf1dd";
+      c.fillStyle = ink;
+      rows.forEach((row, i) => {
+        const baseline = y + (i - (rows.length - 1) / 2) * size * 1.08;
+        c.strokeText(row, x, baseline);
+        c.fillText(row, x, baseline);
+      });
+      break;
+    }
+    c.restore();
+  }
   function label(c, v, f, p, text, dx, dy, angle = 0) {
+    if (f.id === "FT01" || f.id === "WA06") return callout(c, v, f, text);
+    if (f.id === "ST05" && v.w < 490) dx = 0;
+    if (f.id === "FT05" && v.scale < 0.06) dx = 1;
     const town = f.group === "ST",
       wet = f.group === "HY",
       fort = f.group === "FT";
@@ -736,20 +889,26 @@
     c.font = (town ? "bold " : fort ? "" : "italic ") + sz + "px Georgia, serif";
     const width = c.measureText(text).width,
       dist =
-        f.id === "RL32" ? Math.min(170, 165 * v.scale) + 15 : town ? Math.min(125, 160 * v.scale) + 17 : 16;
+        f.id === "RL22"
+          ? 120 * v.scale + 15
+          : f.id === "RL32"
+            ? Math.min(170, 165 * v.scale) + 15
+            : town
+              ? Math.min(125, 160 * v.scale) + 17
+              : 16;
     let [x, y] = p;
+    if (f.id === "FT02a") y = screen(v, [f.focus[0], f.bounds[3]])[1];
+    if (f.id === "FT02") {
+      const [left, , right] = f.bounds;
+      dx = screen(v, [right, 0])[0] + width + 20 >= v.w ? -1 : 1;
+      x = screen(v, [dx < 0 ? left : right, 0])[0];
+    }
     x += dx * (width / 2 + 10) * Math.cos(angle) - dy * dist * Math.sin(angle);
     y += dy * dist * Math.cos(angle) + dx * (width / 2 + 10) * Math.sin(angle);
     const l = Math.abs(Math.cos(angle)) * width + Math.abs(Math.sin(angle)) * sz;
     const h = Math.abs(Math.sin(angle)) * width + Math.abs(Math.cos(angle)) * sz;
     const box = [x - l / 2 - 3, y - h / 2 - 2, x + l / 2 + 3, y + h / 2 + 2];
-    if (
-      box[0] > 5 &&
-      box[1] > 6 &&
-      box[2] < v.w - 6 &&
-      box[3] < v.h - 5 &&
-      !v.boxes.some(([a, b, d, e]) => box[0] < d && box[2] > a && box[1] < e && box[3] > b)
-    ) {
+    if (fits(v, box)) {
       v.boxes.push(box);
       v.labels.push({ box, f });
       c.translate(x, y);
@@ -907,6 +1066,7 @@
     if (mode === "map" || risk) {
       const riskPanel = $("mode").value === "risk" || (split && $("reference").value === "risk");
       const showWarnings = visible.has("UZ") && (risk || !riskPanel);
+      if (visible.has("WD")) regrowth(c, v);
       for (const f of land) {
         if (!visible.has(f.group) || (f.group === "UZ" && !showWarnings)) continue;
         const [x, y, r, t] = f.bounds;
@@ -1149,6 +1309,11 @@
       "HY",
       "Watercourse",
       '<path stroke="#567984" stroke-width="5" d="M2 15Q9 4 18 11T38 6"/><path stroke="#a4c5c7" stroke-width="3" d="M2 15Q9 4 18 11T38 6"/>',
+    ],
+    [
+      "basin",
+      "Ponds & marsh",
+      '<path fill="#85b7ae" stroke="#52776a" d="M3 16Q8 4 18 10T37 12L33 19H6Z"/><path stroke="#355e50" d="M10 8L15 15V5M15 15L19 8M22 9L26 15V4M26 15L31 9"/>',
     ],
     [
       "RD",
