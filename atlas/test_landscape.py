@@ -53,7 +53,8 @@ with sync_playwright() as p:
         page.goto(path.as_uri())
         page.wait_for_function("survey.land && paper.width>100")
         if page.evaluate("!!survey.image"):
-            page.wait_for_function("image && Object.keys(plates).length===26")
+            page.wait_for_function("image && Object.keys(plates).length===31")
+            assert page.evaluate("!!(plates[96] && plates[86] && plates[72] && !plates[90] && !plates[91])")
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
         if os.getenv("ATLAS_TIMING"):
             print(page.evaluate("""async () => {
@@ -98,6 +99,9 @@ with sync_playwright() as p:
         for sector, labels in [
             ("south", [("Redoubt · A", "FT01"), ("B · Sorbier", "FT02"),
                        ("B · Fouché", "FT02a"), ("Shevardino", "ST04")]),
+            ("maslovo", [("Maslovo works", "FT16")]),
+            ("voinka", [("Bezzubovo", "ST13")]),
+            ("estates", [("Tatarinovo", "ST23")]),
             ("marsh", [("Mzhut headwater marsh", "WA06")]),
             ("overview", [("Redoubt · A", "FT01"), ("Mzhut marsh", "WA06")]),
         ]:
@@ -110,7 +114,8 @@ with sync_playwright() as p:
                 content = page.inner_text("#content")
                 assert record.lower() + " ·" in content.lower(), (sector, label, content[:100])
                 page.click("#shut")
-        for sector in ("central", "west", "south", "forest", "approach", "ridge"):
+        for sector in ("central", "west", "south", "forest", "approach", "ridge",
+                       "north", "fords", "moskva", "east"):
             page.select_option("#sector", sector)
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
         assert page.evaluate("""() => {
@@ -135,6 +140,10 @@ with sync_playwright() as p:
         for term, ref in [
             ("Stara Selnia", "PS30"),
             ("Ponts · west", "K01"),
+            ("FT16", "R16A"),
+            ("CR47", "K08"),
+            ("ST22", "PS17"),
+            ("CR50", "D33"),
             ("RL30", "UW"),
             ("RD14", "Retraite des Russes"),
         ]:

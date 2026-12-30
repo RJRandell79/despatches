@@ -248,7 +248,14 @@
     first.onSync();
   }
   const extents = {
-    overview: [0, -1900, 11400, 8900],
+    overview: [480, -470, 13200, 12700],
+    north: [2380, 3030, 8800, 5550],
+    voinka: [-810, 1900, 4090, 3140],
+    fords: [2110, 2470, 3300, 2650],
+    maslovo: [4160, 2840, 3180, 2570],
+    moskva: [3950, 4120, 5400, 3450],
+    east: [4120, 690, 5300, 3560],
+    estates: [3430, 300, 3150, 2510],
     central: [510, -110, 5350, 5450],
     west: [-2920, -650, 4200, 3350],
     south: [-1230, -2220, 4620, 3020],
@@ -670,6 +677,31 @@
         stroke(c, cross, "#f9f3dc", 3.8);
         stroke(c, cross, colour.ink, 1.7);
       }
+    } else if (k === "abatis") {
+      // Broken boughs are a plan convention. The line itself is selectable.
+      const boughs = new Path2D(),
+        rnd = random(f.id);
+      for (let i = 1; i < pts.length; i++) {
+        const [x, y] = pts[i - 1],
+          [dx, dy] = minus(pts[i], pts[i - 1]);
+        const length = Math.hypot(dx, dy);
+        if (!length) continue;
+        const count = Math.ceil(length / Math.max(4, 12 * s));
+        for (let j = 0; j < count; j++) {
+          const t = (j + 0.5) / count,
+            xx = x + t * dx,
+            yy = y + t * dy;
+          const scale = (Math.max(2.4, s * 11) * (0.8 + 0.4 * rnd())) / length;
+          const a = dx * scale,
+            b = dy * scale;
+          boughs.moveTo(xx + b, yy - a);
+          boughs.lineTo(xx - a * 0.45, yy - b * 0.45);
+          boughs.lineTo(xx - b, yy + a);
+        }
+      }
+      pen("#f1e2bc", Math.max(3, 9 * s));
+      pen("#5d482e", Math.max(1.3, 4 * s));
+      stroke(c, boughs, "#443c29", Math.max(1, s * 2));
     } else if (g === "FT") {
       pen("#faf2d8", Math.max(5.4, 11 * s));
       pen("#633820", Math.max(3.6, 9 * s));
@@ -688,6 +720,9 @@
           CR32: 2.1,
           CR33: -1.4,
           CR34: 2.1,
+          CR48: -0.62,
+          CR49: -0.27,
+          CR50: 0.1,
         }[f.id];
         const dx = Math.cos(angle) * a * 2.1,
           dy = Math.sin(angle) * a * 2.1;
@@ -697,6 +732,13 @@
         ]);
         stroke(c, wall, "#604831", 3.6);
         stroke(c, wall, "#d8be93", 1.3, [2, 1]);
+      } else if (k === "ford") {
+        const r = Math.max(5, s * 19);
+        hit = dot(x, y, r + 2);
+        stroke(c, hit, "#f7ebca", 2);
+        stroke(c, hit, "#325461", 1.3, [2, 2]);
+        for (const i of [-1, 0, 1])
+          fill(c, dot(x + i * r * 0.65, y - i * r * 0.26, Math.max(1, r * 0.18)), "#f8f3de");
       } else if (k === "crossing") {
         fill(c, hit, "#f5e8c8");
         stroke(c, hit, "#8f6842", 1, [2, 2]);
@@ -765,6 +807,35 @@
     ["ST10", null, 0, 1, 0],
     ["ST11", null, 0, -1, 0, 0.13],
     ["ST12", null, 1, 1, 0, 0.12],
+    ["ST13", null, 0, -1, 0],
+    ["ST15", null, -1, -1, 0],
+    ["ST17", null, 0, -1, 0],
+    ["ST16", null, -1, -1, 0, 0.077],
+    ["ST14", null, -1, 0, 0, 0.072],
+    ["ST23", null, -1, 1, 0],
+    ["ST22", null, 0, 1, 0, 0.074],
+    ["ST24", null, -1, 0, 0, 0.064],
+    ["ST18", null, 0, -1, 0, 0.07],
+    ["ST19", null, 0, -1, 0, 0.07],
+    ["ST20", null, -1, 0, 0, 0.064],
+    ["ST21", null, 0, -1, 0, 0.064],
+    ["ST25", "Kriushino", 0, -1, 0, 0.068],
+    ["FT16", "Maslovo works", 0, -1, 0, 0.079],
+    ["HY31", "Moskva", 0, -1, 0.11, 0.053, 27],
+    ["HY31", "Moskva", 0, -1, 0.55, 0.125, 52],
+    ["HY32", "Kolocha", 1, 0, 1.28, 0.085, 39],
+    ["HY33", "Voinka", 1, 0, 1.48, 0.09, 16],
+    ["HY39", "Stonets", 0, 1, -0.04, 0.15, 25],
+    ["CR41", "Novoye ford ?", 0, 1, 0, 0.18],
+    ["CR47", "Maloye ford ?", 1, -1, 0, 0.18],
+    ["FT15", "Abatis · 15", 0, -1, 0, 0.17],
+    ["FT17", "Abatis · 17", 1, 1, 0, 0.23, 7],
+    ["WD55", "M A S L O V O   W O O D", 0, 1, 0.15, 0.155],
+    ["RD27", "New Smolensk Road", 0, -1, 0.44, 0.105, 16],
+    ["RD28", "Kriushino road", 0, -1, -0.19, 0.18, 10],
+    ["CR48", "Mill dam ?", 1, 1, 0, 0.22],
+    ["CR50", "Dry dam ?", -1, -1, 0, 0.36],
+    ["FTD", "Voinka works", 1, 1, 0, 0.17],
     ["FT06", "Raevsky Battery", 1, 1, 0],
     ["FT05", "Bagration flèches", -1, 1, 0],
     ["HY01", "Kolocha", -1, -1, -0.5, 0, 28],
@@ -882,7 +953,7 @@
     if (f.id === "ST05" && v.w < 490) dx = 0;
     if (f.id === "FT05" && v.scale < 0.06) dx = 1;
     const town = f.group === "ST",
-      wet = f.group === "HY",
+      wet = f.group === "HY" || f.kind === "ford",
       fort = f.group === "FT";
     const sz = (town ? 20 : fort ? 15 : 14) * (v.w < 490 ? 0.86 : 1) * Math.min(1.16, 1 + v.scale * 0.1);
     c.save();
@@ -897,7 +968,8 @@
               ? Math.min(125, 160 * v.scale) + 17
               : 16;
     let [x, y] = p;
-    if (f.id === "FT02a") y = screen(v, [f.focus[0], f.bounds[3]])[1];
+    if (f.id === "ST24") x = screen(v, [f.bounds[0], f.focus[1]])[0];
+    if (f.id === "FT02a" || f.id === "FT16") y = screen(v, [f.focus[0], f.bounds[3]])[1];
     if (f.id === "FT02") {
       const [left, , right] = f.bounds;
       dx = screen(v, [right, 0])[0] + width + 20 >= v.w ? -1 : 1;
@@ -1292,7 +1364,7 @@
     };
     add(
       "p",
-      "The centre and southern approaches are partially traced. Blank paper is unclassified. Select a line, symbol or name to inspect its evidence.",
+      "Dotted blue rings mark possible fords. Brown branches mark abatis. Blank paper is unclassified. Select a line, symbol or name to inspect its evidence.",
     );
     add(
       "p",
@@ -1361,7 +1433,7 @@
     if (mode === "risk" || (split && $("reference").value === "risk")) visible.add("UZ");
     else if ($("reference").value !== "risk" || !split) visible.delete("UZ");
     $("intro").textContent = {
-      map: "Follow the two Smolensk roads, from the Kolocha crossings to the woods of Utitsa. Blank paper is unclassified.",
+      map: "Follow the Kolocha to the Moskva or the post road east past the Stonets estates. Blank paper is unclassified.",
       risk: "Amber marks vulnerable paper. Rings indicate disputed readings. All positions are provisional.",
       modern:
         "Copernicus surface relief, modern reference points and protected outlines. Includes tree canopy.",

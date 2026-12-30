@@ -106,7 +106,7 @@ for (const p of survey.drainage) {
   $("drainList").add(new Option(p.id+" · "+p.site+" · "+p.figure,p.id));
 }
 const pickSource = d => d.figure === "M02" ? "M02 WebP" : "Fig. "+d.figure;
-const plateNames = {66:"Utitsa Wood",67:"Mzhut · French panel",70:"Old road",80:"Yelnya",97:"Shevardino",99:"Western approaches",74:"Roads",92:"Central works",94:"Borodino",95:"Gorki works",69:"Knyazkovo",61:"Maloye",81:"Psarevo",83:"Rykachevo",87:"Stonets estates",51:"Cirque",59:"Stonets",63:"River mouths",100:"Sheet damage",146:"Registration mesh",52:"Gorki",53:"Doronino",54:"Utitsa",55:"Semyonovsky stream",58:"Kolocha",68:"Field boundaries"};
+const plateNames = {65:"Eastern woodland signs",71:"Maslovo regrowth",72:"Eastern roads",86:"Moskva estates",96:"Right flank",66:"Utitsa Wood",67:"Mzhut · French panel",70:"Old road",80:"Yelnya",97:"Shevardino",99:"Western approaches",74:"Roads",92:"Central works",94:"Borodino",95:"Gorki works",69:"Knyazkovo",61:"Maloye",81:"Psarevo",83:"Rykachevo",87:"Stonets estates",51:"Cirque",59:"Stonets",63:"River mouths",100:"Sheet damage",146:"Registration mesh",52:"Gorki",53:"Doronino",54:"Utitsa",55:"Semyonovsky stream",58:"Kolocha",68:"Field boundaries"};
 const plates = survey.plates || {};
 for (const [id, plate] of Object.entries(plates)) {
   $("plateList").add(new Option(id + " · " + plateNames[id], id));
