@@ -1,0 +1,270 @@
+id,kind,name,evidence,method,notes
+HY31,river,Moskva,PW05 PS22 PS16 PS12,composite,"Manuscript loop around Putyatino retained as drawn, including the distorted confluence. No inference of a historical island or modern course. Sheet-edge continuation uncertain."
+HY32,river,Kolocha,PW01 PS19 PS15 PS27 K07 K08,composite,"Downstream from the fig. 95 cut. Follows the bends, shoals and false confluence by Staroye Selo. Interpreted through annotation and the Maloye fold."
+HY33,stream,Voinka,PW06 PS04 T03 T04,composite,Upper course through the long pool at Bezzubovo. Fords and military passage reports are separate from the dam reading.
+HY34,stream,Voinka western feeder,PS04,interpretation,Upper limit under scrub. Approach road partly follows this valley.
+HY35,stream,Brook west of Novoye,PS19,composite,Western branch entering the lower bend. Last reach partly obscured.
+HY36,stream,Maslovo brook,PS16,composite,Branch on the west of the formal gardens. Junction in fig. 86.
+HY37,stream,Eastern hollow,,interpretation,Mouth interpolated along the added strip. The line beyond the wood is uncertain.
+HY38,stream,Kriushino brook,PS29,interpretation,Schematic on the additional strip. No association with a surviving church.
+HY39,stream,Stonets,PW03 D19 D21 PS17 PS28,composite,Trace resumes above the fig. 59 crop and runs downstream. The post road crosses by Mikhailovskoye. Dam and pool near Tatarinovo are provisional.
+HY40,gully,Knyazkovo side valley,D32 D33 D34 D35 D36 D37 PS13,interpretation,Working valley junction and possible dry dam. The two basin readings remain alternatives. No control promoted.
+HY41,stream,Psarevo western branch,PS21 D22 D19,interpolation,Small wash west of the manor groups. Connection across the sheet seam to the upper Stonets is inferred.
+HY42,gully,Psarevo eastern branch,PS21 D23,interpretation,Short valley below the second pool. Lower course not established.
+HY43,gully,Maslovo wood drainage,PS15 R15,composite,Gully through the clearing below the abatis. Mouth approximate.
+HY44,gully,North bank hollow,PS19,interpretation,Visible floor or channel axis. Water permanence and endpoints unresolved.
+HY45,gully,Ilyinskoye inlet,PS12,interpretation,Visible floor or channel axis. Water permanence and endpoints unresolved.
+HY46,stream,Stonets,D32 D17 PW03,composite,Short reach below the fork on fig. 69. Compare D17. Role of the northern arm remains provisional.
+HY47,gully,Novoye side hollow,PS19,interpretation,Visible floor or channel axis. Water permanence and endpoints unresolved.
+HY48,gully,Northern Stonets hollow,D32,interpretation,Blue-green patch above the course. Possible intermittent drainage.
+HY49,gully,Stonets eastern side hollow,PS28,composite,Visible floor or channel axis. Water permanence and endpoints unresolved.
+RD27,post,New Smolensk Road,PS17 PS28 D21,composite,"Eastern continuation of RD01. Rejoins the road beyond the Stonets bridge. Last part against the sheet seam is approximate. Figs. 69, 72, 87 and Russian pp. 109–110."
+RD28,road,Mikhailovskoye to Kriushino,PS17 PS29 D27,composite,Double-line road in fig. 72 with a withdrawal inscription reported on p. 109. The eastern end crosses the additional strip and is schematic.
+RD29,road,Tatarinovo approach,PS28 D19,composite,"Road or track via the dam, partly obscured by lettering. Ends at the plate margin."
+RD30,road,Knyazkovo estate lane,PS13 D34 D36 PS17,composite,Thin line behind the garden towards Mikhailovskoye. Junction on the far side of the crossing is provisional.
+RD31,track,Track along the Knyazkovo fields,PS13,interpretation,Trace towards the estate. Continuation beyond the edge of fig. 69 unclear.
+RD32,road,Psarevo road,PS21 PS28 D22 D23,interpolation,Street along the two ponds. Gap across the damaged seam interpreted towards the Tatarinovo approach.
+RD33,track,Psarevo eastern lane,PS21 D22,interpretation,Alignment follows the visible corridor. Classification and continuation at the crop are provisional.
+RD34,track,Maslovo Wood ride,PS16 R17,composite,Cleared ride. The gap in the abatis and its continuation at the southern seam require inspection.
+RD35,track,Transverse forest ride,R17,interpretation,Narrow transverse opening. Endpoints are trace limits inside the margins.
+RD36,track,Maslovo wood western lane,PS16,composite,Track between tall stands. Figs. 71–72 and 96. Seam gap interpreted.
+RD37,road,Maslovo lane,PS16 R16,composite,"Line northwest of the works. Faint strokes merged over the hollow. Northern end at the bank, no operational crossing inferred."
+RD38,road,Goroshkovo bank road,PS10 PS16,interpretation,Northward line on the facing bank. The survey label Maloe refers to Goroshkovo here.
+RD39,road,Ilyinskoye street,PS12,interpretation,Alignment follows the visible corridor. Classification and continuation at the crop are provisional.
+RD40,road,Novoye descent,PS19 K07,interpretation,Possible approach to the ford. The black arrows are editorial. No route through the firing line has been inferred.
+RD41,road,Novoye village street,PS19,interpretation,Alignment follows the visible corridor. Classification and continuation at the crop are provisional.
+RD42,track,Maloye approach,PS15 K08,interpretation,Ends near the transverse mill sign. Distinct from the proposed shallows farther north.
+RD43,road,Borodino to Bezzubovo,PS04 FR08,composite,Interpretation of the northbound lane and branching network. Weak segment north of the fold. Crossings are locations only.
+RD44,track,Bezzubovo dam lane,PS04 T03,interpretation,Short lane at the lower end of the pond. Dam and passage are separate hypotheses.
+RD45,track,Northern terrace lane,PS33,interpretation,"Pale road towards the frame, interrupted by washes."
+CR35,crossing,Mikhailovskoye post road crossing,PS17 D21 PW03,interpretation,Possible Stonets bridge at the estate fork. No individual span assigned to the four reported bridges.
+CR36,crossing,Kriushino street crossing,PS29 D27,interpretation,"Route and valley meet here. Structure, status and date are unresolved."
+CR37,crossing,Tatarinovo estate passage,PS28 D19,interpretation,Road near a dam sign. A bridge is not independently established.
+CR38,crossing,Psarevo side valley passage,PS21 D23,interpretation,"Route and valley meet here. Structure, status and date are unresolved."
+CR39,crossing,Maslovo brook passage,PS16,interpretation,"Route and valley meet here. Structure, status and date are unresolved."
+CR40,crossing,Maslovo river approach,PS16 PS10,interpretation,Approaches converge near the mouth. No bridge is tabulated over the Moskva. A ford or dam remains possible.
+CR41,ford,Novoye ford candidate,K07 PS19,interpretation,"Descent by Novoye. Proposed Uvarov passage is an interpretation of the approach, not a dated structure or a traced route of cavalry."
+CR42,crossing,Maloye mill approach,PS15,interpretation,Transverse stroke at the end of the approach. Keep separate from the probable shoal sector.
+CR43,crossing,Bezzubovo upper passage,T04 PS04,interpretation,A ford is possible. The reported movement north of Bezzubovo does not identify an exact crossing.
+CR44,crossing,Western lane passage,PS04,interpretation,"Route and valley meet here. Structure, status and date are unresolved."
+CR45,crossing,Bezzubovo pond approach,T03 PS04,interpretation,A separate passage at the dam candidate. Historical withdrawal cannot date the feature.
+CR46,crossing,Northern lane hollow,PS19,interpretation,"Route and valley meet here. Structure, status and date are unresolved."
+CR47,ford,Maloye shoal candidate,PS15 K08 D25,interpretation,Sand and gentle approaches in Russian fig. 61. Representative location only. Platov attribution unresolved.
+CR48,dam,Bezzubovo mill dam candidate,PS04 T03,interpretation,Lower limit of widened wash. Mill building not separately identified. See p. 121.
+CR49,dam,Tatarinovo dam candidate,PS28 D19,interpretation,Transverse stroke by the estate. Compare D19 and the road crossing CR37.
+CR50,dam,Knyazkovo dry dam candidate,D33 PS13,interpretation,Possible bank across the hollow. No secure pool behind it. Exclude from confirmed inventory.
+WA08,pond,Bezzubovo pond,PS04 T03,interpretation,Approximate wash boundary. No inference of depth or September water level.
+WA09,pond,Psarevo western pond,PS21 D22,interpretation,Approximate wash boundary. No inference of depth or September water level.
+WA10,pond,Psarevo eastern pond,PS21 D23,interpretation,Approximate wash boundary. No inference of depth or September water level.
+WA11,pond,Tatarinovo pond,PS28 D19,interpretation,Approximate wash boundary. No inference of depth or September water level.
+WA12,pond,Hollow by the Tatarinovo park,PS28,interpretation,Approximate wash boundary. No inference of depth or September water level.
+ST13,village,Bezzubovo,PS04 FR08,interpretation,Bizubov. Partial street on the left bank. Mixed signs. Dam and mill reports on Russian p. 121.
+ST14,village,Zakharyino,PS33,interpretation,Zacharina. Red marks above the bend. Compare the count discrepancy on p. 116.
+ST15,village,Novoye,PS19 FR09 K07,interpretation,Novo Zelza. Mixed marks on a terrace. Distinct from the settlement called Novoe at the confluence.
+ST16,village,Maloye,PS15 D25 K08,interpretation,Unlabelled Maloye. Compound and garden near the fold. The label Maloe on the Moskva belongs to Goroshkovo.
+ST17,village,Maslovo,PS16 R16,interpretation,Unlabelled settlement across the hollow from the garden. Mixed signs and damaged alignment. Interpret the three works separately.
+ST18,village,Goroshkovo,PS10,interpretation,"Maloe. Regular street northeast of the bend, partly clipped by the plate."
+ST19,village,Ilyinskoye,PS12,interpretation,Staroe. Masonry church and red masonry signs on a mounted insert. Red does not automatically imply burning here.
+ST20,village,Staroye Selo,PS27,interpretation,Novoe on the distorted sheet edge. Only the surviving cluster is indicated. The real confluence is unresolved.
+ST21,village,Putyatino,PS22 D26,interpretation,Index omission retained. Cluster above the legend in the false loop. No correction to absolute position.
+ST22,village,Mikhailovskoye,PS17 D21,interpretation,Survey label Tatarinovo. This is the smaller upstream-road estate beside the Stonets. See Russian p. 121.
+ST23,village,Tatarinovo,PS28 D19 D20 FR12,interpretation,"Eastern Chateau. Enclosure, formal garden and dam. Do not confuse with western Aleksinki."
+ST24,village,Psarevo,PS21 FR10 D22 D23,interpretation,"Kakarena. Three garden groups, a mixture of outline and solid marks. Individual houses and household counts are separate."
+ST25,village,Uspenskoye / Kriushino,PS29 D27,interpretation,"Unlabelled, on the peripheral strip. Church sign is an historical candidate only. No modern control."
+BLBZ01,structure,Dark building sign,PS04,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLBZ02,structure,Dark building sign,PS04,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLBZ03,structure,Dark building sign,PS04,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLBZ04,structure,Dark building sign,PS04,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLBZ05,structure,Dark building sign,PS04,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLBZ06,structure,Dark building sign,PS04,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLZA01,burned,Red building mark,PS33,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLZA02,burned,Red building mark,PS33,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLZA03,burned,Red building mark,PS33,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLZA04,burned,Red building mark,PS33,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLZA05,burned,Red building mark,PS33,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLZA06,burned,Red building mark,PS33,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLZA07,burned,Red building mark,PS33,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLZA08,burned,Red building mark,PS33,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNV01,burned,Red building mark,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNV02,burned,Red building mark,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNV03,burned,Red building mark,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNV04,burned,Red building mark,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNV05,burned,Red building mark,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNV06,burned,Red building mark,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNV07,burned,Red building mark,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNV08,burned,Red building mark,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNV09,burned,Red building mark,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNV10,burned,Red building mark,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNV11,burned,Red building mark,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNV12,burned,Red building mark,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNV13,burned,Red building mark,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNV14,burned,Red building mark,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNV15,burned,Red building mark,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNO01,structure,Dark building sign,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNO02,structure,Dark building sign,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNO03,structure,Dark building sign,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNO04,structure,Dark building sign,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNO05,structure,Dark building sign,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLNO06,structure,Dark building sign,PS19,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMA01,structure,Dark building sign,PS15,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMA02,structure,Dark building sign,PS15,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMA03,structure,Dark building sign,PS15,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMA04,structure,Dark building sign,PS15,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMA05,structure,Dark building sign,PS15,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMA06,structure,Dark building sign,PS15,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMA07,structure,Dark building sign,PS15,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMS01,structure,Dark building sign,PS16,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMS02,structure,Dark building sign,PS16,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMS03,structure,Dark building sign,PS16,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMS04,structure,Dark building sign,PS16,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMS05,structure,Dark building sign,PS16,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMS06,structure,Dark building sign,PS16,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMU01,outline,Unfilled building candidate,PS16,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMU02,outline,Unfilled building candidate,PS16,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMU03,outline,Unfilled building candidate,PS16,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMU04,outline,Unfilled building candidate,PS16,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMU05,outline,Unfilled building candidate,PS16,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLGO01,structure,Dark building sign,PS10,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLGO02,structure,Dark building sign,PS10,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLGO03,structure,Dark building sign,PS10,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLGO04,structure,Dark building sign,PS10,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLGO05,structure,Dark building sign,PS10,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLGO06,structure,Dark building sign,PS10,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLGO07,structure,Dark building sign,PS10,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLGO08,structure,Dark building sign,PS10,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLGO09,structure,Dark building sign,PS10,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLGO10,structure,Dark building sign,PS10,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLIL01,structure,Dark building sign,PS12,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLIL02,structure,Dark building sign,PS12,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLIL03,structure,Dark building sign,PS12,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLIL04,structure,Dark building sign,PS12,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLIL05,structure,Dark building sign,PS12,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLIL06,structure,Dark building sign,PS12,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLIL07,structure,Dark building sign,PS12,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLIL08,structure,Dark building sign,PS12,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLPU01,structure,Dark building sign,PS22,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLPU02,structure,Dark building sign,PS22,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLPU03,structure,Dark building sign,PS22,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMI01,structure,Dark building sign,PS17,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMI02,structure,Dark building sign,PS17,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMI03,structure,Dark building sign,PS17,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLMI04,structure,Dark building sign,PS17,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLTA01,structure,Dark building sign,PS28,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLTA02,structure,Dark building sign,PS28,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLTA03,structure,Dark building sign,PS28,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLTA04,structure,Dark building sign,PS28,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLTA05,structure,Dark building sign,PS28,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLTA06,structure,Dark building sign,PS28,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLTA07,structure,Dark building sign,PS28,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLTA08,structure,Dark building sign,PS28,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLTA09,structure,Dark building sign,PS28,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLPS01,structure,Dark building sign,PS21,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLPS02,structure,Dark building sign,PS21,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLPS03,structure,Dark building sign,PS21,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLPS04,structure,Dark building sign,PS21,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLPS05,structure,Dark building sign,PS21,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLPO01,outline,Unfilled building candidate,PS21,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLPO02,outline,Unfilled building candidate,PS21,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLPO03,outline,Unfilled building candidate,PS21,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLPO04,outline,Unfilled building candidate,PS21,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLPO05,outline,Unfilled building candidate,PS21,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLPO06,outline,Unfilled building candidate,PS21,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLKR01,structure,Dark building sign,PS29,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLKR02,structure,Dark building sign,PS29,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLKR03,structure,Dark building sign,PS29,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLKR04,structure,Dark building sign,PS29,interpretation,Post-battle sign or group centre. No inference of earlier condition or household count.
+BLIY,church,Ilyinskoye church,PS12,interpretation,Crimson church sign. Size and orientation are approximate. Russian p. 121.
+BLKR,church,Lost church candidate,PS29 D27,interpretation,Survey sign on the additional strip. The modern site is unresolved.
+WD46,wood,Upper Voinka woods,PS04,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD47,timber,Timber above the Voinka,PS04,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD48,coppice,Western Voinka slope,,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD49,scrub,Bezzubovo regrowth,PS04,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD50,wood,Novoye river woods,PS19,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD51,coppice,Maloye bluff wood,PS15,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD52,wood,Wood east of the confluence,PS27,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD53,timber,High forest at Putyatino,PS22,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD54,wood,Putyatino grove,PS22,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD55,timber,Maslovo Wood · western stand,R17,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD56,timber,Maslovo Wood · eastern stand,R17,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD57,timber,Maslovo Wood · southern stand,R17,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD58,timber,Maslovo Wood · southern return,R17,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD59,wood,Maloye abatis slope,R15,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD60,scrub,Maloye to Maslovo clearing edge,R15,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD61,timber,Forest west of the Maslovo ride,R17,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD62,coppice,Maslovo southern regrowth,R17,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD63,wood,Wood below battery 14,R12,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD64,scrub,Gorki eastern margin,PS09,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD65,timber,Mikhailovskoye roadside stand,PS17,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD66,timber,Mikhailovskoye southern stand,PS17,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD67,timber,Grove toward Knyazkovo,PS17,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD68,coppice,Knyazkovo hillside,PS13,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD69,wood,Stonets north bank,PS13,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD70,scrub,Mikhailovskoye northern scrub,PS17,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD71,timber,Timber on the eastern highway,PS28,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD72,timber,Eastern highway copse,PS28,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD73,timber,Outer highway stand,PS28,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD74,timber,Tall forest beyond the lane,PS28,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD75,timber,Southern post road stand,PS28,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD76,scrub,Upper Stonets brush,PS28,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD77,sparse,Scrub above the estate track,PS17,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD78,timber,Psarevo western grove,PS21,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD79,scrub,Psarevo eastern valley margin,PS21,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD80,wood,Eastern woodland on the strip,PS29,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+WD81,wood,Ilyinskoye river grove,PS12,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+AG37,garden,Novoye terraced garden,PS19,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+AG38,garden,Maloye garden,PS15,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+AG39,garden,Maslovo garden,PS16,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+AG40,garden,Ilyinskoye garden,PS12,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+AG41,garden,Tatarinovo formal park,PS28 D20,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+AG42,garden,Psarevo northern orchard,PS21,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+AG43,garden,Psarevo eastern orchard,PS21,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+AG44,garden,Psarevo house garden,PS21,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+AG45,garden,Psarevo southern garden,PS21,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+AG46,meadow,Meadow behind Goroshkovo,PS10,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+AG47,meadow,Mikhailovskoye road meadow,PS17,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+AG48,field,Open field north of the post road,PS28,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+AG49,meadow,Verge south of the Maslovo works,R16,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+AG50,field,Open Maslovo approach,PS16,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+AG51,meadow,Wet meadow west of Novoye,PS19,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+AG52,meadow,Moskva floodplain at the loop,PS22,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+AG53,field,Clearing north of Maloye,PS15,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+AG54,meadow,Bezzubovo upper wash,PS04,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+AG55,meadow,Bezzubovo lower floodplain,PS04,interpretation,"Interpreted margin from tree signs, colour and texture. No species, crop, precise density or stand age assigned."
+FT15,abatis,Maloye abatis,R15 K08,interpretation,No. 15 by the descent. Compare the reported frontage of about 300 m with the curved sign. No depth or surviving obstacle inferred.
+FT16,work,Maslovo central work,R16 R16A,interpretation,French legend describes three lunettes. This reading follows the apparent central pentagon in fig. 96. A closed sign does not prove a closed gorge. Compare the 470 m front and the 1912 restoration.
+FT16w,work,Maslovo western lunette,R16 R16A,interpretation,Western end of the linked group. Faces interrupted by red annotation.
+FT16e,work,Maslovo eastern lunette,R16 R16A,interpretation,Eastern work. Outline approximate.
+FT16a,abatis,Western curtain,R16,interpretation,Tree link inferred from the legend and the dark band.
+FT16b,abatis,Eastern curtain,R16,interpretation,Tree link inferred from the legend and the dark band.
+FT17,abatis,Maslovo Wood abatis,R17 R18,interpretation,No. 17. Selected east and south signs. The published extent reaches 2 km. No automatic identification with Ivanov’s Shiryaev grove. Ride openings unresolved.
+FT17a,abatis,Northern forest barrier candidate,R17,interpretation,Short dark sign near the ride in fig. 96. Link to the longer abatis uncertain.
+FTD,work,Voinka height · D,FD,interpretation,One of the short marks by the French letters on fig. 94. Group D–H is reported on 6 September. Individual identification and exact ends provisional.
+FTD2,work,"Voinka height · D, second stroke",FD,interpretation,One of the short marks by the French letters on fig. 94. Group D–H is reported on 6 September. Individual identification and exact ends provisional.
+FTE,work,Voinka height · E,FD,interpretation,One of the short marks by the French letters on fig. 94. Group D–H is reported on 6 September. Individual identification and exact ends provisional.
+FTF,work,Voinka height · F,FD,interpretation,One of the short marks by the French letters on fig. 94. Group D–H is reported on 6 September. Individual identification and exact ends provisional.
+FTG,work,Voinka height · G,FD,interpretation,One of the short marks by the French letters on fig. 94. Group D–H is reported on 6 September. Individual identification and exact ends provisional.
+FTH,work,Voinka height · H,FD,interpretation,One of the short marks by the French letters on fig. 94. Group D–H is reported on 6 September. Individual identification and exact ends provisional.
+RL56,scarp,Novoye terrace,PS19,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL57,scarp,Novoye outer bluff,PS19,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL58,scarp,Bluff facing Novoye,PS19,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL59,scarp,Maloye bluff,PS15,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL60,scarp,Kolocha right bank,K08,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL61,scarp,Northern Kolocha cliffs,PS27,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL62,scarp,Maloye spur,PS15,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL63,slope,Maslovo approach,R15,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL64,scarp,Goroshkovo riverbank,PS10,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL65,scarp,Maslovo riverbank,PS16,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL66,slope,Ilyinskoye terrace,PS12,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL67,scarp,Voinka mill bank,PS04,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL68,slope,Western Voinka valley,,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL69,scarp,Zakharyino bluff,PS33,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL70,slope,Knyazkovo terrace,D32,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL71,slope,Mikhailovskoye bank,D21,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL72,slope,Upper Stonets bank,PS28,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL73,slope,Psarevo eastern bank,PS21,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL74,slope,Maslovo Wood eastern hollow,R17,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL75,slope,Kriushino tributary bank,PS29,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+RL76,slope,Right bank above the ford,PS15,interpretation,Band of slope strokes. Only relative ink weight is interpreted. No heights or degrees inferred.
+UZ12,warning,Maloye sheet break,PS15 D25,estimate,Window over the intrusive fold and the river bend. No resection or local warp. Russian p. 123.
+UZ13,warning,Ilyinskoye insert,PS12,estimate,"Approximate inspection window around the mounted insert, not a cadastral boundary. Russian p. 121."
+UZ14,warning,Eastern fold and missing paper,PS28 PS21,estimate,Damage across the estate approaches and the eastern post road. Check the interruption between Tatarinovo and Psarevo.

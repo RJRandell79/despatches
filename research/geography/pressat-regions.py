@@ -63,6 +63,8 @@ if sys.argv[3:] == ["--central"]:
     objects = [(74,312), (78,330), (92,378), (94,388), (95,391)]
 if sys.argv[3:] == ["--south"]:
     objects = [(66,284), (67,289), (70,298), (73,309), (75,315), (80,340), (97,399), (99,404)]
+if sys.argv[3:] == ["--northeast"]:
+    objects = [(65,281), (71,301), (72,306), (86,350), (90,372), (91,375), (96,394)]
 with pymupdf.open(pdf) as doc:
     for fig, obj in objects:
         item = doc.extract_image(obj)
