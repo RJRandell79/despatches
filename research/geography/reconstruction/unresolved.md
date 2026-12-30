@@ -27,3 +27,10 @@ U004–006, U014 and U022–025 remain open. Carry forward the Gorki depression,
 2. Match the nine Kolocha bridge entries reach by reach. Leave inventory gaps unlocated. Keep the 31, >74, 19 and four survey totals separate from temporary works, orders, movement and destruction records. Reconcile the table’s dam terminology with the weir translation.
 3. Retain K09–10, K15–19 and T01–06 as separate evidence. Record structure, site and reported state on each relevant date with its own source. A drawn bridge alone cannot date Petrov’s pair or identify a replacement.
 4. Compare the 1815 reduction across tears. Reserve an independent bend and check the Gorki defile against terrain before any new fit.
+
+## North and east · 30 December 2026
+
+- U029. Keep CR41 and CR47 as possible ford reaches. CR42, CR45 and CR48 concern other signs or functions. Recover the separate bridge, mill and dam identities before reconciling the totals.
+- U030. Check the competing central forms of no. 16 and the length and continuity of no. 17 against independent plans and field evidence. Keep R18 separate.
+- U031. Test the damaged junction at Putyatino, Maloye fold, Ilyinskoye insert and eastern strip against independent mapping. Check HY41 and RD32 through UZ14. Keep BLKR and D32–37 out of registration.
+- See the [sector report](northeast.md) for lengths, figure numbers, omitted settlements and rejected registrations. None of these readings resolves the survey grid or the search for wartime photography in NARA square 55N035E.

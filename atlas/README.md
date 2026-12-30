@@ -1,20 +1,22 @@
-# Borodino · Centre and southern approaches · 2.3A
+# Borodino · Battlefield reconstruction · 2.3A
 
 Open **index.html** locally. **Reconstructed 1812** is independent of the French image. Select a feature to see its evidence. **Find** accepts English, Russian, French labels and IDs. Follow the link in Find to search all 33 settlement candidates. **Alignment** opens the previous workbench. **Atlas** returns to the sector.
+
+Choose **Northern sector**, **Voinka**, **Lower Kolocha**, **Maslovo** or **Moskva** to follow the river system. Search CR41 and CR47 for two possible fords. Inspect FT16 against private figure 96. Choose **Eastern sector** or **Stonets estates** for the post road, Kriushino fork and the two properties with easily confused labels.
 
 Choose **Shevardino** for the redoubt, batteries and ravines, **Ponts** for the western crossings, or **Utitsa** and **Twin summits** for the Old Smolensk Road. Choose **Mzhut marsh** to inspect WA06 southwest of Utitsa or **Yelnya** for the western end. The redoubt label points to A, the pentagon on the ridge. Tap B · Sorbier or B · Fouché for the separate eastern works. In Layers, turn on Historical labels for inscriptions. Try Find with CR14, Stara Selnia, RL30 or HQJ. On overlapping features, use Also here to inspect a second reading.
 
 Try **Compare**, then choose a second view. Both maps share their centre and scale. Use **Layers** for manuscript opacity, private detail plates, the grid, labels and uncertainty. Use the ruler for straight-line distances, the target to reset the selected sector, or Layers for the whole project extent. Blank areas await tracing. Modern hillshade has its own [source, terms and limitations](../research/geography/reconstruction/modern.md).
 
-[Evidence and data](../research/geography/reconstruction/README.md) · [validation](../research/geography/reconstruction/validation.md). The [southern review](../research/geography/reconstruction/south.md) stops short of the full battlefield. Python builds now also need Shapely 2. Browser use needs no installation. Create either self-contained export at a new path outside Git.
+[Evidence and data](../research/geography/reconstruction/README.md) · [validation](../research/geography/reconstruction/validation.md). See [north and east](../research/geography/reconstruction/northeast.md) and [south](../research/geography/reconstruction/south.md) for limitations. Python builds now also need Shapely 2. Browser use needs no installation. Create either self-contained export at a new path outside Git.
 
 ```sh
-python3 -B atlas/build.py --output ../Despatches-South.html
-python3 -B atlas/build.py --private "$WEBP" --plates "$RUSSIAN_PDF" --output ../Despatches-South-Private.html
+python3 -B atlas/build.py --output ../Despatches-North-East.html
+python3 -B atlas/build.py --private "$WEBP" --plates "$RUSSIAN_PDF" --output ../Despatches-North-East-Private.html
 python3 -B atlas/test_landscape.py
 ```
 
-The private edition now contains 26 plates. Keep it and any comparison screenshots private.
+The private edition now contains 31 plates. Keep it and any comparison screenshots private.
 
 ## Alignment workbench · 2.2 archive
 

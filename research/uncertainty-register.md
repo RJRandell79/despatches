@@ -32,6 +32,9 @@ Initial research questions from the project scoping discussion. These are open q
 | U026 | Which western tracks, span pairs, ponds and weirs were connected? | In review | [Southern crossings](geography/reconstruction/south.md#western-approaches-and-water) · Separate K01–02, CR13–34, dam stations, village lanes, the Chubarovsky and Kudinsky names, and Yelenka pond order. |
 | U027 | Which woodland and relief signs carry measurable meaning? | In review | [Southern landscape](geography/reconstruction/south.md#woodland-open-land-and-relief) · Check field banks against estate plans, distinguish young growth from hedges, and investigate the Novoye strips. Keep summit positions provisional. |
 | U028 | Where do the two B works lie relative to A and the command sites? | In review | [Sign distances](geography/reconstruction/south.md#shevardino-and-the-command-signs) · Test the crease and the 400 m offset against the 714 m trace. Reconcile the 300 and 500 m separation accounts. |
+| U029 | Which lower Kolocha shoals or dams carried crossings? | In review | [Northern reaches](geography/reconstruction/northeast.md#northern-rivers-and-crossings) · Compare K07–08, T03–04 and CR41–48 with dated passages and physical signs separately. |
+| U030 | What connected the three Maslovo works? | In review | [Maslovo](geography/reconstruction/northeast.md#maslovo-and-the-voinka-heights) · Test the middle outline and gorge, the ride openings and R17 versus R18. |
+| U031 | Which joins cross damaged paper in the north and east? | In review | [Eastern fork](geography/reconstruction/northeast.md#stonets-and-the-eastern-road-fork) · Check UZ05 and UZ12–14 against independent sheets. Keep HY41, RD32, BLKR and the Knyazkovo readings provisional. |
 
 ## Resolution template
 

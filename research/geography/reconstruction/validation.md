@@ -1,5 +1,19 @@
 # Atlas checks
 
+## Northern and eastern extension · 30 December 2026
+
+Reproduced the research, derived geometry, atlas build and checkout browser checks at 47ccc07 before editing. All seven registration experiments replayed byte for byte. Five are enabled in the private build. See the [audit and measurements](northeast.md) and [cumulative coverage](coverage.md).
+
+| Check | Result |
+|---|---|
+| Research register and original workbench with WebP | Passed. 43 maps, 52 gazetteer entries, 137 sources, 15 Toll measurements. The eight transformations, 15 alignment observations and six common checkpoints are unchanged. |
+| Reconstruction and public snapshot | Passed. 683 native records, 669 landscape features, 14 warnings and 37 distinct road crossing sites. Coordinates, topology, identity joins, shared river and road vertices, allowed open ends, crossing records and building exclusions checked. |
+| New geographical checks | HY32, HY33, HY39 and RD27 meet their previous reaches. Both proposed shoals fall on the intended reach near their respective settlements. Each curtain touches its flank and the central sign. No duplicated settlement ID among the 25 envelopes. |
+| Chromium checkout and both standalone exports | Passed at 1380 × 860 and touch-emulated 393 × 852. Includes the seven new views, the Maslovo, Bezzubovo and Tatarinovo captions, inspection of FT16, CR47, ST22 and CR50, pinch, measurement, synchronised comparison and return from alignment. |
+| Source separation | No embedded WebP or JPEG in the public HTML. Private export has one WebP and 31 JPEGs. Confirmed that 90 and 91 are absent. Reviewed figure 96 beside the Maslovo works. Neither export nor the comparison image is in Git. |
+
+For a repeatable sample set `ATLAS_TIMING=1` when running `atlas/test_landscape.py` with the public HTML as its argument. The 40-step overview pan on this Linux host in isolation gave 14.7 and 16.3 callbacks/s respectively, with median intervals of 66.6 and 50.1 ms and p95 around 133 ms. With competing browser runs, rates fell to 13.2 and 13.9. The overview can stutter. Profile the wide view before adding further coverage. No physical iPhone or Mobile Safari test was performed.
+
 ## Southern revisions · 27 December 2026
 
 Reproduced the c5adfca data, build, research and landscape checks before editing. The two figure 53 runs add 23 vertices. The compiler now checks 414 observations, 403 landscape features, 11 warnings and the same 25 road crossing sites. It tests the pentagon against the northern kame, both villages and both B works. It also checks for a single marsh southwest of Utitsa.
